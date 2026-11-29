@@ -1,0 +1,137 @@
+package tv.porkmas.app
+
+import android.app.Application
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.compose.BackHandler
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.viewmodel.compose.viewModel
+import kotlinx.coroutines.launch
+import tv.porkmas.app.data.MusicController
+import tv.porkmas.app.data.QuestionRepository
+import tv.porkmas.app.data.SettingsStore
+import tv.porkmas.app.ui.PorkNavigator
+import tv.porkmas.app.ui.PorkRoute
+import tv.porkmas.app.ui.PorkmasTheme
+import tv.porkmas.app.ui.minigames.MiniGameHost
+import tv.porkmas.app.ui.screens.HowToPlayScreen
+import tv.porkmas.app.ui.screens.JukeboxScreen
+import tv.porkmas.app.ui.screens.MainMenuScreen
+import tv.porkmas.app.ui.screens.PlaygroundMenuScreen
+import tv.porkmas.app.ui.screens.SettingsScreen
+import tv.porkmas.app.ui.screens.TriviaPlayScreen
+import tv.porkmas.app.ui.screens.TriviaSetupScreen
+import tv.porkmas.app.ui.screens.TriviaWinnerScreen
+import tv.porkmas.core.model.TriviaSetup
+import tv.porkmas.core.trivia.TriviaEngine
+
+class PorkmasApp : Application() {
+    lateinit var music: MusicController
+        private set
+    lateinit var questions: QuestionRepository
+        private set
+    lateinit var settings: SettingsStore
+        private set
+
+    override fun onCreate() {
+        super.onCreate()
+        music = MusicController(this)
+        questions = QuestionRepository(this)
+        settings = SettingsStore(this)
+    }
+}
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val app = application as PorkmasApp
+        setContent {
+            PorkmasTheme {
+                PorkmasRoot(app)
+            }
+        }
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        if (isFinishing) (application as PorkmasApp).music.release()
+    }
+}
+
+@Composable
+fun PorkmasRoot(app: PorkmasApp) {
+    val navigator: PorkNavigator = viewModel()
+    val session: TriviaSessionViewModel = viewModel()
+    val volume by app.settings.musicVolume.collectAsStateWithLifecycle(initialValue = 0.75f)
+    val muted by app.settings.musicMuted.collectAsStateWithLifecycle(initialValue = false)
+    val nowPlaying by app.music.nowPlaying.collectAsStateWithLifecycle()
+    LaunchedEffect(volume, muted) {
+        app.music.setVolume(volume, muted)
+    }
+
+    BackHandler {
+        if (!navigator.pop()) {
+            // stay on menu
+        }
+    }
+
+    val scope = androidx.compose.ui.platform.LocalContext.current
+    val activity = scope as? MainActivity
+
+    when (val route = navigator.route) {
+        PorkRoute.MainMenu -> MainMenuScreen(nowPlaying) { navigator.push(it) }
+        is PorkRoute.TriviaSetup -> TriviaSetupScreen(
+            route.tier,
+            onStart = { setup ->
+                session.setup = setup
+                session.engine = TriviaEngine(setup, app.questions.questions(setup.tier))
+                navigator.push(PorkRoute.TriviaPlay(route.tier))
+            },
+            onBack = { navigator.pop() },
+        )
+        is PorkRoute.TriviaPlay -> {
+            val setup = session.setup ?: TriviaSetup(route.tier, 2, listOf("Team A", "Team B"))
+            val engine = session.engine ?: TriviaEngine(setup, app.questions.questions(setup.tier)).also {
+                session.engine = it
+            }
+            TriviaPlayScreen(
+                setup = setup,
+                engine = engine,
+                nowPlaying = nowPlaying,
+                onFinish = { navigator.push(PorkRoute.TriviaWinner(route.tier)) },
+                onHome = { navigator.goHome() },
+            )
+        }
+        is PorkRoute.TriviaWinner -> {
+            val setup = session.setup ?: TriviaSetup(route.tier, 2, listOf("Team A", "Team B"))
+            TriviaWinnerScreen(
+                setup = setup,
+                engine = session.engine,
+                onHome = { navigator.goHome() },
+            )
+        }
+        PorkRoute.PlaygroundMenu -> PlaygroundMenuScreen(
+            onPick = { navigator.push(PorkRoute.MiniGame(it)) },
+            onBack = { navigator.pop() },
+        )
+        is PorkRoute.MiniGame -> MiniGameHost(route.id, onBack = { navigator.pop() })
+        PorkRoute.Jukebox -> JukeboxScreen(
+            music = app.music,
+            onSkip = { app.music.skipNext() },
+            onBack = { navigator.pop() },
+        )
+        PorkRoute.Settings -> SettingsScreen(
+            volume = volume,
+            muted = muted,
+            onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
+            onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
+            onBack = { navigator.pop() },
+        )
+        PorkRoute.HowToPlay -> HowToPlayScreen(onBack = { navigator.pop() })
+    }
+}

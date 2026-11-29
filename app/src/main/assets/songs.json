@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "placeholder",
+      "title": "Porkmas Placeholder (your vocals are coming)",
+      "filename": "placeholder.mp3",
+      "durationMs": 12000,
+      "parodyOf": "Hold the gravy — owner-produced tracks drop in soon",
+      "lyricsFile": "placeholder.lrc"
+    }
+  ]
+}
