@@ -193,42 +193,48 @@ fun TriviaPlayScreen(
                         .weight(0.56f)
                         .fillMaxHeight(),
                 ) {
-                    AutoSizeText(
-                        text = r.question.question,
-                        maxLines = 3,
-                        maxFontSize = 20.sp,
-                        minFontSize = 14.sp,
-                    )
-                    if (r.question.type == QuestionType.PICTURE) {
-                        Text(r.question.pictureEmoji, fontSize = 36.sp)
-                    }
                     val optionLabels = playOptionLabels(r)
                     val answersEnabled = !awaitingNextRound
-                    AnswerOptionGrid(
-                        options = optionLabels,
-                        enabled = answersEnabled,
-                        focusSeed = r.question.id,
+                    ScrollableQuestionAndAnswers(
                         modifier = Modifier.weight(1f).fillMaxWidth(),
-                    ) { pickedIndex ->
-                        val ok = isPlayAnswerCorrect(r, pickedIndex)
-                        submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
-                            showReward = anim
-                            feedback = msg
-                            nextUpTeam = nextName
-                            awaitingNextRound = true
-                            answerGeneration++
-                        }
-                    }
-                    if (feedback.isNotEmpty()) {
-                        Text(
-                            feedback,
-                            color = PorkGold,
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
+                        focusSeed = r.question.id,
+                        enabled = answersEnabled,
+                        optionLabels = optionLabels,
+                        onPick = { pickedIndex ->
+                            val ok = isPlayAnswerCorrect(r, pickedIndex)
+                            submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
+                                showReward = anim
+                                feedback = msg
+                                nextUpTeam = nextName
+                                awaitingNextRound = true
+                                answerGeneration++
+                            }
+                        },
+                        questionContent = {
+                            AutoSizeText(
+                                text = r.question.question,
+                                maxLines = 3,
+                                maxFontSize = 20.sp,
+                                minFontSize = 14.sp,
+                            )
+                            if (r.question.type == QuestionType.PICTURE) {
+                                Text(r.question.pictureEmoji, fontSize = 36.sp)
+                            }
+                        },
+                        belowOptions = {
+                            if (feedback.isNotEmpty()) {
+                                Text(
+                                    feedback,
+                                    color = PorkGold,
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.tvBringIntoViewOnFocus(),
+                                )
+                            }
+                        },
+                    )
                     PorkButton("Quit", Modifier.tvBringIntoViewOnFocus(), onClick = onHome)
                 }
                 Box(Modifier.weight(0.44f).fillMaxHeight()) {

@@ -12,7 +12,10 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -108,6 +111,7 @@ fun AnswerOptionGrid(
     enabled: Boolean,
     focusSeed: Any?,
     modifier: Modifier = Modifier,
+    scrollable: Boolean = false,
     onPick: (Int) -> Unit,
 ) {
     val firstFocus = remember { FocusRequester() }
@@ -121,17 +125,18 @@ fun AnswerOptionGrid(
         3 -> listOf(options.take(2), listOf(options[2]))
         else -> options.chunked(2)
     }
+    val buttonHeight = if (scrollable) 68.dp else null
     Column(
         modifier
             .fillMaxWidth()
-            .fillMaxHeight(),
+            .then(if (scrollable) Modifier else Modifier.fillMaxHeight()),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         rows.forEachIndexed { rowIndex, rowOptions ->
             Row(
                 Modifier
                     .fillMaxWidth()
-                    .weight(1f),
+                    .then(if (!scrollable) Modifier.weight(1f) else Modifier),
                 horizontalArrangement = Arrangement.spacedBy(6.dp),
             ) {
                 rowOptions.forEachIndexed { colIndex, label ->
@@ -141,20 +146,23 @@ fun AnswerOptionGrid(
                         options.size == 3 -> colIndex
                         else -> rowIndex * 2 + colIndex
                     }
+                    val btnMod = Modifier
+                        .weight(1f)
+                        .then(
+                            if (buttonHeight != null) {
+                                Modifier.heightIn(min = buttonHeight)
+                            } else {
+                                Modifier.fillMaxHeight()
+                            },
+                        )
+                        .then(
+                            if (flatIndex == 0) Modifier.focusRequester(firstFocus) else Modifier,
+                        )
+                        .tvBringIntoViewOnFocus()
                     CompactAnswerButton(
                         label = label,
                         enabled = enabled,
-                        modifier = Modifier
-                            .weight(1f)
-                            .fillMaxHeight()
-                            .then(
-                                if (flatIndex == 0) {
-                                    Modifier.focusRequester(firstFocus)
-                                } else {
-                                    Modifier
-                                },
-                            )
-                            .tvBringIntoViewOnFocus(),
+                        modifier = btnMod,
                         onClick = { onPick(flatIndex) },
                     )
                 }
@@ -163,6 +171,43 @@ fun AnswerOptionGrid(
                 }
             }
         }
+    }
+}
+
+/**
+ * Question + options in a scrollable column; D-pad moves between focusable answers and
+ * [tvBringIntoViewOnFocus] keeps the focused option visible when content overflows.
+ */
+@Composable
+fun ScrollableQuestionAndAnswers(
+    modifier: Modifier = Modifier,
+    focusSeed: Any?,
+    enabled: Boolean,
+    optionLabels: List<String>,
+    onPick: (Int) -> Unit,
+    questionContent: @Composable () -> Unit,
+    belowOptions: @Composable () -> Unit = {},
+) {
+    val scrollState = rememberScrollState()
+    LaunchedEffect(focusSeed) {
+        scrollState.scrollTo(0)
+    }
+    Column(
+        modifier
+            .fillMaxSize()
+            .verticalScroll(scrollState),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        questionContent()
+        AnswerOptionGrid(
+            options = optionLabels,
+            enabled = enabled,
+            focusSeed = focusSeed,
+            scrollable = true,
+            modifier = Modifier.fillMaxWidth(),
+            onPick = onPick,
+        )
+        belowOptions()
     }
 }
 
