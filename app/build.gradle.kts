@@ -97,8 +97,6 @@ dependencies {
     implementation(libs.datastore)
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.ui)
-    implementation(libs.tv.foundation)
-    implementation(libs.tv.material)
     coreLibraryDesugaring(libs.desugar)
     debugImplementation(libs.compose.ui.tooling)
 }

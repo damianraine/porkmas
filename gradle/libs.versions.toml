@@ -16,7 +16,6 @@ coroutines = "1.10.2"
 datastore = "1.1.7"
 desugar = "2.1.5"
 junitPlatform = "1.11.4"
-tv = "1.0.1"
 
 [libraries]
 compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
@@ -39,9 +38,6 @@ datastore = { module = "androidx.datastore:datastore-preferences", version.ref =
 desugar = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar" }
 kotlin-test-junit5 = { module = "org.jetbrains.kotlin:kotlin-test-junit5", version.ref = "kotlin" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junitPlatform" }
-tv-foundation = { module = "androidx.tv:tv-foundation", version.ref = "tv" }
-tv-material = { module = "androidx.tv:tv-material", version.ref = "tv" }
-
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
