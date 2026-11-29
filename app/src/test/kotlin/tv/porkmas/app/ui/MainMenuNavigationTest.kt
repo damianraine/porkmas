@@ -17,6 +17,7 @@ class MainMenuNavigationTest {
             PorkRoute.Jukebox,
             PorkRoute.Settings,
             PorkRoute.HowToPlay,
+            PorkRoute.MusicalPorktues,
         )
         for (target in targets) {
             nav.goHome()

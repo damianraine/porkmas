@@ -51,6 +51,9 @@ fun MainMenuScreen(
             PorkButton("🎮 Piglet Playground", Modifier.width(420.dp)) {
                 onNavigate(PorkRoute.PlaygroundMenu)
             }
+            PorkButton("💃 Musical Porktues", Modifier.width(420.dp)) {
+                onNavigate(PorkRoute.MusicalPorktues)
+            }
             MenuRow(
                 listOf(
                     "🎵 Jukebox" to { onNavigate(PorkRoute.Jukebox) },

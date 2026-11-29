@@ -106,6 +106,43 @@ class MusicController(context: Context) {
         if (player.mediaItemCount > 0) player.seekToNextMediaItem()
     }
 
+    private var exclusivePlayback = false
+    private var savedBackgroundPlayWhenReady = false
+
+    /** Temporarily pauses the ambient jukebox so a party game owns the ExoPlayer (no double audio). */
+    fun acquireExclusivePlayback(): MusicPlaybackLease {
+        if (!exclusivePlayback) {
+            exclusivePlayback = true
+            savedBackgroundPlayWhenReady = player.playWhenReady
+            player.playWhenReady = false
+            player.pause()
+        }
+        return MusicPlaybackLease(this)
+    }
+
+    internal fun endExclusivePlayback() {
+        if (!exclusivePlayback) return
+        exclusivePlayback = false
+        player.playWhenReady = savedBackgroundPlayWhenReady
+        if (savedBackgroundPlayWhenReady) {
+            player.play()
+        }
+    }
+
+    fun gamePlay() {
+        player.playWhenReady = true
+        if (player.playbackState == Player.STATE_ENDED) {
+            player.seekToDefaultPosition()
+        }
+        player.play()
+    }
+
+    fun gamePause() {
+        player.pause()
+    }
+
+    fun isExclusivePlayback(): Boolean = exclusivePlayback
+
     fun currentSong(): SongEntry? {
         val id = player.currentMediaItem?.mediaId
         return songs.find { it.id == id } ?: songs.getOrNull(_trackIndex.value)
