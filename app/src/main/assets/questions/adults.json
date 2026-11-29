@@ -1,3377 +1,594 @@
 [
   {
+    "id": "adults-001",
     "category": "Pig Puns",
     "type": "multiple_choice",
-    "question": "After a brutal workweek, 'bringing home the bacon' means you…",
+    "question": "After a brutal week, bringing home the bacon means you did what?",
     "options": [
-      "They earned their paycheck",
-      "Exactly one unicorn hoof",
-      "Frozen applause",
-      "Negative bacon (theory only)"
+      "Earned your pay",
+      "Rescued a runt",
+      "Quit your job",
+      "Burned breakfast"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-002",
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Which idiom dismisses an impossible plan?",
+    "options": [
+      "When pigs fly",
+      "When cows knit",
+      "When hens roar",
+      "When fish jog"
+    ],
+    "correctIndex": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "adults-003",
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Speck is a smoked, cured pork specialty from the Tyrol Alps.",
+    "correctBool": true,
+    "difficulty": 3,
+    "funFact": "South Tyrol speck is salt-cured, smoked, and air-dried."
+  },
+  {
+    "id": "adults-004",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "FDA guidance treats 145°F (with rest) as safe for which pork?",
+    "options": [
+      "Whole muscle cuts like chops",
+      "Raw sausage only",
+      "Frozen bacon sold raw",
+      "Uncured ham forever"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-005",
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "About what percent of a pig carcass becomes edible retail meat?",
+    "correctNumber": 72,
+    "numberTolerance": 5,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-006",
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Insulin for diabetics was once purified chiefly from which animals?",
+    "options": [
+      "Pigs and cattle",
+      "Sharks",
+      "Owls",
+      "Bees only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "funFact": "Recombinant human insulin replaced most animal sources."
+  },
+  {
+    "id": "adults-007",
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "George Orwell's Napoleon in Animal Farm is an allegory for whom?",
+    "options": [
+      "Joseph Stalin",
+      "Winston Churchill",
+      "Charles Darwin",
+      "Queen Victoria"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-008",
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "At Danish Christmas Eve, flæskesteg is a roast of what?",
+    "options": [
+      "Pork with crispy crackling",
+      "Reindeer only",
+      "Cod without skin",
+      "Pumpkin pie"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "funFact": "Danish tables love audible crunch from pork skin."
+  },
+  {
+    "id": "adults-009",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Kurobuta pork is a brand tied to which Japanese breed?",
+    "options": [
+      "Berkshire (Kurobuta)",
+      "Mangalica only",
+      "Duroc only",
+      "Yorkshire only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-010",
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Mangalica pigs are an old woolly Hungarian breed prized for fat.",
+    "correctBool": true,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-011",
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pig skin is similar enough to human skin that doctors study both for grafts.",
+    "correctBool": true,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-012",
+    "category": "Famous Pigs",
+    "type": "picture",
+    "question": "Which studio pig first stuttered 'That's all folks' in the 1930s?",
+    "options": [
+      "Porky Pig",
+      "Petunia Pig",
+      "Hamton J. Pig",
+      "Gub-Gub"
     ],
     "correctIndex": 0,
     "difficulty": 3,
-    "id": "adults-001",
-    "funFact": "The phrase is about earning pay, not adopting a piglet."
+    "pictureEmoji": "📽️"
   },
   {
+    "id": "adults-013",
     "category": "Pig Puns",
     "type": "multiple_choice",
-    "question": "Surreal swine fact: about pig idioms — a cheeky reply to an impossible plan might reference:?",
+    "question": "A pork barrel project in politics refers to what?",
     "options": [
-      "When pigs fly",
-      "Whispering spaghetti",
-      "The square root of ham",
-      "Exactly one unicorn hoof"
+      "Local spending for voter favor",
+      "A bacon cookbook",
+      "A pig race",
+      "A vegan protest"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-014",
+    "category": "Pork Pies & Food",
+    "type": "guess_number",
+    "question": "Spain's bellota jamón ibérico pigs graze acorns about how many months per year?",
+    "correctNumber": 4,
+    "numberTolerance": 1,
+    "difficulty": 5,
+    "funFact": "Montanera season fattens pigs on fallen cork-oak acorns."
+  },
+  {
+    "id": "adults-015",
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "A Lithuanian Kūčios table traditionally avoids pork in favor of fish only.",
+    "correctBool": false,
+    "difficulty": 4,
+    "funFact": "Many Lithuanian Christmas dishes include pork sausage."
+  },
+  {
+    "id": "adults-016",
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Why do pale farm pigs need shade in summer?",
+    "options": [
+      "They sunburn easily with little protective pigment",
+      "They melt above 70°F",
+      "They hibernate at noon",
+      "They photosynthesize"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "funFact": "Mud wallows block UV rays on light-skinned pigs."
+  },
+  {
+    "id": "adults-017",
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Porcine reproductive and respiratory syndrome (PRRS) affects mainly what?",
+    "options": [
+      "Pigs",
+      "Cornstalks",
+      "Tractors",
+      "Chickens only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5
+  },
+  {
+    "id": "adults-018",
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Miss Piggy's designer first built her as what on The Muppet Show?",
+    "options": [
+      "A parody diva foil to Kermit",
+      "A sports referee",
+      "A news anchor only",
+      "A silent extra"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-019",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Cotechino is a fat New Year's sausage tradition from where?",
+    "options": [
+      "Italy",
+      "Iceland",
+      "Nepal",
+      "Canada only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "funFact": "It simmers with lentils for luck on Capodanno."
+  },
+  {
+    "id": "adults-020",
+    "category": "Pig Puns",
+    "type": "true_false",
+    "question": "In investing, a bullish market has nothing to do with pigs.",
+    "correctBool": true,
+    "difficulty": 3,
+    "funFact": "Bulls and bears originate from old fighting-animal metaphors."
+  },
+  {
+    "id": "adults-021",
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "A market hog is often sold around how many pounds live weight?",
+    "correctNumber": 280,
+    "numberTolerance": 40,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-022",
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "Pernil is a slow-roasted pork shoulder centerpiece at holidays where?",
+    "options": [
+      "Puerto Rico and the Caribbean",
+      "Mongolia only",
+      "Greenland only",
+      "Sahara nomads only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-023",
+    "category": "Famous Pigs",
+    "type": "true_false",
+    "question": "Babe was played partly by animatronics and many real piglets.",
+    "correctBool": true,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-024",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Mortadella's silky texture traditionally came from adding what fat?",
+    "options": [
+      "Cubes of pork fat (lardelli)",
+      "Motor oil",
+      "Cotton candy",
+      "Sawdust"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "funFact": "Bologna's mortadella inspired American baloney."
+  },
+  {
+    "id": "adults-025",
+    "category": "Down on the Farm",
+    "type": "guess_number",
+    "question": "Modern breeding sows may farrow over how many piglets per year (litters ~2.4)?",
+    "correctNumber": 24,
+    "numberTolerance": 6,
+    "difficulty": 5
+  },
+  {
+    "id": "adults-026",
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "You're in a pig pen of a mess means the room is what?",
+    "options": [
+      "Chaotic",
+      "Spotless",
+      "Underwater",
+      "Empty"
+    ],
+    "correctIndex": 0,
+    "difficulty": 2
+  },
+  {
+    "id": "adults-027",
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Xenotransplantation research often studies pig organs because pigs what?",
+    "options": [
+      "Have human-sized organs and fast breeding",
+      "Lay golden eggs",
+      "Photosynthesize",
+      "Never carry viruses"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5
+  },
+  {
+    "id": "adults-028",
+    "category": "Christmas Pigs",
+    "type": "picture",
+    "question": "Cola and mustard glaze on a spiral ham is popular where?",
+    "options": [
+      "United States",
+      "Antarctica research bases only",
+      "Nowhere",
+      "Moon"
     ],
     "correctIndex": 0,
     "difficulty": 2,
-    "id": "adults-002",
-    "funFact": "Surreal pork footnote: When pigs fly — stranger than fiction, yet true."
+    "pictureEmoji": "🍯"
   },
   {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Speck: Tyrol's smoked pork treasure — real deal or porky lie?",
-    "correctBool": true,
-    "difficulty": 3,
-    "id": "adults-003",
-    "funFact": "Speck is real smoked, cured pork from the Alps."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: NDSU and food safety guides recommend cooking ground pork to what minimum internal temperature in °F?",
-    "options": [
-      "160°F",
-      "The square root of ham",
-      "A haunted waffle iron",
-      "Frozen applause"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-004",
-    "funFact": "Surreal pork footnote: 160°F — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: Xenotransplantation research has studied pig organs because:?",
-    "options": [
-      "Pig organs are similar in size and can be genetically modified for humans",
-      "Glitter-scented zero gravity",
-      "Licorice-powered thunder",
-      "Whispering spaghetti"
-    ],
-    "correctIndex": 0,
-    "difficulty": 5,
-    "id": "adults-005",
-    "funFact": "Surreal pork footnote: Pig organs are similar in size and can be genetically modified for humans — stranger than fiction, yet true."
-  },
-  {
-    "category": "Famous Pigs",
-    "type": "multiple_choice",
-    "question": "Farmyard oddity: George Orwell's Napoleon in Animal Farm is:?",
-    "options": [
-      "A power-hungry pig allegory for authoritarianism",
-      "Seventeen confused seagulls",
-      "Frozen applause",
-      "A time-traveling crouton"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-006",
-    "funFact": "Surreal pork footnote: A power-hungry pig allegory for authoritarianism — stranger than fiction, yet true."
-  },
-  {
-    "category": "Christmas Pigs",
-    "type": "multiple_choice",
-    "question": "Too strange to fake: In parts of Scandinavia, Christmas feasts may include:?",
-    "options": [
-      "Pork ribs, ham, or roast pork with festive sides",
-      "Licorice-powered thunder",
-      "Seventeen confused seagulls",
-      "Exactly one unicorn hoof"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-007",
-    "funFact": "Surreal pork footnote: Pork ribs, ham, or roast pork with festive sides — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: Porcine reproductive and respiratory syndrome (PRRS) affects:?",
-    "options": [
-      "Pigs",
-      "Frozen applause",
-      "Seventeen confused seagulls",
-      "A polite sock puppet"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-008",
-    "funFact": "Surreal pork footnote: Pigs — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Bizarre but true: Serrano ham from Spain is best described as:?",
-    "options": [
-      "Dry-cured mountain ham",
-      "A haunted waffle iron",
-      "An invisible sandwich jury",
-      "Licorice-powered thunder"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-009",
-    "funFact": "Surreal pork footnote: Dry-cured mountain ham — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Surreal swine fact: Bayonne ham from France is best described as:?",
-    "options": [
-      "Protected French ham from Southwest France",
-      "Frozen applause",
-      "Moonlight-certified turnips",
-      "Negative bacon (theory only)"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-010",
-    "funFact": "Surreal pork footnote: Protected French ham from Southwest France — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Odd pork history says: Jamón serrano from Spain is best described as:?",
-    "options": [
-      "White pig dry-cured ham",
-      "A polite sock puppet",
-      "An invisible sandwich jury",
-      "Seventeen confused seagulls"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-011",
-    "funFact": "Surreal pork footnote: White pig dry-cured ham — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: Capocollo from Italy is best described as:?",
-    "options": [
-      "Cured muscle cut from neck/shoulder",
-      "The square root of ham",
-      "Glitter-scented zero gravity",
-      "Frozen applause"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-012",
-    "funFact": "Surreal pork footnote: Cured muscle cut from neck/shoulder — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: Lardo from Italy is best described as:?",
-    "options": [
-      "Cured fatback often from pigs",
-      "Moonlight-certified turnips",
-      "A time-traveling crouton",
-      "Negative bacon (theory only)"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-013",
-    "funFact": "Surreal pork footnote: Cured fatback often from pigs — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Farmyard oddity: Rillettes from France is best described as:?",
-    "options": [
-      "Pork slow-cooked in fat and shredded",
-      "Seventeen confused seagulls",
-      "The smell of blue Tuesday",
-      "Frozen applause"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-014",
-    "funFact": "Surreal pork footnote: Pork slow-cooked in fat and shredded — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Too strange to fake: Andouille from USA/Louisiana is best described as:?",
-    "options": [
-      "Smoked spicy sausage used in gumbo",
-      "A polite sock puppet",
-      "An invisible sandwich jury",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-015",
-    "funFact": "Surreal pork footnote: Smoked spicy sausage used in gumbo — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: Sobrassada from Balearic Islands is best described as:?",
-    "options": [
-      "Spreadable raw cured sausage",
-      "A haunted waffle iron",
-      "A time-traveling crouton",
-      "Exactly one unicorn hoof"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-016",
-    "funFact": "Surreal pork footnote: Spreadable raw cured sausage — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Bizarre but true: Zampone from Italy is best described as:?",
-    "options": [
-      "Stuffed pig's trotter sausage Modena specialty",
-      "An invisible sandwich jury",
-      "Whispering spaghetti",
-      "Licorice-powered thunder"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-017",
-    "funFact": "Surreal pork footnote: Stuffed pig's trotter sausage Modena specialty — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Surreal swine fact: Cotechino from Italy is best described as:?",
-    "options": [
-      "Winter sausage often served with lentils",
-      "A rubber duck supreme court",
-      "A time-traveling crouton",
-      "An invisible sandwich jury"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-018",
-    "funFact": "Surreal pork footnote: Winter sausage often served with lentils — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Why don't pigs gossip in the barn?",
-    "options": [
-      "Too much ham radio chatter",
-      "They use encrypted hay",
-      "Barn Wi‑Fi is down",
-      "They only text in oinks"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-019",
-    "funFact": "Classic dad-joke pun — squeal means tell secrets."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: about pig idioms — what did the pig say when he slid on ice?",
-    "options": [
-      "This is un-boar-able",
-      "Frozen applause",
-      "A rubber duck supreme court",
-      "An invisible sandwich jury"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-020",
-    "funFact": "Surreal pork footnote: This is un-boar-able — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: about pig idioms — dating tip: don't go full hog on the first dinner unless?",
-    "options": [
-      "you really love leftovers",
-      "Licorice-powered thunder",
-      "Whispering spaghetti",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-021",
-    "funFact": "Surreal pork footnote: you really love leftovers — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Farmyard oddity: about pig idioms — boss said 'quit hogging the spotlight'—means?",
-    "options": [
-      "stop taking all the attention",
-      "Exactly one unicorn hoof",
-      "The square root of ham",
-      "Glitter-scented zero gravity"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-022",
-    "funFact": "Surreal pork footnote: stop taking all the attention — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Too strange to fake: about pig idioms — 'high on the hog' refers to eating?",
-    "options": [
-      "prime cuts from the upper part of the pig",
-      "Moonlight-certified turnips",
-      "Negative bacon (theory only)",
-      "An invisible sandwich jury"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-023",
-    "funFact": "Surreal pork footnote: prime cuts from the upper part of the pig — stranger than fiction, yet true."
-  },
-  {
-    "category": "Famous Pigs",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: Disco Pig is a film by which director about star-crossed youth?",
-    "options": [
-      "John Duigan (1998)",
-      "Moonlight-certified turnips",
-      "A rubber duck supreme court",
-      "Glitter-scented zero gravity"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-024",
-    "funFact": "Surreal pork footnote: John Duigan (1998) — stranger than fiction, yet true."
-  },
-  {
-    "category": "Famous Pigs",
-    "type": "multiple_choice",
-    "question": "Bizarre but true: Gub-Gub from Doctor Dolittle is notable for:?",
-    "options": [
-      "Being a talking pig who loves food and poetry",
-      "The square root of ham",
-      "Licorice-powered thunder",
-      "A time-traveling crouton"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-025",
-    "funFact": "Surreal pork footnote: Being a talking pig who loves food and poetry — stranger than fiction, yet true."
-  },
-  {
-    "category": "Famous Pigs",
-    "type": "multiple_choice",
-    "question": "Surreal swine fact: Snowball in Animal Farm is based on historical figure:?",
-    "options": [
-      "Leon Trotsky (allegorically)",
-      "A polite sock puppet",
-      "Glitter-scented zero gravity",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 5,
-    "id": "adults-026",
-    "funFact": "Surreal pork footnote: Leon Trotsky (allegorically) — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: Kunekune pigs can fatten on pasture with little supplementary feed compared to many breeds. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-027",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: Pigs can contract and in some cases transmit influenza viruses relevant to human health research. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-028",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: A mature boar's canine teeth are often called:?",
-    "options": [
-      "Tusks",
-      "The smell of blue Tuesday",
-      "An invisible sandwich jury",
-      "A haunted waffle iron"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
     "id": "adults-029",
-    "funFact": "Surreal pork footnote: Tusks — stranger than fiction, yet true."
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Salo is cured pork fat enjoyed chilled in Eastern Europe.",
+    "correctBool": true,
+    "difficulty": 4
   },
   {
-    "category": "Pig Facts",
-    "type": "multiple_choice",
-    "question": "Farmyard oddity: The maximum recorded pig litter size is extraordinary; typical farm litters are smaller. Average is closer to:?",
-    "options": [
-      "8–12 piglets",
-      "The smell of blue Tuesday",
-      "A haunted waffle iron",
-      "A time-traveling crouton"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
     "id": "adults-030",
-    "funFact": "Surreal pork footnote: 8–12 piglets — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "guess_number",
-    "question": "Too strange to fake: guess the number: meishan sows are famed for litters sometimes exceeding this count (guess a number):?",
-    "correctNumber": 15,
-    "numberTolerance": 5,
-    "difficulty": 4,
-    "id": "adults-031",
-    "funFact": "The answer hovers near 15 — pigs insist math is also breakfast."
-  },
-  {
-    "category": "Christmas Pigs",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: In Puerto Rican Christmas traditions, lechón asado is:?",
-    "options": [
-      "Roast pork central to festivities",
-      "An invisible sandwich jury",
-      "Whispering spaghetti",
-      "Exactly one unicorn hoof"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-032",
-    "funFact": "Surreal pork footnote: Roast pork central to festivities — stranger than fiction, yet true."
-  },
-  {
-    "category": "Christmas Pigs",
-    "type": "multiple_choice",
-    "question": "Bizarre but true: Joulukinkku in Finland is:?",
-    "options": [
-      "Christmas ham",
-      "Negative bacon (theory only)",
-      "Licorice-powered thunder",
-      "Seventeen confused seagulls"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-033",
-    "funFact": "Surreal pork footnote: Christmas ham — stranger than fiction, yet true."
-  },
-  {
-    "category": "Christmas Pigs",
-    "type": "true_false",
-    "question": "Surreal swine fact: In the Philippines, Noche Buena often features lechon or ham among festive foods. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 3,
-    "id": "adults-034",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Christmas Pigs",
-    "type": "multiple_choice",
-    "question": "Odd pork history says: Why is ham common at Christmas historically in Europe?",
-    "options": [
-      "Pork was cured for winter before refrigeration",
-      "A haunted waffle iron",
-      "A rubber duck supreme court",
-      "Seventeen confused seagulls"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-035",
-    "funFact": "Surreal pork footnote: Pork was cured for winter before refrigeration — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: Ventilation in barns reduces:?",
-    "options": [
-      "Ammonia buildup and heat stress",
-      "A haunted waffle iron",
-      "A time-traveling crouton",
-      "Whispering spaghetti"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-036",
-    "funFact": "Surreal pork footnote: Ammonia buildup and heat stress — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: Tail docking and teeth clipping on some farms aim to:?",
-    "options": [
-      "Reduce tail biting injuries",
-      "A polite sock puppet",
-      "Exactly one unicorn hoof",
-      "Glitter-scented zero gravity"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-037",
-    "funFact": "Surreal pork footnote: Reduce tail biting injuries — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Farmyard oddity: GAP or RSPCA welfare schemes may require:?",
-    "options": [
-      "More space and enrichment",
-      "Moonlight-certified turnips",
-      "A rubber duck supreme court",
-      "Exactly one unicorn hoof"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-038",
-    "funFact": "Surreal pork footnote: More space and enrichment — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: Farrowing crates are controversial because of sow movement restrictions versus piglet survival. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-039",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: Liquid feeding systems on large farms:?",
-    "options": [
-      "Mix feed with water for trough delivery",
-      "A polite sock puppet",
-      "Moonlight-certified turnips",
-      "An invisible sandwich jury"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-040",
-    "funFact": "Surreal pork footnote: Mix feed with water for trough delivery — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "picture",
-    "question": "Bizarre but true: Charcuterie board staple emoji?",
-    "pictureEmoji": "🧀🍖",
-    "options": [
-      "Cured meats including ham",
-      "An invisible sandwich jury",
-      "A rubber duck supreme court",
-      "Glitter-scented zero gravity"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-041",
-    "funFact": "Surreal pork footnote: Cured meats including ham — stranger than fiction, yet true."
-  },
-  {
-    "category": "Famous Pigs",
-    "type": "picture",
-    "question": "Surreal swine fact: Miss Piggy vibes?",
-    "pictureEmoji": "💄🐷",
-    "options": [
-      "Glamorous Muppet pig",
-      "A haunted waffle iron",
-      "The square root of ham",
-      "The smell of blue Tuesday"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-042",
-    "funFact": "Surreal pork footnote: Glamorous Muppet pig — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Odd pork history says: about pig idioms — the word 'bacon' etymology: old french and germanic roots tied to 'back' meat. which word matches?",
-    "options": [
-      "Bacon",
-      "Negative bacon (theory only)",
-      "An invisible sandwich jury",
-      "A haunted waffle iron"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-043",
-    "funFact": "Surreal pork footnote: Bacon — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: about pig idioms — the word 'ham' etymology: old english ham or hom meaning bend of knee / hind leg. which word matches?",
-    "options": [
-      "Ham",
-      "Exactly one unicorn hoof",
-      "The smell of blue Tuesday",
-      "A time-traveling crouton"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-044",
-    "funFact": "Surreal pork footnote: Ham — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: about pig idioms — the word 'pork' etymology: old french porc from latin porcus. which word matches?",
-    "options": [
-      "Pork",
-      "Moonlight-certified turnips",
-      "Exactly one unicorn hoof",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-045",
-    "funFact": "Surreal pork footnote: Pork — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Farmyard oddity: about pig idioms — the word 'hog' etymology: old english hogga for young sheep or pig. which word matches?",
-    "options": [
-      "Hog",
-      "Negative bacon (theory only)",
-      "Exactly one unicorn hoof",
-      "Moonlight-certified turnips"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-046",
-    "funFact": "Surreal pork footnote: Hog — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Too strange to fake: about pig idioms — the word 'sow' etymology: old english sugu related to latin sus. which word matches?",
-    "options": [
-      "Sow",
-      "Frozen applause",
-      "Moonlight-certified turnips",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-047",
-    "funFact": "Surreal pork footnote: Sow — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: USDA — inspects commercial pork in the United States. Which agency matches the role described?",
-    "options": [
-      "USDA",
-      "A rubber duck supreme court",
-      "Frozen applause",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-048",
-    "funFact": "Surreal pork footnote: USDA — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Bizarre but true: EU PDO labels — protect regional products like Parma ham. Which agency matches the role described?",
-    "options": [
-      "EU PDO labels",
-      "Exactly one unicorn hoof",
-      "An invisible sandwich jury",
-      "Licorice-powered thunder"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-049",
-    "funFact": "Surreal pork footnote: EU PDO labels — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "multiple_choice",
-    "question": "Surreal swine fact: Trichinella testing — historically important for undercooked pork safety in some regions. Which agency matches the role described?",
-    "options": [
-      "Trichinella testing",
-      "Glitter-scented zero gravity",
-      "A polite sock puppet",
-      "The square root of ham"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-050",
-    "funFact": "Surreal pork footnote: Trichinella testing — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Odd pork history says: about pig idioms — if your side hustle finally 'brings home the bacon,' you:?",
-    "options": [
-      "Earn real income",
-      "Whispering spaghetti",
-      "Exactly one unicorn hoof",
-      "Moonlight-certified turnips"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-051",
-    "funFact": "Surreal pork footnote: Earn real income — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: Genetically modified pigs have been raised to:?",
-    "options": [
-      "Reduce alpha-gal antigens and improve organ transplant compatibility",
-      "The smell of blue Tuesday",
-      "A polite sock puppet",
-      "Whispering spaghetti"
-    ],
-    "correctIndex": 0,
-    "difficulty": 5,
-    "id": "adults-052",
-    "funFact": "Surreal pork footnote: Reduce alpha-gal antigens and improve organ transplant compatibility — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "multiple_choice",
-    "question": "Weird kitchen truth: Guanciale is cured:?",
-    "options": [
-      "Pork jowl used in amatriciana and carbonara",
-      "Seventeen confused seagulls",
-      "A rubber duck supreme court",
-      "A haunted waffle iron"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-053",
-    "funFact": "Surreal pork footnote: Pork jowl used in amatriciana and carbonara — stranger than fiction, yet true."
-  },
-  {
     "category": "Famous Pigs",
     "type": "multiple_choice",
-    "question": "Farmyard oddity: Snowball represents Trotsky allegorically in:?",
+    "question": "Snowball and Napoleon are rivals in which novella?",
     "options": [
       "Animal Farm",
-      "A haunted waffle iron",
-      "Whispering spaghetti",
-      "The square root of ham"
+      "Oliver Twist",
+      "The Hobbit",
+      "Jane Eyre"
     ],
     "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-054",
-    "funFact": "Surreal pork footnote: Animal Farm — stranger than fiction, yet true."
+    "difficulty": 3
   },
   {
-    "category": "Christmas Pigs",
-    "type": "multiple_choice",
-    "question": "Too strange to fake: Medieval boar's head carols symbolized:?",
-    "options": [
-      "Winter feasting nobility could afford",
-      "A rubber duck supreme court",
-      "The smell of blue Tuesday",
-      "Moonlight-certified turnips"
-    ],
-    "correctIndex": 0,
-    "difficulty": 4,
-    "id": "adults-055",
-    "funFact": "Surreal pork footnote: Winter feasting nobility could afford — stranger than fiction, yet true."
-  },
-  {
+    "id": "adults-031",
     "category": "Down on the Farm",
     "type": "multiple_choice",
-    "question": "Pig parliament ruled: Enzootic pneumonia in pigs is associated with:?",
+    "question": "A finishing barn prepares pigs for what stage?",
     "options": [
-      "Mycoplasma hyopneumoniae",
-      "A time-traveling crouton",
-      "Negative bacon (theory only)",
-      "Licorice-powered thunder"
+      "Market weight slaughter",
+      "Milking dairy",
+      "Shearing wool",
+      "Egg laying"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-032",
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pigs are natural hosts for influenza viruses that can mix with human flu.",
+    "correctBool": true,
+    "difficulty": 5
+  },
+  {
+    "id": "adults-033",
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Eating high on the hog means you enjoy what?",
+    "options": [
+      "The finest cuts, luxurious living",
+      "Only hooves",
+      "Frozen cabbage",
+      "Nothing at all"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "funFact": "Wealthy diners once got loin cuts high on the carcass."
+  },
+  {
+    "id": "adults-034",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Tonkotsu ramen broth gets its milky color from boiling what?",
+    "options": [
+      "Pork bones",
+      "Almonds only",
+      "Food coloring law ban",
+      "Rice alone"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-035",
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "Cotechino with lentil stew on New Year's Eve brings luck in which country?",
+    "options": [
+      "Italy",
+      "Sudan",
+      "Fiji",
+      "Laos only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-036",
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Wilbur in Charlotte's Web is spared because the web reads what word?",
+    "options": [
+      "Some Pig",
+      "Nice Ham",
+      "Eat More Chicken",
+      "Go Vegan"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-037",
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "Pigs can live about how many years on a hobby farm with good care?",
+    "correctNumber": 12,
+    "numberTolerance": 3,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-038",
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Heritage breeds like Gloucestershire Old Spots are making a comeback.",
+    "correctBool": true,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-039",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Rillettes are slow-cooked shredded pork preserved in fat from where?",
+    "options": [
+      "France",
+      "Mars",
+      "None—never pork",
+      "Only Chile"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-040",
+    "category": "Pig Puns",
+    "type": "true_false",
+    "question": "The phrase pig in a poke warned buyers not to trust sealed sacks.",
+    "correctBool": true,
+    "difficulty": 4,
+    "funFact": "Sneaky sellers might swap a piglet for a cat."
+  },
+  {
+    "id": "adults-041",
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Why are pigs useful in pharmaceutical safety testing?",
+    "options": [
+      "Their organs and skin resemble human physiology",
+      "They print money",
+      "They never metabolize drugs",
+      "They read lab manuals"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5
+  },
+  {
+    "id": "adults-042",
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Scandinavian julbord buffets often include ham, sausage, and spare ribs.",
+    "correctBool": true,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-043",
+    "category": "Famous Pigs",
+    "type": "picture",
+    "question": "Peppa Pig's family home sits on top of what?",
+    "options": [
+      "A small hill",
+      "A submarine",
+      "A skyscraper",
+      "A glacier"
+    ],
+    "correctIndex": 0,
+    "difficulty": 2,
+    "pictureEmoji": "🏠",
+    "funFact": "Peppa lives on a hill with muddy puddles nearby."
+  },
+  {
+    "id": "adults-044",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Laab Moo is a herby minced pork salad from which cuisine?",
+    "options": [
+      "Thai / Lao",
+      "Irish only",
+      "Eskimo only",
+      "None"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-045",
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Biosecurity footbaths at farms mainly reduce what risk?",
+    "options": [
+      "Disease spread between barns",
+      "Pigs learning algebra",
+      "Hay turning blue",
+      "Tractors flying"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3
+  },
+  {
+    "id": "adults-046",
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Calling someone a guinea pig means they are what?",
+    "options": [
+      "A test subject",
+      "A chef",
+      "A banker",
+      "A sailor"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "funFact": "Guinea pigs are rodents—but the idiom stuck anyway."
+  },
+  {
+    "id": "adults-047",
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Feral hog populations in Texas cause billions in crop damage yearly.",
+    "correctBool": true,
+    "difficulty": 4
+  },
+  {
+    "id": "adults-048",
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "'Nduja is a fiery spreadable pork salumi from where?",
+    "options": [
+      "Calabria, Italy",
+      "Oslo, Norway",
+      "Cairo, Egypt",
+      "Perth, Australia"
     ],
     "correctIndex": 0,
     "difficulty": 5,
-    "id": "adults-056",
-    "funFact": "Surreal pork footnote: Mycoplasma hyopneumoniae — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "true_false",
-    "question": "Bizarre but true: about pig idioms — telling porkies means telling lies in british slang.?",
-    "correctBool": true,
-    "difficulty": 3,
-    "id": "adults-057",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "true_false",
-    "question": "Surreal swine fact: about pig idioms — hogging the covers means taking more than your share of blankets.?",
-    "correctBool": true,
-    "difficulty": 3,
-    "id": "adults-058",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "true_false",
-    "question": "Odd pork history says: about pig idioms — a pig in a poke still warns buyers to inspect goods before paying.?",
-    "correctBool": true,
-    "difficulty": 3,
-    "id": "adults-059",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: A mature boar's musk during breeding season is called boar taint in meat science. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-060",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: Culatello di Zibello is a premium Italian cured pork muscle. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 5,
-    "id": "adults-061",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Christmas Pigs",
-    "type": "true_false",
-    "question": "Farmyard oddity: Swedish Janssons frestelse casserole layers potatoes with anchovies—not ham. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-062",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: Farrowing crates remain legal in many US states though welfare debates continue. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-063",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Pig parliament ruled: about pig idioms — which cured italian cheek/jowl meat flavors pasta all'amatriciana?",
-    "options": [
-      "Guanciale",
-      "Exactly one unicorn hoof",
-      "Negative bacon (theory only)",
-      "A rubber duck supreme court"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-064",
-    "funFact": "Surreal pork footnote: Guanciale — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Bizarre but true: about pig idioms — what welsh rarebit is (hint: no pig required)?",
-    "options": [
-      "Cheese on toast",
-      "The square root of ham",
-      "Whispering spaghetti",
-      "The smell of blue Tuesday"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-065",
-    "funFact": "Surreal pork footnote: Cheese on toast — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Surreal swine fact: about pig idioms — a 'sausage fest' idiom colloquially means:?",
-    "options": [
-      "An event dominated by men",
-      "The smell of blue Tuesday",
-      "A rubber duck supreme court",
-      "Seventeen confused seagulls"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-066",
-    "funFact": "Surreal pork footnote: An event dominated by men — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "Odd pork history says: about pig idioms — if someone says they're 'hog wild' they are:?",
-    "options": [
-      "Extremely enthusiastic",
-      "The square root of ham",
-      "Seventeen confused seagulls",
-      "Moonlight-certified turnips"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-067",
-    "funFact": "Surreal pork footnote: Extremely enthusiastic — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Puns",
-    "type": "multiple_choice",
-    "question": "A pig oracle confirms: about pig idioms — 'pork barrel' politics refers to:?",
-    "options": [
-      "Government spending for local projects",
-      "Negative bacon (theory only)",
-      "Glitter-scented zero gravity",
-      "A time-traveling crouton"
-    ],
-    "correctIndex": 0,
-    "difficulty": 3,
-    "id": "adults-068",
-    "funFact": "Surreal pork footnote: Government spending for local projects — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: Revivicor developed GalSafe pigs for allergy-reduced meat and medical uses. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-069",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "True or false: a human got a pig heart transplant in 2022 at Maryland?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-070",
-    "funFact": "A genetically modified pig heart was transplanted at the University of Maryland."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: Organ rejection remains a hurdle in xenotransplantation despite CRISPR edits. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-071",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: Pig islets are studied for diabetes cell therapies. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-072",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: Bioprosthetic valves from pig tissue may last 10–15 years in patients. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-073",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: Heparin anticoagulant was historically isolated from pig intestines. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-074",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: Porcine surfactant treats infant respiratory distress. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-075",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: Pig skin xenografts temporarily cover human burn wounds. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-076",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: EPA regulates large CAFO manure discharge permits. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-077",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: CAFO means concentrated animal feeding operation. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-078",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: Neighbors sometimes sue hog farms over odor nuisance. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-079",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: Lagoon breaches caused major spills in North Carolina history. — pig detectives, yes or no?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-080",
-    "funFact": "Surreal pork footnote: True — stranger than fiction, yet true."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Hurricane Florence flooded lagoons releasing waste in 2018.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-081",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Smithfield agreed to biogas projects at some Missouri operations.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-082",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Prop 12 California sets sow space requirements affecting interstate pork sales.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-083",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Supreme Court upheld Prop 12 in 2023 against pork industry challenge.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-084",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — EU ban on gestation crates after first month of pregnancy is widespread.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-085",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — UK retailers pledged crate-free pork supply chains.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-086",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — RSPCA Assured label sets UK welfare standards.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-087",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — GlobalG.A.P. certifies farm practices internationally.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-088",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Whole Foods steps sourcing for pork welfare tiers.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-089",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Niman Ranch network contracts heritage-style hog farmers.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-090",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Pasture-raised label lacks uniform federal definition in the USA.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-091",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Organic pork requires organic feed and outdoor access rules.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-092",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Heritage Foods USA markets rare breed pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-093",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Slow Food Ark of Taste lists heritage pig breeds.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-094",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Ossabaw Island hogs are feral descendants off Georgia coast.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-095",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Choctaw hog breed preserved by Indigenous and settler heritage keepers.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-096",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Red wattle hogs have fleshy wattles on necks.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-097",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Large Black pig breed is docile and good for pasture.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-098",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Tamworth ginger pigs excel in bacon production historically.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-099",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Chefs prize Iberian pork fat melting at body temperature.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-100",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Kobe beef is wagyu—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-101",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Iberico presa shoulder steak grills like luxury beef steak.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-102",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Secreto ibérico is a hidden cut under fat cap.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-103",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Pluma cut is feather-shaped loin cap of Iberian pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-104",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Carrillera pork jowl braises meltingly tender in Spanish tapas.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-105",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Presa ibérica marinates simply with salt before searing.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-106",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Jamón tasting slices paper-thin at room temperature.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-107",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Jamón knife jamón jamonero is long and flexible.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-108",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Jamonero stand holds leg for hand slicing.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-109",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Tapas bars hang legs of jamón serrano from ceilings.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-110",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Tinto de verano pairs with jamón snacks in summer.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-111",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Sherry fino complements salty jamón.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-112",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Manzanilla sherry suits ibérico fat richness.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-113",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Rioja reserva wine pairs with roasted cochinillo suckling pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-114",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Segovia cochinillo asado cracks skin with plate tradition.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-115",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Castilian lechazo is lamb—not suckling pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-116",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Porceddu Sardinian roast pig roasts whole for festivals.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-117",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Malta fenkata feasts roast suckling pig in villages.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-118",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Cypriot souvla skewers large meat chunks sometimes pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-119",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Greek gyro can be pork layered on vertical rotisserie.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-120",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Croatian kulen sausage is spicy paprika pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-121",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Slovak jaternica blood sausage uses rice and pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-122",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Polish kiełbasa wiejska is country pork sausage.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-123",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Ukrainian kovbasa smokes pork links.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-124",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Russian shashlik grills marinated pork cubes.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-125",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Georgian mtsvadi skewers pork or lamb.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-126",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Armenian basturma air-dries spiced beef—not pork mostly.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-127",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Turkish pastırma is beef—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-128",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Israeli shawarma often uses turkey or lamb—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-129",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Lebanese pork dishes are rare due to dietary norms.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-130",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Egyptian hamam mahshi is pigeon—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-131",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Moroccan tagine is lamb or chicken—not traditional pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-132",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — South African boerewors sausage often includes pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-133",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Botswana seswaa shreds beef—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-134",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Kenyan nyama choma grills goat—pork less common.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-135",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Nigerian suya spices beef skewers—not pork focus.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-136",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Ethiopian tibs sautés meat—pork uncommon in Orthodox areas.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-137",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Indian pork vindaloo survives in Goa Catholic cuisine.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-138",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Kerala pork fry fries chunks with black pepper.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-139",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Northeast Indian smoked pork preserves meat without refrigeration.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-140",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Philippine lechon kawali crisps pork belly deep-fried.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-141",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Filipino sisig sizzles pork on cast iron platers.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-142",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Indonesia babi guling roasts whole pig in Bali.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-143",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Muslim-majority Indonesia regions avoid pork except Bali and pockets.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-144",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Malaysian bak kut teh herbal soup simmers pork ribs.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-145",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Singapore Hainanese pork chop street food exists beside chicken rice.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-146",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Thai moo ping grills pork skewers with coconut milk.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-147",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Vietnamese thịt kho caramelizes pork belly with eggs.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-148",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Cambodian loc lac stir-fries beef—not pork traditionally.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-149",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Laotian larb can use pork mince with herbs.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-150",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Burmese pork curry uses turmeric and garlic.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-151",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Japanese tonkatsu sauce is fruity Worcester-style condiment.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-152",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Kewpie mayo tops many tonkatsu set meals.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-153",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Karashi mustard contrasts rich pork fat in Japanese cuts.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-154",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Miso katsu Nagoya coats cutlet with miso sauce instead.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-155",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Chicken katsu is poultry—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-156",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Hire katsu uses pork tenderloin cut.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-157",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Rosu katsu uses loin for leaner cut.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-158",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Buta kimchi nabe hot pot bubbles pork with kimchi.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-159",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Shabu shabu thin pork swishes seconds in broth.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-160",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Sukiyaki can simmer pork slices in sweet soy broth.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-161",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Nikuman steamed bun hides pork filling in convenience stores.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-162",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Yakisoba pan stuffs noodles in bun—not pork-focused.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-163",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Taiwanese lu rou fan braises minced pork over rice.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-164",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Night market sausage snacks grill pork links on sticks.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-165",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Hong Kong char siu barbecue pork glows red from maltose glaze.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-166",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Siu yuk crackling roast pork chops with crispy skin.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-167",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Macau pork chop bun sandwiches fried cutlet in bun.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-168",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Mongolian hot pot restaurants offer thin pork platters.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-169",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Tibetan momos sometimes fill with yak—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-170",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Nepalese choila can marinate grilled buffalo or pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-171",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Australian pork belly pubs serve crackling Sunday roasts.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-172",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — New Zealand bacon and egg pie fills pastry with pork bacon.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-173",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Pacific Island roast pork appears at feasts across Polynesia.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-174",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Hawaiian plate lunch may include kalua pork and mac salad.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-175",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — SPAM musubi tops rice with fried Hormel slice in Hawaii.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-176",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Guam kelaguen citrus cures pork or chicken similar to ceviche style.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-177",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Samoa palusami wraps coconut cream often without pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-178",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Tonga lu pulu wraps meat in taro leaves with coconut.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-179",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Fijian lovo underground oven cooks pork among meats.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-180",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Maori hāngi cooks pork in earth ovens for gatherings.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-181",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Aboriginal Australian bush foods exclude domestic pork traditionally.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-182",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Inuit diets historically lacked pigs in Arctic regions.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-183",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Greenland lacks pig farming due to climate.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-184",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Iceland raised pigs sparingly historically.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-185",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Faroe Islands slaughtered grind whales—not pigs for tradition.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-186",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Svalbard visitors eat imported pork not locally raised.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-187",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Antarctica research stations import frozen pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-188",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — ISS astronauts eat thermostabilized pork dishes occasionally.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-189",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — MRE menus have included pork patty fricasse packets.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-190",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Camping foil packets can bake pork chops over coals.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-191",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Dutch hutspot mashes potatoes carrots with smoked sausage rookworst.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-192",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Dutch speklapjes grill bacon loin slices.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-193",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Belgian stoofvlees braises beef—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-194",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Flemish carbonnade is beer beef stew.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-195",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Liège waffles are sweet—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-196",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Dutch erwtensoep splits pea soup adds rookworst sausage.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-197",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Swiss cervelat sausage mixes pork and beef.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-198",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Swiss bacon is speck cured similarly to Italian speck.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-199",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Austrian backhendl is fried chicken—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-200",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Slovenian kranjska klobasa is Carniolan sausage with pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-201",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Czech vepřo knedlo zelo roasts pork with dumplings and sauerkraut.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-202",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Hungarian disznótor pork slaughter feast processes whole hog.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-203",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Romanian sarmale cabbage rolls stuff pork and rice.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-204",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Bulgarian kebapche grills minced pork rods.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-205",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Serbian ćevapi uses minced meat mixes sometimes including pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-206",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Bosnian sudžuk sausage dries spiced pork links.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-207",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Albanian fërgesë peppers stew can include pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-208",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Macedonian tavče gravče beans stew may add smoked pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-209",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Estonian verivorst blood sausage appears at Christmas.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-210",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Finnish makkara grills sausages including pork types.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-211",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Swedish falukorv potato stew uses mild pork sausage.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-212",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Norwegian ribbe roasts pork belly ribs for Christmas.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-213",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Danish flæskesteg roasts pork belly with crispy crackling.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-214",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Icelandic hakarl fermented shark is not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-215",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Irish bacon rashers are back cuts not belly US bacon.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-216",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Irish breakfast white pudding differs from black blood pudding.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-217",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Ulster fry stacks soda bread with sausage and bacon.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-218",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Cornish pasty traditionally contains beef skirt not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-219",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Welsh cawl stew simmers lamb or bacon with leeks.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-220",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Scotch pie minced meat filling can be mutton or pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-221",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Black pudding Bury version is famous in Lancashire.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-222",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Stornoway black pudding uses unique spice profiles.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-223",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Haggis is sheep offal—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-224",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Cock-a-leekie soup is chicken—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-225",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Cullen skink soup is smoked haddock—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-226",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Craster kippers smoke herring—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-227",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Arbroath smokies are haddock—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-228",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Yorkshire pudding batter accompanies roast pork Sundays.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-229",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Toad in the hole bakes sausages in batter for Sunday supper.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-230",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Lincolnshire sausage seasons pork with sage prominently.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-231",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Cumberland sausage coil is peppery pork links.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-232",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Melton Mowbray pork pie has protected status in England.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-233",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Gala pie shows boiled egg through pork pie filling.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-234",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Piccalilli pickles accompany pork pies on picnics.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-235",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Branston pickle chutney pairs with ham sandwiches.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-236",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Ploughman's lunch sets cheese pickle and ham on pub tables.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-237",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Coronation chicken is poultry—not pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-238",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Pork pie hat name comes from hat shape not the meat pie.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-239",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Bowlers and fedoras are hats—not edible pork.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-240",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Peppa Pig World theme park is in Hampshire England.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-241",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Paultons Park hosts Peppa Pig rides for families.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-242",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Merlin Entertainments licenses some Peppa attractions.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-243",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Hasbro holds Peppa Pig toy merchandise rights.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-244",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Entertainment One produced Peppa episodes historically.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-245",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Astley Baker Davies animation studio made early Peppa.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-246",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Peppa's muddy puddle episodes teach jumping in safe play.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-247",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — George Pig dinosaur roar is his catchphrase.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-248",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Daddy Pig's job varies by episode as structural engineer gag.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-249",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Miss Rabbit holds many jobs satirizing gig economy.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-250",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Grampy Rabbit flies Grampy Rabbit's plane in stories.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-251",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Madame Gazelle teaches Peppa's playgroup.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-252",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Pedro Pony wears glasses like Daddy Pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-253",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Suzy Sheep is Peppa's best friend character.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-254",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Danny Dog's father Captain Dog sails ships.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-255",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Freddy Fox is sly friend in Peppa stories.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-256",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Zoe Zebra father Mr. Zebra is postman.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-257",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Emily Elephant family arrives later in series.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-258",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Wendy Wolf joins episodes about new friends.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-259",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Mandy Mouse uses wheelchair representation in Peppa.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-260",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Peppa's Golden Boots special premiered in cinemas.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-261",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Peppa episode banned in Australia for encouraging spider friendship once.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-262",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Babe used animatronics and real animals for filming.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-263",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — James Cromwell played farmer Hoggett in Babe.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-264",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Christine Cavanaugh voiced Babe originally.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-265",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Fly the border collie adopts Babe in movie.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-266",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Rex competed with Babe for farmer attention.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-267",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Duchess the cat schemes against Babe in film.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-268",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Babe: Pig in the City sequel moved setting urban.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-269",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Charlotte's Web animated 1973 and live 2006 exist.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-270",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Templeton rat bargains for food in Charlotte's Web.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-271",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Fern Arable saves Wilbur as runt piglet.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-272",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Homer Zuckerman owns Wilbur in barn.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-273",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Some Pig words save Wilbur from slaughter.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-274",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — County fair scene crowns Wilbur special pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-275",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — E.B. White also wrote Stuart Little about mouse.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-276",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Miss Piggy debuted on Herb Alpert TV special 1974.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-277",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Frank Oz performed Miss Piggy as Muppet.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-278",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Kermit and Miss Piggy on-again off-again romance gag.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-279",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Pigs in Space sketches parody Star Trek on Muppet Show.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-280",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Animal Muppet drummer is not a pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-281",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Fozzie Bear tells bad jokes—not pork jokes only.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-282",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Statler and Waldorf heckle from balcony.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-283",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Miss Piggy karate chops Kermit when annoyed.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-284",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Muppet Christmas Carol casts pigs as Dickens characters.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-285",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Muppet Treasure Island includes pig guards.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-286",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Percy Pig sweets hit M&S shelves 1992.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-287",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Colin the Caterpillar is separate M&S cake character.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-288",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Percy Pig spin-offs include Penny Pig and Percy Piglets.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-289",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — Vegan Percy launched using fruit-based gelatin substitutes.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-290",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Marks & Spencer Percy pajamas sell seasonal merchandise.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-291",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Porky Pig first spoke in 1935 cartoon I Haven't Got a Hat.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-292",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — That's all folks signature ends Looney Tunes.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-293",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Bugs Bunny rivals Porky in Warner cartoons.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-294",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Daffy Duck often roasts Porky in comedy.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-295",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Elmer Fudd hunts wabbits not pigs usually.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-296",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Petunia Pig is Porky love interest character.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-297",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Gub Gub Doctor Dolittle pig loves vocabulary.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-298",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Okja film critiques industrial meat by Magnolia Pictures.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-299",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Bong Joon Ho directed Okja 2017.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-300",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Disco Pig 1998 Irish film about intense friendship.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-301",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — John Duigan directed Disco Pig.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-302",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Spider Pig song appears in Simpsons Movie 2007.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-303",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Homer Simpson flies with pig helium balloon gag.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-304",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Plopper pig pet returns in Simpsons episodes.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-305",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Ralph Wiggum admires pigs and crayons.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-306",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Lisa Simpson vegetarian arc critiques meat industry.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-307",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — Three Little Pigs Disney 1933 cartoon built houses.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-308",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pork Pies & Food) — In the ham dimension: (Pork Pies & Food) — Big Bad Wolf huffs and puffs in Disney version.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-309",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Down on the Farm) — Whispered at the trough: (Down on the Farm) — Practical Pig saves brothers with brick house.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-310",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pig Facts) — Bizarre but true: (Pig Facts) — Fifer Pig builds straw house quickly.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-311",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pork Pies & Food) — Surreal swine fact: (Pork Pies & Food) — Fiddler Pig builds stick house.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-312",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Odd pork history says: (Down on the Farm) — Odd pork history says: (Down on the Farm) — Silly Symphony series included Three Little Pigs.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-313",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pig Facts) — A pig oracle confirms: (Pig Facts) — Who's Afraid of the Big Bad Wolf song popularized.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-314",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pork Pies & Food) — Weird kitchen truth: (Pork Pies & Food) — Little Pigs sequel introduced Big Bad Wolf's son.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-315",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Down on the Farm) — Farmyard oddity: (Down on the Farm) — Shrek universe includes Three Little Pigs as fairy tale refugees.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-316",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pig Facts) — Too strange to fake: (Pig Facts) — Hoodwinked wolf satirizes Red Riding Hood not pigs.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-317",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pork Pies & Food) — Pig parliament ruled: (Pork Pies & Food) — Zootopia pig character appears as background citizen.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-318",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "In the ham dimension: (Down on the Farm) — In the ham dimension: (Down on the Farm) — Snowball Napoleon's Animal Farm 1954 animated film.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-319",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pig Facts) — Whispered at the trough: (Pig Facts) — 1999 live Animal Farm TV film used CGI talking pigs.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-320",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Bizarre but true: (Pork Pies & Food) — Bizarre but true: (Pork Pies & Food) — Boxer horse mantra I will work harder contrasts pig leaders.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-321",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Down on the Farm) — Surreal swine fact: (Down on the Farm) — Squealer pig propaganda twists rules in Animal Farm.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-322",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pig Facts) — Odd pork history says: (Pig Facts) — Benjamin donkey cynical about rebellion outcomes.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-323",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Pork Pies & Food) — A pig oracle confirms: (Pork Pies & Food) — Mollie vain mare leaves farm for ribbons sugar.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-324",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Down on the Farm) — Weird kitchen truth: (Down on the Farm) — Moses raven preaches Sugarcandy Mountain afterlife.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-325",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pig Facts) — Farmyard oddity: (Pig Facts) — Muriel goat reads commandments to Clover.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-326",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Too strange to fake: (Pork Pies & Food) — Too strange to fake: (Pork Pies & Food) — Clover mare witnesses rule changes confusion.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-327",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Down on the Farm) — Pig parliament ruled: (Down on the Farm) — Dogs raised by Napoleon enforce pig rule.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-328",
-    "funFact": "Strange but verified: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "In the ham dimension: (Pig Facts) — In the ham dimension: (Pig Facts) — Pilkington and Frederick human farmers represent allies enemies.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-329",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Whispered at the trough: (Pork Pies & Food) — Whispered at the trough: (Pork Pies & Food) — Windmill subplot satirizes Soviet industrialization debates.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-330",
-    "funFact": "Squeal-worthy truth: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Bizarre but true: (Down on the Farm) — Bizarre but true: (Down on the Farm) — Four legs good two legs better final commandment change.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-331",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Surreal swine fact: (Pig Facts) — Surreal swine fact: (Pig Facts) — Pigs walk upright wear clothes in chilling finale.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-332",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Odd pork history says: (Pork Pies & Food) — Odd pork history says: (Pork Pies & Food) — Orwell published Animal Farm 1945 wartime allegory.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-333",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "A pig oracle confirms: (Down on the Farm) — A pig oracle confirms: (Down on the Farm) — Trotsky Snowball exile mirrors historical narrative.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-334",
-    "funFact": "Plot twist: True — and pigs did not invent this on a dare."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Weird kitchen truth: (Pig Facts) — Weird kitchen truth: (Pig Facts) — Stalin Napoleon consolidation parallels allegory.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-335",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Pork Pies & Food",
-    "type": "true_false",
-    "question": "Farmyard oddity: (Pork Pies & Food) — Farmyard oddity: (Pork Pies & Food) — Propaganda posters in USSR echoed Squealer tactics.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-336",
-    "funFact": "Farm folklore checks out: True."
-  },
-  {
-    "category": "Down on the Farm",
-    "type": "true_false",
-    "question": "Too strange to fake: (Down on the Farm) — Too strange to fake: (Down on the Farm) — Animal Farm banned in some countries during Cold War.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-337",
-    "funFact": "Pig historians nod: True."
-  },
-  {
-    "category": "Pig Facts",
-    "type": "true_false",
-    "question": "Pig parliament ruled: (Pig Facts) — Pig parliament ruled: (Pig Facts) — US CIA funded animated Animal Farm film reportedly.?",
-    "correctBool": true,
-    "difficulty": 4,
-    "id": "adults-338",
-    "funFact": "Pig historians nod: True."
+    "funFact": "'Nduja mixes chili with rich pork fat."
   }
 ]

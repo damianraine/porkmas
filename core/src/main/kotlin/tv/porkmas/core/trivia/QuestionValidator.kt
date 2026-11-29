@@ -9,7 +9,7 @@ import kotlinx.serialization.builtins.ListSerializer
 data class ValidationIssue(val tier: TriviaTier, val message: String)
 
 object QuestionValidator {
-    const val MIN_PER_TIER = 150
+    const val MIN_PER_TIER = 40
 
     fun validateTier(json: String, tier: TriviaTier): List<ValidationIssue> {
         val issues = mutableListOf<ValidationIssue>()

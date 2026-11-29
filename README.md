@@ -36,7 +36,7 @@ The app reads `versionCode` / `versionName` from the GitHub **`continuous`** rel
 | `content/questions/*.json` | Question banks (source of truth; copied into APK assets) |
 | `content/songs/` | Archived song production metadata (not shipped in the APK) |
 | `scripts/generate_questions.py` | Regenerate / extend trivia JSON |
-| `scripts/validate_questions.py` | CI validation (≥150 per tier) |
+| `scripts/validate_questions.py` | CI validation (≥40 per tier, no template artifacts) |
 | `app/porkmas-sideload.jks` | Public sideload signing key (password in `app/build.gradle.kts`) |
 
 ## Build locally
