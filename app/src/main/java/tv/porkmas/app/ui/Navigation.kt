@@ -1,5 +1,8 @@
 package tv.porkmas.app.ui
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import tv.porkmas.core.model.TriviaTier
 
@@ -17,7 +20,7 @@ sealed interface PorkRoute {
 
 class PorkNavigator : ViewModel() {
     private val stack = ArrayDeque<PorkRoute>().apply { add(PorkRoute.MainMenu) }
-    var route: PorkRoute = PorkRoute.MainMenu
+    var route by mutableStateOf<PorkRoute>(PorkRoute.MainMenu)
         private set
 
     fun push(route: PorkRoute) {

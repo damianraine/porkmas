@@ -15,6 +15,7 @@ android {
         applicationId = "tv.porkmas.app"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         versionCode = providers.gradleProperty("porkmasVersionCode").orNull?.toInt()
             ?: libs.versions.appVersionCode.get().toInt()
         versionName = providers.gradleProperty("porkmasVersionName").orNull
@@ -100,6 +101,21 @@ dependencies {
     implementation(libs.media3.ui)
     coreLibraryDesugaring(libs.desugar)
     debugImplementation(libs.compose.ui.tooling)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation("androidx.compose.runtime:runtime")
+    testImplementation(libs.kotlin.test.junit5)
+    testRuntimeOnly(libs.junit.platform.launcher)
+    androidTestImplementation(platform(libs.compose.bom))
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test:rules:1.6.1")
+    androidTestImplementation(libs.compose.ui)
+    androidTestImplementation(libs.activity.compose)
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
+}
+
+tasks.withType<Test> {
+    useJUnitPlatform()
 }
 
 tasks.register<Copy>("exportApk") {

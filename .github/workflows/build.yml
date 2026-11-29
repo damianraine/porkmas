@@ -57,7 +57,7 @@ jobs:
           PORKMAS_VERSION_NAME: ${{ steps.appver.outputs.name }}
         run: |
           set -euo pipefail
-          ./gradlew :core:test :app:assembleRelease exportApk --stacktrace \
+          ./gradlew :core:test :app:testDebugUnitTest :app:assembleRelease exportApk --stacktrace \
             -PporkmasVersionCode="${PORKMAS_VERSION_CODE}" \
             -PporkmasVersionName="${PORKMAS_VERSION_NAME}"
           printf 'versionCode=%s\nversionName=%s\n' "${PORKMAS_VERSION_CODE}" "${PORKMAS_VERSION_NAME}" > dist/version-meta.properties
