@@ -1,0 +1,14 @@
+{
+  "$comment": "Drop finished tracks into app/src/main/assets/music/, LRC into app/src/main/assets/lyrics/, and update app/src/main/assets/songs.json",
+  "version": 1,
+  "songs": [
+    {
+      "id": "unique-id",
+      "title": "Display title",
+      "filename": "track.mp3",
+      "durationMs": 180000,
+      "parodyOf": "Theme hint only — not the original song title",
+      "lyricsFile": "track.lrc"
+    }
+  ]
+}

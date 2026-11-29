@@ -70,8 +70,6 @@ fun PorkmasRoot(app: PorkmasApp) {
     val volume by app.settings.musicVolume.collectAsStateWithLifecycle(initialValue = 0.75f)
     val muted by app.settings.musicMuted.collectAsStateWithLifecycle(initialValue = false)
     val nowPlaying by app.music.nowPlaying.collectAsStateWithLifecycle()
-    val trackIndex by app.music.trackIndex.collectAsStateWithLifecycle()
-
     LaunchedEffect(volume, muted) {
         app.music.setVolume(volume, muted)
     }
@@ -123,8 +121,7 @@ fun PorkmasRoot(app: PorkmasApp) {
         )
         is PorkRoute.MiniGame -> MiniGameHost(route.id, onBack = { navigator.pop() })
         PorkRoute.Jukebox -> JukeboxScreen(
-            songs = app.music.songs,
-            currentIndex = trackIndex,
+            music = app.music,
             onSkip = { app.music.skipNext() },
             onBack = { navigator.pop() },
         )

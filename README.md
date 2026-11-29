@@ -14,7 +14,7 @@ Built and signed by GitHub Actions (same pattern as [NetSky](https://github.com/
 
 - **Kids / Family / Adults trivia** — team setup (2–6 teams), curly-tail category pursuit, multiple choice, true/false, guess-the-number, picture questions, optional timer.
 - **Piglet Playground** — seven D-pad mini-games for little trotters.
-- **Always-on music** — looping original Porkmas parody instrumentals (lyrics on the Jukebox).
+- **Always-on music** — looping playlist from `songs.json` (MP3 assets); Jukebox shows **timed LRC karaoke**.
 - **Reward pig** — jig, disco, conga, or (Adults) cartoon mooning celebrate; wrong answers get a muddy oink.
 
 ## Project layout
@@ -24,8 +24,10 @@ Built and signed by GitHub Actions (same pattern as [NetSky](https://github.com/
 | `app/` | Android TV Compose UI, music player, assets |
 | `core/` | Game logic (teams, scoring, question sessions) + unit tests |
 | `content/questions/*.json` | Question banks (source of truth; copied into APK assets) |
-| `content/songs/` | Playlist metadata, lyrics, `lyrics.md` |
-| `app/src/main/assets/music/*.ogg` | Rendered instrumental tracks |
+| `content/songs/` | Manifest schema + drop-in instructions |
+| `app/src/main/assets/songs.json` | Playlist manifest (title, filename, duration, LRC path) |
+| `app/src/main/assets/music/*.mp3` | Song audio (placeholder until owner vocals land) |
+| `app/src/main/assets/lyrics/*.lrc` | Karaoke timing for the Jukebox |
 | `scripts/generate_questions.py` | Regenerate / extend trivia JSON |
 | `scripts/validate_questions.py` | CI validation (≥150 per tier) |
 | `scripts/generate_songs.py` | Regenerate OGG instrumentals |
@@ -57,14 +59,15 @@ python3 scripts/generate_questions.py
 python3 scripts/validate_questions.py
 cp content/questions/*.json app/src/main/assets/questions/
 
-python3 scripts/generate_songs.py
 ```
+
+Add your finished **MP3 + LRC** files per `content/songs/README.md`.
 
 ## Art & audio notes
 
 UI pigs are **Compose vector/canvas** drawables so they stay sharp at 1080p/4K. Drop in richer illustrations under `app/src/main/res/` or extend `ui/components/` when custom art arrives.
 
-Songs are **procedural instrumentals** (no vocals in audio); sing along from **Jukebox** or `content/songs/lyrics.md`.
+A tiny **placeholder MP3** loops until owner-produced vocal tracks replace the manifest entries.
 
 ## Licence
 
