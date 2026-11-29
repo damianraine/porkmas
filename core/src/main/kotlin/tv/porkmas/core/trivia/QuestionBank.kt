@@ -58,7 +58,7 @@ class QuestionSession(
         }
         val q = remaining.removeAt(idx)
         usedIds += q.id
-        return q
+        return QuestionPlayShuffle.shuffleOptionsForPlay(q, random)
     }
 
     fun nextBonus(): Question? {
@@ -66,7 +66,7 @@ class QuestionSession(
         val idx = remaining.indices.maxByOrNull { remaining[it].points } ?: 0
         val q = remaining.removeAt(idx)
         usedIds += q.id
-        return q
+        return QuestionPlayShuffle.shuffleOptionsForPlay(q, random)
     }
 
     fun hasRepeat(id: String): Boolean = id in usedIds
