@@ -10,6 +10,14 @@ Sideload the rolling build:
 
 Built and signed by GitHub Actions (same pattern as [NetSky](https://github.com/damianraine/netsky)).
 
+### In-app updates
+
+The app reads `versionCode` / `versionName` from the GitHub **`continuous`** release notes (and `version-meta.properties` on the release). On launch and from **Settings → Update app** it downloads `porkmas.apk`, shows progress, and runs the Android TV installer (`PackageInstaller` + `FileProvider`).
+
+**Signing:** every release build uses the committed sideload keystore `app/porkmas-sideload.jks` (password in `app/build.gradle.kts`), matching [NetSky](https://github.com/damianraine/netsky) — no repo secret required. Updates install over the previous copy **only if** the same key signed both. If you ever sideloaded an APK signed with a different key, uninstall Porkmas once, then use **Update app**.
+
+**Android TV:** if install is blocked, allow **Install unknown apps** for Porkmas when prompted.
+
 ## What’s in the box
 
 - **Kids / Family / Adults trivia** — team setup (2–6 teams), curly-tail category pursuit, multiple choice, true/false, guess-the-number, picture questions, optional timer.
