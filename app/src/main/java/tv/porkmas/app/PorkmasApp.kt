@@ -5,6 +5,13 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -73,6 +80,7 @@ fun PorkmasRoot(app: PorkmasApp) {
     val volume by app.settings.musicVolume.collectAsStateWithLifecycle(initialValue = 0.75f)
     val muted by app.settings.musicMuted.collectAsStateWithLifecycle(initialValue = false)
     val nowPlaying by app.music.nowPlaying.collectAsStateWithLifecycle()
+    val route = navigator.route
     LaunchedEffect(volume, muted) {
         app.music.setVolume(volume, muted)
     }
@@ -86,76 +94,97 @@ fun PorkmasRoot(app: PorkmasApp) {
     val scope = androidx.compose.ui.platform.LocalContext.current
     val activity = scope as? MainActivity
 
-    when (val route = navigator.route) {
-        PorkRoute.MainMenu -> {
-            LaunchedEffect(Unit) { updates.checkOnLaunch() }
-            Box {
-                MainMenuScreen(nowPlaying) { navigator.push(it) }
-                updates.updatePrompt?.let { remote ->
-                    UpdatePromptOverlay(
-                        remote = remote,
-                        status = updates.updateStatus,
-                        updating = updates.updating,
-                        onUpdate = { updates.runUpdate() },
-                        onLater = { updates.dismissPrompt() },
-                    )
+    AnimatedContent(
+        targetState = route,
+        transitionSpec = {
+            val forward = stackDepth(route) >= stackDepth(initialState)
+            val enter = slideInHorizontally(tween(340)) { if (forward) it / 3 else -it / 3 } + fadeIn(tween(280))
+            val exit = slideOutHorizontally(tween(280)) { if (forward) -it / 4 else it / 4 } + fadeOut(tween(220))
+            enter togetherWith exit
+        },
+        label = "pork-route",
+    ) { active ->
+        when (active) {
+            PorkRoute.MainMenu -> {
+                LaunchedEffect(Unit) { updates.checkOnLaunch() }
+                Box {
+                    MainMenuScreen(nowPlaying) { navigator.push(it) }
+                    updates.updatePrompt?.let { remote ->
+                        UpdatePromptOverlay(
+                            remote = remote,
+                            status = updates.updateStatus,
+                            updating = updates.updating,
+                            onUpdate = { updates.runUpdate() },
+                            onLater = { updates.dismissPrompt() },
+                        )
+                    }
                 }
             }
-        }
-        is PorkRoute.TriviaSetup -> TriviaSetupScreen(
-            route.tier,
-            onStart = { setup ->
-                session.setup = setup
-                session.engine = TriviaEngine(setup, app.questions.questions(setup.tier))
-                navigator.push(PorkRoute.TriviaPlay(route.tier))
-            },
-            onBack = { navigator.pop() },
-        )
-        is PorkRoute.TriviaPlay -> {
-            val setup = session.setup ?: TriviaSetup(route.tier, 2, listOf("Team A", "Team B"))
-            val engine = session.engine ?: TriviaEngine(setup, app.questions.questions(setup.tier)).also {
-                session.engine = it
+            is PorkRoute.TriviaSetup -> TriviaSetupScreen(
+                active.tier,
+                onStart = { setup ->
+                    session.setup = setup
+                    session.engine = TriviaEngine(setup, app.questions.questions(setup.tier))
+                    navigator.push(PorkRoute.TriviaPlay(active.tier))
+                },
+                onBack = { navigator.pop() },
+            )
+            is PorkRoute.TriviaPlay -> {
+                val setup = session.setup ?: TriviaSetup(active.tier, 2, listOf("Team A", "Team B"))
+                val engine = session.engine ?: TriviaEngine(setup, app.questions.questions(setup.tier)).also {
+                    session.engine = it
+                }
+                TriviaPlayScreen(
+                    setup = setup,
+                    engine = engine,
+                    nowPlaying = nowPlaying,
+                    onFinish = { navigator.push(PorkRoute.TriviaWinner(active.tier)) },
+                    onHome = { navigator.goHome() },
+                )
             }
-            TriviaPlayScreen(
-                setup = setup,
-                engine = engine,
-                nowPlaying = nowPlaying,
-                onFinish = { navigator.push(PorkRoute.TriviaWinner(route.tier)) },
-                onHome = { navigator.goHome() },
+            is PorkRoute.TriviaWinner -> {
+                val setup = session.setup ?: TriviaSetup(active.tier, 2, listOf("Team A", "Team B"))
+                TriviaWinnerScreen(
+                    setup = setup,
+                    engine = session.engine,
+                    onHome = { navigator.goHome() },
+                )
+            }
+            PorkRoute.PlaygroundMenu -> PlaygroundMenuScreen(
+                onPick = { navigator.push(PorkRoute.MiniGame(it)) },
+                onBack = { navigator.pop() },
             )
-        }
-        is PorkRoute.TriviaWinner -> {
-            val setup = session.setup ?: TriviaSetup(route.tier, 2, listOf("Team A", "Team B"))
-            TriviaWinnerScreen(
-                setup = setup,
-                engine = session.engine,
-                onHome = { navigator.goHome() },
+            is PorkRoute.MiniGame -> MiniGameHost(active.id, onBack = { navigator.pop() })
+            PorkRoute.Jukebox -> JukeboxScreen(
+                music = app.music,
+                onSkip = { app.music.skipNext() },
+                onBack = { navigator.pop() },
             )
+            PorkRoute.Settings -> SettingsScreen(
+                volume = volume,
+                muted = muted,
+                versionLabel = updates.installedLabel,
+                updateStatus = updates.updateStatus,
+                updating = updates.updating,
+                onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
+                onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
+                onUpdate = {
+                    updates.dismissPrompt()
+                    updates.runUpdate()
+                },
+                onBack = { navigator.pop() },
+            )
+            PorkRoute.HowToPlay -> HowToPlayScreen(onBack = { navigator.pop() })
         }
-        PorkRoute.PlaygroundMenu -> PlaygroundMenuScreen(
-            onPick = { navigator.push(PorkRoute.MiniGame(it)) },
-            onBack = { navigator.pop() },
-        )
-        is PorkRoute.MiniGame -> MiniGameHost(route.id, onBack = { navigator.pop() })
-        PorkRoute.Jukebox -> JukeboxScreen(
-            music = app.music,
-            onSkip = { app.music.skipNext() },
-            onBack = { navigator.pop() },
-        )
-        PorkRoute.Settings -> SettingsScreen(
-            volume = volume,
-            muted = muted,
-            versionLabel = updates.installedLabel,
-            updateStatus = updates.updateStatus,
-            updating = updates.updating,
-            onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
-            onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
-            onUpdate = {
-                updates.dismissPrompt()
-                updates.runUpdate()
-            },
-            onBack = { navigator.pop() },
-        )
-        PorkRoute.HowToPlay -> HowToPlayScreen(onBack = { navigator.pop() })
     }
+}
+
+private fun stackDepth(route: PorkRoute): Int = when (route) {
+    PorkRoute.MainMenu -> 0
+    is PorkRoute.TriviaSetup -> 1
+    is PorkRoute.TriviaPlay -> 2
+    is PorkRoute.TriviaWinner -> 3
+    PorkRoute.PlaygroundMenu -> 1
+    is PorkRoute.MiniGame -> 2
+    PorkRoute.Jukebox, PorkRoute.Settings, PorkRoute.HowToPlay -> 1
 }

@@ -5,19 +5,23 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import tv.porkmas.app.data.MusicController
+import tv.porkmas.app.ui.BodyCopy
 import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
+import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.core.music.LrcParser
 
 @Composable
@@ -31,35 +35,33 @@ fun JukeboxScreen(
     val lyrics by music.lyrics.collectAsStateWithLifecycle()
     val song = music.songs.getOrNull(trackIndex)
     val active = LrcParser.activeLineIndex(lyrics, positionMs)
+    val focus = remember { FocusRequester() }
+    RequestInitialFocus(focus)
 
     PorkmasScaffold(
         title = "Porkmas Jukebox",
-        subtitle = song?.parody_of?.takeIf { it.isNotBlank() } ?: "Karaoke oinks — sing along!",
+        subtitle = song?.parody_of?.takeIf { it.isNotBlank() } ?: "Karaoke oinks — belt out the parodies!",
         nowPlaying = song?.title.orEmpty(),
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             if (lyrics.isEmpty()) {
-                Text(
-                    "No timed lyrics yet — add an LRC next to your MP3 in the manifest.",
-                    color = Color.White.copy(alpha = 0.85f),
-                    fontSize = 20.sp,
-                )
+                BodyCopy("No timed lyrics yet — add an LRC next to your MP3 in the manifest.")
             } else {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     lyrics.forEachIndexed { i, line ->
                         val highlight = i == active
                         Text(
                             line.text,
-                            color = if (highlight) PorkGold else Color.White.copy(alpha = 0.75f),
-                            fontSize = if (highlight) 28.sp else 22.sp,
-                            fontWeight = if (highlight) FontWeight.Bold else FontWeight.Normal,
-                            modifier = Modifier.padding(vertical = 2.dp),
+                            color = if (highlight) PorkGold else Color.White.copy(alpha = 0.82f),
+                            fontSize = if (highlight) 32.sp else 24.sp,
+                            fontWeight = if (highlight) FontWeight.ExtraBold else FontWeight.Medium,
+                            modifier = Modifier.padding(vertical = 3.dp),
                         )
                     }
                 }
             }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                PorkButton("Skip Track", onClick = onSkip)
+                PorkButton("Skip Track", Modifier.focusRequester(focus), onClick = onSkip)
                 PorkButton("Back", onClick = onBack)
             }
         }
@@ -78,20 +80,30 @@ fun SettingsScreen(
     onUpdate: () -> Unit,
     onBack: () -> Unit,
 ) {
-    PorkmasScaffold(title = "Settings", subtitle = "Tweak the trotters") {
+    val focus = remember { FocusRequester() }
+    RequestInitialFocus(focus)
+    val volPct = (volume * 100).toInt().coerceIn(0, 100)
+
+    PorkmasScaffold(title = "Settings", subtitle = "Twiddle the trotters & grab updates") {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            Text("Music volume", color = Color.White, fontSize = 22.sp)
-            Slider(value = volume, onValueChange = onVolume)
-            PorkButton(if (muted) "Unmute Music" else "Mute Music") { onMute(!muted) }
-            Text("Installed: $versionLabel", color = PorkGold, fontSize = 20.sp)
-            PorkButton(if (updating) "Updating…" else "Update app", selected = true, onClick = onUpdate)
-            if (!updateStatus.isNullOrBlank()) {
-                Text(updateStatus, color = Color.White, fontSize = 18.sp)
+            Text("Music volume: $volPct%", color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                PorkButton("Quieter") { onVolume((volume - 0.1f).coerceAtLeast(0f)) }
+                PorkButton("Louder") { onVolume((volume + 0.1f).coerceAtMost(1f)) }
             }
-            Text(
-                "Updates download from the continuous GitHub release. If install is blocked, allow Porkmas to install unknown apps.",
-                color = Color.White.copy(alpha = 0.8f),
-                fontSize = 16.sp,
+            PorkButton(if (muted) "Unmute Music" else "Mute Music", Modifier.focusRequester(focus)) { onMute(!muted) }
+            InfoChip("Installed: $versionLabel")
+            PorkButton(
+                if (updating) "Updating…" else "Update app",
+                selected = true,
+                enabled = !updating,
+                onClick = onUpdate,
+            )
+            if (!updateStatus.isNullOrBlank()) {
+                BodyCopy(updateStatus)
+            }
+            BodyCopy(
+                "Updates download from the continuous GitHub release. On Amazon Fire TV: Settings → My Fire TV → Developer Options → Install unknown apps → allow Porkmas (ADB/App installs). Same flow on Fire OS 7 (API 28) and Fire OS 8+ (API 30).",
             )
             PorkButton("Back", onClick = onBack)
         }
@@ -100,19 +112,23 @@ fun SettingsScreen(
 
 @Composable
 fun HowToPlayScreen(onBack: () -> Unit) {
+    val focus = remember { FocusRequester() }
+    RequestInitialFocus(focus)
     PorkmasScaffold(title = "How to Play", subtitle = "Pass the remote, share the snorts") {
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text("• Pick a trivia tier or Piglet Playground from the menu.", color = Color.White, fontSize = 20.sp)
-            Text("• Use the D-pad: Up/Down/Left/Right to move, OK/Enter to select, Back to retreat.", color = Color.White, fontSize = 20.sp)
-            Text("• Trivia: set teams, answer in turns, collect curly tails per category.", color = Color.White, fontSize = 20.sp)
-            Text("• Music keeps playing — jukebox shows timed lyrics when LRC files are present.", color = Color.White, fontSize = 20.sp)
-            PorkButton("Got it!", onClick = onBack)
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            BodyCopy("• Pick trivia, Piglet Playground, or jukebox from the barn menu.")
+            BodyCopy("• Fire TV / Android TV remote: D-pad moves focus, OK / Select / centre activates, Back retreats.")
+            BodyCopy("• Trivia: set teams, answer in turns, collect curly tails per category.")
+            BodyCopy("• Music keeps playing — jukebox shows timed lyrics when LRC files are present.")
+            PorkButton("Got it!", Modifier.focusRequester(focus), onClick = onBack)
         }
     }
 }
 
 @Composable
 fun PlaygroundMenuScreen(onPick: (String) -> Unit, onBack: () -> Unit) {
+    val focus = remember { FocusRequester() }
+    RequestInitialFocus(focus)
     val games = listOf(
         "muddy_puddle" to "Muddy Puddle Jump",
         "sausage_catch" to "Catch the Falling Sausages",
@@ -122,10 +138,13 @@ fun PlaygroundMenuScreen(onPick: (String) -> Unit, onBack: () -> Unit) {
         "dress" to "Dress the Pig for Christmas",
         "truffle" to "Truffle Hunt",
     )
-    PorkmasScaffold(title = "Piglet Playground", subtitle = "Seven squealy mini-games") {
+    PorkmasScaffold(title = "Piglet Playground", subtitle = "Seven squealy mini-games for the whole sty") {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            games.forEach { (id, name) ->
-                PorkButton(name, Modifier.fillMaxWidth()) { onPick(id) }
+            games.forEachIndexed { idx, (id, name) ->
+                PorkButton(
+                    name,
+                    Modifier.fillMaxWidth().then(if (idx == 0) Modifier.focusRequester(focus) else Modifier),
+                ) { onPick(id) }
             }
             PorkButton("Back", onClick = onBack)
         }

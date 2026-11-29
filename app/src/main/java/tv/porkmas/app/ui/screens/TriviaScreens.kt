@@ -24,9 +24,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import tv.porkmas.app.ui.BodyCopy
 import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
-import tv.porkmas.app.ui.PorkRoute
+import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.components.ConfettiLayer
 import tv.porkmas.app.ui.components.RewardPigOverlay
 import tv.porkmas.core.model.GameRound
@@ -51,11 +54,13 @@ fun TriviaSetupScreen(
         names = names.take(teams) + TeamFactory.suggestedNames(teams).drop(names.size).take((teams - names.size).coerceAtLeast(0))
         if (names.size < teams) names = names + TeamFactory.suggestedNames(teams).take(teams - names.size)
     }
+    val focus = remember { FocusRequester() }
+    RequestInitialFocus(focus)
     PorkmasScaffold(title = "${tierLabel(tier)} Trivia", subtitle = "Set up your hog heroes") {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text("Teams: $teams", color = Color.White, fontSize = 22.sp)
+            BodyCopy("Teams: $teams")
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                PorkButton("Fewer") { if (teams > 2) teams-- }
+                PorkButton("Fewer", Modifier.focusRequester(focus)) { if (teams > 2) teams-- }
                 PorkButton("More") { if (teams < 6) teams++ }
             }
             names.take(teams).forEachIndexed { i, name ->

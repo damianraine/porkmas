@@ -28,13 +28,14 @@ import androidx.compose.ui.unit.sp
 import kotlin.random.Random
 import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
-import tv.porkmas.app.ui.SnowBg
+import tv.porkmas.app.ui.components.FestiveFarmyard
 import tv.porkmas.app.ui.components.RewardPigOverlay
 import tv.porkmas.core.model.RewardAnimation
 
 @Composable
 fun MiniGameHost(gameId: String, onBack: () -> Unit) {
-    Box(Modifier.fillMaxSize().background(SnowBg).padding(24.dp)) {
+    FestiveFarmyard(Modifier.fillMaxSize()) {
+        Box(Modifier.fillMaxSize().padding(24.dp)) {
         when (gameId) {
             "muddy_puddle" -> MuddyPuddleGame(onBack)
             "sausage_catch" -> SausageCatchGame(onBack)
@@ -44,6 +45,7 @@ fun MiniGameHost(gameId: String, onBack: () -> Unit) {
             "dress" -> DressPigGame(onBack)
             "truffle" -> TruffleHuntGame(onBack)
             else -> Column { Text("Unknown game"); PorkButton("Back", onClick = onBack) }
+        }
         }
     }
 }
