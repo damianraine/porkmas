@@ -103,8 +103,6 @@ private fun PartyPigsArena(onExit: () -> Unit) {
 
     LaunchedEffect(Unit) { focus.requestFocus() }
 
-    BackHandler(onBack = onExit)
-
     LaunchedEffect(paused) {
         var last = 0L
         while (isActive) {
