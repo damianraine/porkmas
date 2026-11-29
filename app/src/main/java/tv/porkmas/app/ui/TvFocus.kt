@@ -27,16 +27,10 @@ private fun isTvActivateKey(event: androidx.compose.ui.input.key.KeyEvent): Bool
         -> return true
         else -> Unit
     }
-    return when (event.nativeKeyEvent.keyCode) {
-        AndroidKeyEvent.KEYCODE_DPAD_CENTER,
-        AndroidKeyEvent.KEYCODE_ENTER,
-        AndroidKeyEvent.KEYCODE_NUMPAD_ENTER,
-        AndroidKeyEvent.KEYCODE_BUTTON_A,
-        AndroidKeyEvent.KEYCODE_BUTTON_SELECT,
-        AndroidKeyEvent.KEYCODE_SPACE,
-        -> true
-        else -> false
-    }
+    return TvKeys.isActivateNativeKey(
+        event.nativeKeyEvent.keyCode,
+        event.nativeKeyEvent.action,
+    )
 }
 
 fun Modifier.tvRemoteActivate(onClick: () -> Unit): Modifier = onKeyEvent { event ->
