@@ -22,6 +22,7 @@ class TvLayoutTest {
     val composeRule = createComposeRule()
 
     private val menuLabels = listOf(
+        "Name the Cut",
         "Kids Trivia",
         "Family Trivia",
         "Adults Trivia",

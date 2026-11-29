@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -36,9 +37,11 @@ import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
 import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.tvBringIntoViewOnFocus
+import tv.porkmas.app.data.TriviaAnswerSfx
 import tv.porkmas.app.ui.components.AutoSizeText
 import tv.porkmas.app.ui.components.ConfettiLayer
 import tv.porkmas.app.ui.components.RewardPigOverlay
+import androidx.compose.ui.platform.LocalContext
 import tv.porkmas.core.model.GameRound
 import tv.porkmas.core.model.QuestionCategory
 import tv.porkmas.core.model.QuestionType
@@ -129,6 +132,9 @@ fun TriviaPlayScreen(
     var awaitingNextRound by remember { mutableStateOf(false) }
     var nextUpTeam by remember { mutableStateOf<String?>(null) }
     val kids = setup.tier == TriviaTier.KIDS
+    val context = LocalContext.current
+    val sfx = remember { TriviaAnswerSfx(context) }
+    DisposableEffect(Unit) { onDispose { sfx.release() } }
 
     LaunchedEffect(engine) {
         round = engine.nextRound()
@@ -202,7 +208,7 @@ fun TriviaPlayScreen(
                         optionLabels = optionLabels,
                         onPick = { pickedIndex ->
                             val ok = isPlayAnswerCorrect(r, pickedIndex)
-                            submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
+                            submitAnswer(engine, r, ok, kids, sfx, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
                                 showReward = anim
                                 feedback = msg
                                 nextUpTeam = nextName
@@ -279,11 +285,13 @@ private fun submitAnswer(
     round: GameRound,
     correct: Boolean,
     kids: Boolean,
+    sfx: TriviaAnswerSfx,
     onScoreTick: () -> Unit,
     onResult: (RewardAnimation, String, String) -> Unit,
 ) {
     engine.recordAnswer(round, correct)
     onScoreTick()
+    if (correct) sfx.playCorrect() else sfx.playIncorrect()
     val nextName = engine.activeTeam.name
     if (correct) {
         val anim = if (kids) RewardAnimation.JIG else engine.pickReward(mooningAllowed = true)

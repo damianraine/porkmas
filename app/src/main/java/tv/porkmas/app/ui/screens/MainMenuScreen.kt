@@ -29,6 +29,9 @@ fun MainMenuScreen(
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                PorkButton("Name the Cut", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
+                    onNavigate(PorkRoute.NameTheCutSetup)
+                }
                 PorkButton(
                     "Kids Trivia",
                     Modifier
