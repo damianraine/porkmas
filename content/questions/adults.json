@@ -1,0 +1,3039 @@
+[
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "If someone says they're 'bringing home the bacon' after a long week, they usually mean:",
+    "options": [
+      "They earned their paycheck",
+      "They adopted a piglet",
+      "They forgot lunch",
+      "They sold their car"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-001"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "A cheeky reply to an impossible plan might reference:",
+    "options": [
+      "When pigs fly",
+      "When cows paint",
+      "When fish jog",
+      "When rocks sing"
+    ],
+    "correctIndex": 0,
+    "difficulty": 2,
+    "id": "adults-002"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Speck is a smoked, cured pork product associated with the Tyrol region.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "adults-003"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "NDSU and food safety guides recommend cooking ground pork to what minimum internal temperature in °F?",
+    "options": [
+      "160°F",
+      "120°F",
+      "90°F",
+      "40°F"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-004"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Xenotransplantation research has studied pig organs because:",
+    "options": [
+      "Pig organs are similar in size and can be genetically modified for humans",
+      "Pigs are plants",
+      "Pigs are microscopic",
+      "Pigs lack organs"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5,
+    "id": "adults-005"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "George Orwell's Napoleon in Animal Farm is:",
+    "options": [
+      "A power-hungry pig allegory for authoritarianism",
+      "A superhero ham",
+      "A talking fish",
+      "A Christmas elf"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-006"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "In parts of Scandinavia, Christmas feasts may include:",
+    "options": [
+      "Pork ribs, ham, or roast pork with festive sides",
+      "Only cotton candy",
+      "Only ice cubes",
+      "No meat ever"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-007"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Porcine reproductive and respiratory syndrome (PRRS) affects:",
+    "options": [
+      "Pigs",
+      "Wheat only",
+      "Chickens only",
+      "Tractors"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-008"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Serrano ham from Spain is best described as:",
+    "options": [
+      "Dry-cured mountain ham",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-009"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Bayonne ham from France is best described as:",
+    "options": [
+      "Protected French ham from Southwest France",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-010"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Jamón serrano from Spain is best described as:",
+    "options": [
+      "White pig dry-cured ham",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-011"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Capocollo from Italy is best described as:",
+    "options": [
+      "Cured muscle cut from neck/shoulder",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-012"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Lardo from Italy is best described as:",
+    "options": [
+      "Cured fatback often from pigs",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-013"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Rillettes from France is best described as:",
+    "options": [
+      "Pork slow-cooked in fat and shredded",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-014"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Andouille from USA/Louisiana is best described as:",
+    "options": [
+      "Smoked spicy sausage used in gumbo",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-015"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Sobrassada from Balearic Islands is best described as:",
+    "options": [
+      "Spreadable raw cured sausage",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-016"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Zampone from Italy is best described as:",
+    "options": [
+      "Stuffed pig's trotter sausage Modena specialty",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-017"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Cotechino from Italy is best described as:",
+    "options": [
+      "Winter sausage often served with lentils",
+      "A vegan cheese",
+      "A fruit smoothie",
+      "A cloud"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-018"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Why don't pigs tell secrets in the barn?",
+    "options": [
+      "Too much ham radio chatter",
+      "They only text",
+      "They are lawyers",
+      "They hate words"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-019"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "What did the pig say when he slid on ice?",
+    "options": [
+      "This is un-boar-able",
+      "Moo",
+      "Beep beep",
+      "Nothing ever"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-020"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Dating tip: don't go full hog on the first dinner unless",
+    "options": [
+      "you really love leftovers",
+      "pigs hate food",
+      "bacon is illegal",
+      "you never eat"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-021"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Boss said 'quit hogging the spotlight'—means",
+    "options": [
+      "stop taking all the attention",
+      "buy a pig lamp",
+      "only eat ham",
+      "dance only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-022"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "'High on the hog' refers to eating",
+    "options": [
+      "prime cuts from the upper part of the pig",
+      "only roots",
+      "only sand",
+      "only air"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-023"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Disco Pig is a film by which director about star-crossed youth?",
+    "options": [
+      "John Duigan (1998)",
+      "Spielberg 1970",
+      "Nolan 2024",
+      "None—it's a book only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-024"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Gub-Gub from Doctor Dolittle is notable for:",
+    "options": [
+      "Being a talking pig who loves food and poetry",
+      "Being a dragon",
+      "Being a car",
+      "Being silent only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-025"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Snowball in Animal Farm is based on historical figure:",
+    "options": [
+      "Leon Trotsky (allegorically)",
+      "Einstein only",
+      "Cleopatra only",
+      "Nobody"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5,
+    "id": "adults-026"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Kunekune pigs can fatten on pasture with little supplementary feed compared to many breeds.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-027"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pigs can contract and in some cases transmit influenza viruses relevant to human health research.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-028"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "A mature boar's canine teeth are often called:",
+    "options": [
+      "Tusks",
+      "Antlers",
+      "Quills",
+      "Scales"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-029"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "The maximum recorded pig litter size is extraordinary; typical farm litters are smaller. Average is closer to:",
+    "options": [
+      "8–12 piglets",
+      "0–1 piglets always",
+      "100 piglets always",
+      "200 piglets always"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-030"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "Meishan sows are famed for litters sometimes exceeding this count (guess a number):",
+    "correctNumber": 15,
+    "numberTolerance": 5,
+    "difficulty": 4,
+    "id": "adults-031"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "In Puerto Rican Christmas traditions, lechón asado is:",
+    "options": [
+      "Roast pork central to festivities",
+      "A snow sport",
+      "A tree ornament law",
+      "Only fish"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-032"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "Joulukinkku in Finland is:",
+    "options": [
+      "Christmas ham",
+      "Summer salad only",
+      "Easter egg",
+      "Halloween candy"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-033"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "In the Philippines, Noche Buena often features lechon or ham among festive foods.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "adults-034"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "Why is ham common at Christmas historically in Europe?",
+    "options": [
+      "Pork was cured for winter before refrigeration",
+      "Pigs pulled sleighs",
+      "Ham is banned other days",
+      "Turkeys are pigs"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-035"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Ventilation in barns reduces:",
+    "options": [
+      "Ammonia buildup and heat stress",
+      "Gravity",
+      "Time",
+      "Moon phases"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-036"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Tail docking and teeth clipping on some farms aim to:",
+    "options": [
+      "Reduce tail biting injuries",
+      "Help pigs fly",
+      "Grow wool",
+      "Lay eggs"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-037"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "GAP or RSPCA welfare schemes may require:",
+    "options": [
+      "More space and enrichment",
+      "No water",
+      "Only darkness always",
+      "No veterinary care"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-038"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Farrowing crates are controversial because of sow movement restrictions versus piglet survival.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-039"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Liquid feeding systems on large farms:",
+    "options": [
+      "Mix feed with water for trough delivery",
+      "Feed only air",
+      "Replace all water with soda",
+      "Remove pigs"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-040"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "picture",
+    "question": "Charcuterie board staple emoji?",
+    "pictureEmoji": "🧀🍖",
+    "options": [
+      "Cured meats including ham",
+      "Only cereal",
+      "Only soda",
+      "Only paper"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-041"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "picture",
+    "question": "Miss Piggy vibes?",
+    "pictureEmoji": "💄🐷",
+    "options": [
+      "Glamorous Muppet pig",
+      "Robot",
+      "Statue",
+      "Car"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-042"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The word 'Bacon' etymology: Old French and Germanic roots tied to 'back' meat. Which word matches?",
+    "options": [
+      "Bacon",
+      "Helicopter",
+      "Laptop",
+      "Volcano"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-043"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The word 'Ham' etymology: Old English ham or hom meaning bend of knee / hind leg. Which word matches?",
+    "options": [
+      "Ham",
+      "Helicopter",
+      "Laptop",
+      "Volcano"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-044"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The word 'Pork' etymology: Old French porc from Latin porcus. Which word matches?",
+    "options": [
+      "Pork",
+      "Helicopter",
+      "Laptop",
+      "Volcano"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-045"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The word 'Hog' etymology: Old English hogga for young sheep or pig. Which word matches?",
+    "options": [
+      "Hog",
+      "Helicopter",
+      "Laptop",
+      "Volcano"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-046"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The word 'Sow' etymology: Old English sugu related to Latin sus. Which word matches?",
+    "options": [
+      "Sow",
+      "Helicopter",
+      "Laptop",
+      "Volcano"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-047"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "USDA — inspects commercial pork in the United States. Which agency matches the role described?",
+    "options": [
+      "USDA",
+      "Moon Club",
+      "Sand Bureau",
+      "Cloud Office"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-048"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "EU PDO labels — protect regional products like Parma ham. Which agency matches the role described?",
+    "options": [
+      "EU PDO labels",
+      "Moon Club",
+      "Sand Bureau",
+      "Cloud Office"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-049"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Trichinella testing — historically important for undercooked pork safety in some regions. Which agency matches the role described?",
+    "options": [
+      "Trichinella testing",
+      "Moon Club",
+      "Sand Bureau",
+      "Cloud Office"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-050"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "If your side hustle finally 'brings home the bacon,' you:",
+    "options": [
+      "Earn real income",
+      "Adopt a pot-bellied pig",
+      "Quit eating breakfast",
+      "Move to Antarctica"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-051"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Genetically modified pigs have been raised to:",
+    "options": [
+      "Reduce alpha-gal antigens and improve organ transplant compatibility",
+      "Glow for discos only",
+      "Replace tractors",
+      "Lay eggs"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5,
+    "id": "adults-052"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Guanciale is cured:",
+    "options": [
+      "Pork jowl used in amatriciana and carbonara",
+      "Chicken breast only",
+      "Tofu block",
+      "Corn husk"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-053"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Snowball represents Trotsky allegorically in:",
+    "options": [
+      "Animal Farm",
+      "Charlotte's Web",
+      "Babe",
+      "Peppa Pig"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-054"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "Medieval boar's head carols symbolized:",
+    "options": [
+      "Winter feasting nobility could afford",
+      "Mandatory veganism",
+      "Beach vacations",
+      "Zero celebration"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "adults-055"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Enzootic pneumonia in pigs is associated with:",
+    "options": [
+      "Mycoplasma hyopneumoniae",
+      "Butterflies",
+      "Moon phases",
+      "Wi-Fi routers"
+    ],
+    "correctIndex": 0,
+    "difficulty": 5,
+    "id": "adults-056"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "true_false",
+    "question": "Telling porkies means telling lies in British slang.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "adults-057"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "true_false",
+    "question": "Hogging the covers means taking more than your share of blankets.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "adults-058"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "true_false",
+    "question": "A pig in a poke still warns buyers to inspect goods before paying.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "adults-059"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "A mature boar's musk during breeding season is called boar taint in meat science.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-060"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Culatello di Zibello is a premium Italian cured pork muscle.",
+    "correctBool": true,
+    "difficulty": 5,
+    "id": "adults-061"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Swedish Janssons frestelse casserole layers potatoes with anchovies—not ham.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-062"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Farrowing crates remain legal in many US states though welfare debates continue.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-063"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "Which cured Italian cheek/jowl meat flavors pasta all'amatriciana?",
+    "options": [
+      "Guanciale",
+      "Pancetta",
+      "Lox",
+      "Tempeh"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-064"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "What Welsh rarebit is (hint: no pig required)?",
+    "options": [
+      "Cheese on toast",
+      "Bacon smoothie",
+      "Ham ice cream",
+      "Pork cereal"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-065"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "A 'sausage fest' idiom colloquially means:",
+    "options": [
+      "An event dominated by men",
+      "A vegan cooking class",
+      "A cloud",
+      "A fish market"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-066"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "If someone says they're 'hog wild' they are:",
+    "options": [
+      "Extremely enthusiastic",
+      "Asleep",
+      "Underwater only",
+      "Invisible"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-067"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "'Pork barrel' politics refers to:",
+    "options": [
+      "Government spending for local projects",
+      "Actual bacon storage",
+      "Pig racing leagues",
+      "Mandatory ham hats"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "adults-068"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Revivicor developed GalSafe pigs for allergy-reduced meat and medical uses.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-069"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "The first pig heart xenotransplant to a human occurred in 2022 at University of Maryland.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-070"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Organ rejection remains a hurdle in xenotransplantation despite CRISPR edits.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-071"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Pig islets are studied for diabetes cell therapies.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-072"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Bioprosthetic valves from pig tissue may last 10–15 years in patients.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-073"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Heparin anticoagulant was historically isolated from pig intestines.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-074"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porcine surfactant treats infant respiratory distress.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-075"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pig skin xenografts temporarily cover human burn wounds.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-076"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "EPA regulates large CAFO manure discharge permits.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-077"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "CAFO means concentrated animal feeding operation.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-078"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Neighbors sometimes sue hog farms over odor nuisance.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-079"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Lagoon breaches caused major spills in North Carolina history.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-080"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Hurricane Florence flooded lagoons releasing waste in 2018.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-081"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Smithfield agreed to biogas projects at some Missouri operations.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-082"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Prop 12 California sets sow space requirements affecting interstate pork sales.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-083"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Supreme Court upheld Prop 12 in 2023 against pork industry challenge.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-084"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "EU ban on gestation crates after first month of pregnancy is widespread.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-085"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "UK retailers pledged crate-free pork supply chains.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-086"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "RSPCA Assured label sets UK welfare standards.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-087"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "GlobalG.A.P. certifies farm practices internationally.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-088"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Whole Foods steps sourcing for pork welfare tiers.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-089"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Niman Ranch network contracts heritage-style hog farmers.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-090"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pasture-raised label lacks uniform federal definition in the USA.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-091"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Organic pork requires organic feed and outdoor access rules.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-092"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Heritage Foods USA markets rare breed pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-093"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Slow Food Ark of Taste lists heritage pig breeds.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-094"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Ossabaw Island hogs are feral descendants off Georgia coast.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-095"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Choctaw hog breed preserved by Indigenous and settler heritage keepers.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-096"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Red wattle hogs have fleshy wattles on necks.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-097"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Large Black pig breed is docile and good for pasture.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-098"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Tamworth ginger pigs excel in bacon production historically.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-099"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Chefs prize Iberian pork fat melting at body temperature.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-100"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Kobe beef is wagyu—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-101"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Iberico presa shoulder steak grills like luxury beef steak.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-102"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Secreto ibérico is a hidden cut under fat cap.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-103"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pluma cut is feather-shaped loin cap of Iberian pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-104"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Carrillera pork jowl braises meltingly tender in Spanish tapas.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-105"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Presa ibérica marinates simply with salt before searing.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-106"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Jamón tasting slices paper-thin at room temperature.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-107"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Jamón knife jamón jamonero is long and flexible.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-108"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Jamonero stand holds leg for hand slicing.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-109"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Tapas bars hang legs of jamón serrano from ceilings.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-110"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Tinto de verano pairs with jamón snacks in summer.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-111"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Sherry fino complements salty jamón.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-112"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Manzanilla sherry suits ibérico fat richness.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-113"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Rioja reserva wine pairs with roasted cochinillo suckling pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-114"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Segovia cochinillo asado cracks skin with plate tradition.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-115"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Castilian lechazo is lamb—not suckling pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-116"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porceddu Sardinian roast pig roasts whole for festivals.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-117"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Malta fenkata feasts roast suckling pig in villages.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-118"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Cypriot souvla skewers large meat chunks sometimes pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-119"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Greek gyro can be pork layered on vertical rotisserie.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-120"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Croatian kulen sausage is spicy paprika pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-121"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Slovak jaternica blood sausage uses rice and pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-122"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Polish kiełbasa wiejska is country pork sausage.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-123"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Ukrainian kovbasa smokes pork links.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-124"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Russian shashlik grills marinated pork cubes.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-125"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Georgian mtsvadi skewers pork or lamb.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-126"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Armenian basturma air-dries spiced beef—not pork mostly.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-127"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Turkish pastırma is beef—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-128"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Israeli shawarma often uses turkey or lamb—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-129"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Lebanese pork dishes are rare due to dietary norms.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-130"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Egyptian hamam mahshi is pigeon—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-131"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Moroccan tagine is lamb or chicken—not traditional pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-132"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "South African boerewors sausage often includes pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-133"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Botswana seswaa shreds beef—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-134"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Kenyan nyama choma grills goat—pork less common.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-135"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Nigerian suya spices beef skewers—not pork focus.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-136"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Ethiopian tibs sautés meat—pork uncommon in Orthodox areas.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-137"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Indian pork vindaloo survives in Goa Catholic cuisine.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-138"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Kerala pork fry fries chunks with black pepper.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-139"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Northeast Indian smoked pork preserves meat without refrigeration.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-140"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Philippine lechon kawali crisps pork belly deep-fried.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-141"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Filipino sisig sizzles pork on cast iron platers.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-142"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Indonesia babi guling roasts whole pig in Bali.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-143"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Muslim-majority Indonesia regions avoid pork except Bali and pockets.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-144"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Malaysian bak kut teh herbal soup simmers pork ribs.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-145"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Singapore Hainanese pork chop street food exists beside chicken rice.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-146"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Thai moo ping grills pork skewers with coconut milk.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-147"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Vietnamese thịt kho caramelizes pork belly with eggs.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-148"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Cambodian loc lac stir-fries beef—not pork traditionally.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-149"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Laotian larb can use pork mince with herbs.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-150"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Burmese pork curry uses turmeric and garlic.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-151"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Japanese tonkatsu sauce is fruity Worcester-style condiment.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-152"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Kewpie mayo tops many tonkatsu set meals.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-153"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Karashi mustard contrasts rich pork fat in Japanese cuts.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-154"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Miso katsu Nagoya coats cutlet with miso sauce instead.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-155"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Chicken katsu is poultry—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-156"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Hire katsu uses pork tenderloin cut.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-157"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Rosu katsu uses loin for leaner cut.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-158"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Buta kimchi nabe hot pot bubbles pork with kimchi.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-159"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Shabu shabu thin pork swishes seconds in broth.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-160"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Sukiyaki can simmer pork slices in sweet soy broth.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-161"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Nikuman steamed bun hides pork filling in convenience stores.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-162"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Yakisoba pan stuffs noodles in bun—not pork-focused.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-163"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Taiwanese lu rou fan braises minced pork over rice.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-164"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Night market sausage snacks grill pork links on sticks.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-165"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Hong Kong char siu barbecue pork glows red from maltose glaze.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-166"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Siu yuk crackling roast pork chops with crispy skin.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-167"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Macau pork chop bun sandwiches fried cutlet in bun.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-168"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Mongolian hot pot restaurants offer thin pork platters.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-169"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Tibetan momos sometimes fill with yak—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-170"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Nepalese choila can marinate grilled buffalo or pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-171"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Australian pork belly pubs serve crackling Sunday roasts.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-172"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "New Zealand bacon and egg pie fills pastry with pork bacon.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-173"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Pacific Island roast pork appears at feasts across Polynesia.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-174"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Hawaiian plate lunch may include kalua pork and mac salad.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-175"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "SPAM musubi tops rice with fried Hormel slice in Hawaii.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-176"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Guam kelaguen citrus cures pork or chicken similar to ceviche style.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-177"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Samoa palusami wraps coconut cream often without pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-178"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Tonga lu pulu wraps meat in taro leaves with coconut.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-179"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Fijian lovo underground oven cooks pork among meats.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-180"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Maori hāngi cooks pork in earth ovens for gatherings.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-181"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Aboriginal Australian bush foods exclude domestic pork traditionally.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-182"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Inuit diets historically lacked pigs in Arctic regions.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-183"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Greenland lacks pig farming due to climate.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-184"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Iceland raised pigs sparingly historically.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-185"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Faroe Islands slaughtered grind whales—not pigs for tradition.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-186"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Svalbard visitors eat imported pork not locally raised.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-187"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Antarctica research stations import frozen pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-188"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "ISS astronauts eat thermostabilized pork dishes occasionally.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-189"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "MRE menus have included pork patty fricasse packets.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-190"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Camping foil packets can bake pork chops over coals.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-191"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Dutch hutspot mashes potatoes carrots with smoked sausage rookworst.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-192"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Dutch speklapjes grill bacon loin slices.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-193"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Belgian stoofvlees braises beef—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-194"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Flemish carbonnade is beer beef stew.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-195"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Liège waffles are sweet—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-196"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Dutch erwtensoep splits pea soup adds rookworst sausage.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-197"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Swiss cervelat sausage mixes pork and beef.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-198"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Swiss bacon is speck cured similarly to Italian speck.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-199"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Austrian backhendl is fried chicken—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-200"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Slovenian kranjska klobasa is Carniolan sausage with pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-201"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Czech vepřo knedlo zelo roasts pork with dumplings and sauerkraut.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-202"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Hungarian disznótor pork slaughter feast processes whole hog.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-203"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Romanian sarmale cabbage rolls stuff pork and rice.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-204"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Bulgarian kebapche grills minced pork rods.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-205"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Serbian ćevapi uses minced meat mixes sometimes including pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-206"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Bosnian sudžuk sausage dries spiced pork links.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-207"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Albanian fërgesë peppers stew can include pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-208"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Macedonian tavče gravče beans stew may add smoked pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-209"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Estonian verivorst blood sausage appears at Christmas.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-210"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Finnish makkara grills sausages including pork types.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-211"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Swedish falukorv potato stew uses mild pork sausage.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-212"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Norwegian ribbe roasts pork belly ribs for Christmas.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-213"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Danish flæskesteg roasts pork belly with crispy crackling.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-214"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Icelandic hakarl fermented shark is not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-215"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Irish bacon rashers are back cuts not belly US bacon.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-216"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Irish breakfast white pudding differs from black blood pudding.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-217"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Ulster fry stacks soda bread with sausage and bacon.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-218"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Cornish pasty traditionally contains beef skirt not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-219"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Welsh cawl stew simmers lamb or bacon with leeks.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-220"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Scotch pie minced meat filling can be mutton or pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-221"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Black pudding Bury version is famous in Lancashire.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-222"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Stornoway black pudding uses unique spice profiles.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-223"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Haggis is sheep offal—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-224"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Cock-a-leekie soup is chicken—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-225"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cullen skink soup is smoked haddock—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-226"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Craster kippers smoke herring—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-227"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Arbroath smokies are haddock—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-228"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Yorkshire pudding batter accompanies roast pork Sundays.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-229"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Toad in the hole bakes sausages in batter for Sunday supper.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-230"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Lincolnshire sausage seasons pork with sage prominently.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-231"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cumberland sausage coil is peppery pork links.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-232"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Melton Mowbray pork pie has protected status in England.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-233"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Gala pie shows boiled egg through pork pie filling.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-234"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Piccalilli pickles accompany pork pies on picnics.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-235"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Branston pickle chutney pairs with ham sandwiches.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-236"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Ploughman's lunch sets cheese pickle and ham on pub tables.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-237"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Coronation chicken is poultry—not pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-238"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pork pie hat name comes from hat shape not the meat pie.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-239"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Bowlers and fedoras are hats—not edible pork.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-240"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Peppa Pig World theme park is in Hampshire England.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-241"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Paultons Park hosts Peppa Pig rides for families.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-242"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Merlin Entertainments licenses some Peppa attractions.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-243"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Hasbro holds Peppa Pig toy merchandise rights.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-244"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Entertainment One produced Peppa episodes historically.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-245"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Astley Baker Davies animation studio made early Peppa.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-246"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Peppa's muddy puddle episodes teach jumping in safe play.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-247"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "George Pig dinosaur roar is his catchphrase.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-248"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Daddy Pig's job varies by episode as structural engineer gag.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-249"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Miss Rabbit holds many jobs satirizing gig economy.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-250"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Grampy Rabbit flies Grampy Rabbit's plane in stories.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-251"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Madame Gazelle teaches Peppa's playgroup.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-252"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pedro Pony wears glasses like Daddy Pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-253"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Suzy Sheep is Peppa's best friend character.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-254"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Danny Dog's father Captain Dog sails ships.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-255"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Freddy Fox is sly friend in Peppa stories.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-256"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Zoe Zebra father Mr. Zebra is postman.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-257"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Emily Elephant family arrives later in series.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-258"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Wendy Wolf joins episodes about new friends.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-259"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Mandy Mouse uses wheelchair representation in Peppa.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-260"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Peppa's Golden Boots special premiered in cinemas.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-261"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Peppa episode banned in Australia for encouraging spider friendship once.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-262"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Babe used animatronics and real animals for filming.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-263"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "James Cromwell played farmer Hoggett in Babe.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-264"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Christine Cavanaugh voiced Babe originally.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-265"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Fly the border collie adopts Babe in movie.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-266"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Rex competed with Babe for farmer attention.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-267"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Duchess the cat schemes against Babe in film.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-268"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Babe: Pig in the City sequel moved setting urban.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-269"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Charlotte's Web animated 1973 and live 2006 exist.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-270"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Templeton rat bargains for food in Charlotte's Web.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-271"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Fern Arable saves Wilbur as runt piglet.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-272"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Homer Zuckerman owns Wilbur in barn.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-273"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Some Pig words save Wilbur from slaughter.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-274"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "County fair scene crowns Wilbur special pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-275"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "E.B. White also wrote Stuart Little about mouse.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-276"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Miss Piggy debuted on Herb Alpert TV special 1974.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-277"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Frank Oz performed Miss Piggy as Muppet.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-278"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Kermit and Miss Piggy on-again off-again romance gag.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-279"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pigs in Space sketches parody Star Trek on Muppet Show.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-280"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Animal Muppet drummer is not a pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-281"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Fozzie Bear tells bad jokes—not pork jokes only.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-282"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Statler and Waldorf heckle from balcony.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-283"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Miss Piggy karate chops Kermit when annoyed.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-284"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Muppet Christmas Carol casts pigs as Dickens characters.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-285"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Muppet Treasure Island includes pig guards.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-286"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Percy Pig sweets hit M&S shelves 1992.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-287"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Colin the Caterpillar is separate M&S cake character.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-288"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Percy Pig spin-offs include Penny Pig and Percy Piglets.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-289"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Vegan Percy launched using fruit-based gelatin substitutes.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-290"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Marks & Spencer Percy pajamas sell seasonal merchandise.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-291"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Porky Pig first spoke in 1935 cartoon I Haven't Got a Hat.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-292"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "That's all folks signature ends Looney Tunes.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-293"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Bugs Bunny rivals Porky in Warner cartoons.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-294"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Daffy Duck often roasts Porky in comedy.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-295"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Elmer Fudd hunts wabbits not pigs usually.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-296"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Petunia Pig is Porky love interest character.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-297"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Gub Gub Doctor Dolittle pig loves vocabulary.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-298"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Okja film critiques industrial meat by Magnolia Pictures.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-299"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Bong Joon Ho directed Okja 2017.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-300"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Disco Pig 1998 Irish film about intense friendship.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-301"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "John Duigan directed Disco Pig.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-302"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Spider Pig song appears in Simpsons Movie 2007.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-303"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Homer Simpson flies with pig helium balloon gag.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-304"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Plopper pig pet returns in Simpsons episodes.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-305"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Ralph Wiggum admires pigs and crayons.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-306"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Lisa Simpson vegetarian arc critiques meat industry.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-307"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Three Little Pigs Disney 1933 cartoon built houses.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-308"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Big Bad Wolf huffs and puffs in Disney version.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-309"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Practical Pig saves brothers with brick house.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-310"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Fifer Pig builds straw house quickly.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-311"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Fiddler Pig builds stick house.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-312"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Silly Symphony series included Three Little Pigs.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-313"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Who's Afraid of the Big Bad Wolf song popularized.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-314"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Little Pigs sequel introduced Big Bad Wolf's son.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-315"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Shrek universe includes Three Little Pigs as fairy tale refugees.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-316"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Hoodwinked wolf satirizes Red Riding Hood not pigs.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-317"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Zootopia pig character appears as background citizen.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-318"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Snowball Napoleon's Animal Farm 1954 animated film.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-319"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "1999 live Animal Farm TV film used CGI talking pigs.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-320"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Boxer horse mantra I will work harder contrasts pig leaders.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-321"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Squealer pig propaganda twists rules in Animal Farm.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-322"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Benjamin donkey cynical about rebellion outcomes.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-323"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Mollie vain mare leaves farm for ribbons sugar.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-324"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Moses raven preaches Sugarcandy Mountain afterlife.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-325"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Muriel goat reads commandments to Clover.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-326"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Clover mare witnesses rule changes confusion.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-327"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Dogs raised by Napoleon enforce pig rule.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-328"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pilkington and Frederick human farmers represent allies enemies.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-329"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Windmill subplot satirizes Soviet industrialization debates.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-330"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Four legs good two legs better final commandment change.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-331"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pigs walk upright wear clothes in chilling finale.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-332"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Orwell published Animal Farm 1945 wartime allegory.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-333"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Trotsky Snowball exile mirrors historical narrative.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-334"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Stalin Napoleon consolidation parallels allegory.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-335"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Propaganda posters in USSR echoed Squealer tactics.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-336"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Animal Farm banned in some countries during Cold War.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-337"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "US CIA funded animated Animal Farm film reportedly.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "adults-338"
+  }
+]
