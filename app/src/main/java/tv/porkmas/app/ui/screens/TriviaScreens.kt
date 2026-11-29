@@ -40,6 +40,7 @@ import tv.porkmas.app.ui.tvBringIntoViewOnFocus
 import tv.porkmas.app.data.TriviaAnswerSfx
 import tv.porkmas.app.ui.components.AutoSizeText
 import tv.porkmas.app.ui.components.ConfettiLayer
+import tv.porkmas.app.ui.components.GameSurpriseHost
 import tv.porkmas.app.ui.components.RewardPigOverlay
 import androidx.compose.ui.platform.LocalContext
 import tv.porkmas.core.model.GameRound
@@ -168,7 +169,8 @@ fun TriviaPlayScreen(
         compact = true,
         scrollContent = false,
     ) {
-        Column(Modifier.fillMaxSize()) {
+        GameSurpriseHost(Modifier.fillMaxSize()) {
+            Column(Modifier.fillMaxSize()) {
             if (r == null || engine.finished) {
                 Text("Final squeal! Well played.", color = Color.White, fontSize = 24.sp)
                 PorkButton("See Winners") { onFinish() }
@@ -250,6 +252,7 @@ fun TriviaPlayScreen(
                         kidsMode = kids,
                     )
                 }
+            }
             }
         }
     }
