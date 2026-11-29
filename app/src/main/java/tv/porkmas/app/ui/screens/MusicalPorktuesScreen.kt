@@ -26,6 +26,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.Offset
@@ -52,6 +53,7 @@ import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.TvKeys
 import tv.porkmas.app.ui.components.FestiveFarmyard
 import tv.porkmas.app.ui.components.drawCartoonPig
+import tv.porkmas.app.data.SpotifyLauncher
 import tv.porkmas.core.porktues.DanceGapPreset
 import tv.porkmas.core.porktues.FreezePausePreset
 import kotlin.math.cos
@@ -80,6 +82,8 @@ fun MusicalPorktuesScreen(
 @Composable
 private fun PorktuesSetup(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
     val focus = remember { FocusRequester() }
+    val context = LocalContext.current
+    val spotifyMode = vm.usesSpotify
     RequestInitialFocus(focus)
     PorkmasScaffold(
         title = "Musical Porktues",
@@ -93,7 +97,15 @@ private fun PorktuesSetup(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
                 PorkButton("Gap: ${vm.gapPreset.label}") { vm.cycleGapPreset() }
                 PorkButton("Freeze: ${vm.freezePreset.label}") { vm.cycleFreezePreset() }
             }
-            BodyCopy("OK during play = pause/resume music · Back = exit · Host can tap Oink now!")
+            if (spotifyMode) {
+                BodyCopy(
+                    "Start some music in Spotify first, then come back here and press Start. " +
+                        "Porkmas will pause Spotify on each freeze and resume when dancing again.",
+                )
+                PorkButton("Open Spotify") { SpotifyLauncher.openSpotify(context) }
+            } else {
+                BodyCopy("OK during play = pause/resume music · Back = exit · Host can tap Oink now!")
+            }
             PorkButton("Start the stomp!", Modifier.focusRequester(focus), selected = true) { vm.startGame() }
             PorkButton("Back", onClick = onBack)
         }

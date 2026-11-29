@@ -39,6 +39,7 @@ import tv.porkmas.app.ui.screens.TriviaWinnerScreen
 import tv.porkmas.app.ui.screens.MusicalPorktuesScreen
 import tv.porkmas.app.ui.screens.UpdatePromptOverlay
 import tv.porkmas.core.model.TriviaSetup
+import tv.porkmas.core.music.MusicSource
 import tv.porkmas.core.trivia.TriviaEngine
 
 class PorkmasApp : Application() {
@@ -100,10 +101,16 @@ fun PorkmasRoot(app: PorkmasApp) {
     val updates: UpdateViewModel = viewModel()
     val volume by app.settings.musicVolume.collectAsStateWithLifecycle(initialValue = 0.75f)
     val muted by app.settings.musicMuted.collectAsStateWithLifecycle(initialValue = false)
+    val musicSource by app.settings.musicSource.collectAsStateWithLifecycle(initialValue = MusicSource.SPOTIFY)
     val nowPlaying by app.music.nowPlaying.collectAsStateWithLifecycle()
     val route = navigator.route
-    LaunchedEffect(volume, muted) {
-        app.music.setVolume(volume, muted)
+    LaunchedEffect(musicSource) {
+        app.music.applyMusicSource(musicSource)
+    }
+    LaunchedEffect(volume, muted, musicSource) {
+        if (musicSource == MusicSource.PORKMAS) {
+            app.music.setVolume(volume, muted)
+        }
     }
 
     BackHandler {
@@ -184,14 +191,16 @@ fun PorkmasRoot(app: PorkmasApp) {
                 onSkip = { app.music.skipNext() },
                 onBack = { navigator.pop() },
             )
-            PorkRoute.Settings -> SettingsScreen(
-                volume = volume,
-                muted = muted,
-                versionLabel = updates.installedLabel,
-                updateStatus = updates.updateStatus,
-                updating = updates.updating,
-                onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
-                onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
+        PorkRoute.Settings -> SettingsScreen(
+            volume = volume,
+            muted = muted,
+            musicSource = musicSource,
+            versionLabel = updates.installedLabel,
+            updateStatus = updates.updateStatus,
+            updating = updates.updating,
+            onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
+            onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
+            onMusicSource = { activity?.lifecycleScope?.launch { app.settings.cycleMusicSource() } },
                 onUpdate = {
                     updates.dismissPrompt()
                     updates.runUpdate()

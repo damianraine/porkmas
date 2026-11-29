@@ -23,6 +23,7 @@ import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
 import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.core.music.LrcParser
+import tv.porkmas.core.music.MusicSource
 
 @Composable
 fun JukeboxScreen(
@@ -36,6 +37,7 @@ fun JukeboxScreen(
     val song = music.songs.getOrNull(trackIndex)
     val active = LrcParser.activeLineIndex(lyrics, positionMs)
     val focus = remember { FocusRequester() }
+    val porkmasTracks = music.isPorkmasSource()
     RequestInitialFocus(focus)
 
     PorkmasScaffold(
@@ -45,7 +47,11 @@ fun JukeboxScreen(
         compact = true,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            if (lyrics.isEmpty()) {
+            if (!porkmasTracks) {
+                BodyCopy(
+                    "Spotify is selected in Settings — open Spotify for music, or switch to Porkmas songs.",
+                )
+            } else if (lyrics.isEmpty()) {
                 BodyCopy("No timed lyrics yet — add an LRC next to your MP3 in the manifest.")
             } else {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -73,11 +79,13 @@ fun JukeboxScreen(
 fun SettingsScreen(
     volume: Float,
     muted: Boolean,
+    musicSource: MusicSource,
     versionLabel: String,
     updateStatus: String?,
     updating: Boolean,
     onVolume: (Float) -> Unit,
     onMute: (Boolean) -> Unit,
+    onMusicSource: () -> Unit,
     onUpdate: () -> Unit,
     onBack: () -> Unit,
 ) {
@@ -87,12 +95,24 @@ fun SettingsScreen(
 
     PorkmasScaffold(title = "Settings", subtitle = "Volume & updates", compact = true) {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            Text("Music volume: $volPct%", color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.Bold)
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                PorkButton("Quieter") { onVolume((volume - 0.1f).coerceAtLeast(0f)) }
-                PorkButton("Louder") { onVolume((volume + 0.1f).coerceAtMost(1f)) }
+            PorkButton(
+                "Music source: ${musicSource.label}",
+                Modifier.focusRequester(focus),
+                selected = musicSource == MusicSource.SPOTIFY,
+            ) { onMusicSource() }
+            if (musicSource == MusicSource.SPOTIFY) {
+                BodyCopy(
+                    "Spotify mode: Porkmas does not play its own songs. Musical Porktues sends play/pause to Spotify. " +
+                        "Start music in the Spotify app first.",
+                )
+            } else {
+                Text("Music volume: $volPct%", color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    PorkButton("Quieter") { onVolume((volume - 0.1f).coerceAtLeast(0f)) }
+                    PorkButton("Louder") { onVolume((volume + 0.1f).coerceAtMost(1f)) }
+                }
+                PorkButton(if (muted) "Unmute Music" else "Mute Music") { onMute(!muted) }
             }
-            PorkButton(if (muted) "Unmute Music" else "Mute Music", Modifier.focusRequester(focus)) { onMute(!muted) }
             InfoChip("Installed: $versionLabel")
             PorkButton(
                 if (updating) "Updating…" else "Update app",
