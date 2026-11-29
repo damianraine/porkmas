@@ -471,9 +471,9 @@
     "question": "Rillettes are slow-cooked shredded pork preserved in fat from where?",
     "options": [
       "France",
-      "Mars",
-      "None—never pork",
-      "Only Chile"
+      "Japan",
+      "Brazil",
+      "Poland"
     ],
     "correctIndex": 0,
     "difficulty": 4
@@ -494,9 +494,9 @@
     "question": "Why are pigs useful in pharmaceutical safety testing?",
     "options": [
       "Their organs and skin resemble human physiology",
-      "They print money",
-      "They never metabolize drugs",
-      "They read lab manuals"
+      "They are immune to all medicines",
+      "They only live one day in labs",
+      "They cannot be weighed"
     ],
     "correctIndex": 0,
     "difficulty": 5
@@ -516,9 +516,9 @@
     "question": "Peppa Pig's family home sits on top of what?",
     "options": [
       "A small hill",
-      "A submarine",
-      "A skyscraper",
-      "A glacier"
+      "A big city flat",
+      "A castle moat",
+      "A desert tent"
     ],
     "correctIndex": 0,
     "difficulty": 2,
@@ -532,9 +532,9 @@
     "question": "Laab Moo is a herby minced pork salad from which cuisine?",
     "options": [
       "Thai / Lao",
-      "Irish only",
-      "Eskimo only",
-      "None"
+      "Italian",
+      "Mexican",
+      "Ethiopian"
     ],
     "correctIndex": 0,
     "difficulty": 4
@@ -546,9 +546,9 @@
     "question": "Biosecurity footbaths at farms mainly reduce what risk?",
     "options": [
       "Disease spread between barns",
-      "Pigs learning algebra",
-      "Hay turning blue",
-      "Tractors flying"
+      "Pigs learning faster",
+      "Automatic feed ordering",
+      "Eggs hatching earlier"
     ],
     "correctIndex": 0,
     "difficulty": 3
