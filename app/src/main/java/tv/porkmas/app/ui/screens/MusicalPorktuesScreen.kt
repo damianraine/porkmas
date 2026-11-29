@@ -52,6 +52,7 @@ import tv.porkmas.app.ui.PorkPink
 import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.TvKeys
 import tv.porkmas.app.ui.components.FestiveFarmyard
+import tv.porkmas.app.ui.components.GameSurpriseHost
 import tv.porkmas.app.ui.components.drawCartoonPig
 import tv.porkmas.app.data.SpotifyLauncher
 import tv.porkmas.core.porktues.DanceGapPreset
@@ -129,6 +130,7 @@ private fun PorktuesArena(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
     val hostPaused = phase == PorktuesPhase.HostPaused
 
     FestiveFarmyard(Modifier.fillMaxSize()) {
+        GameSurpriseHost(Modifier.fillMaxSize()) {
         Box(
             Modifier
                 .fillMaxSize()
@@ -204,6 +206,7 @@ private fun PorktuesArena(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
                     }
                 }
             }
+        }
         }
     }
 }

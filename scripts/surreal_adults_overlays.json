@@ -1,0 +1,652 @@
+{
+  "adults-001": {
+    "question": "Bizarre but true: about pig idioms \u2014 if someone says they're 'bringing home the bacon' after a long week, they usually mean:?",
+    "funFact": "Surreal pork footnote: They earned their paycheck \u2014 stranger than fiction, yet true.",
+    "options": [
+      "They earned their paycheck",
+      "Exactly one unicorn hoof",
+      "Frozen applause",
+      "Negative bacon (theory only)"
+    ]
+  },
+  "adults-002": {
+    "question": "Surreal swine fact: about pig idioms \u2014 a cheeky reply to an impossible plan might reference:?",
+    "funFact": "Surreal pork footnote: When pigs fly \u2014 stranger than fiction, yet true.",
+    "options": [
+      "When pigs fly",
+      "Whispering spaghetti",
+      "The square root of ham",
+      "Exactly one unicorn hoof"
+    ]
+  },
+  "adults-003": {
+    "question": "Odd pork history says: Speck is a smoked, cured pork product associated with the Tyrol region. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-004": {
+    "question": "A pig oracle confirms: NDSU and food safety guides recommend cooking ground pork to what minimum internal temperature in \u00b0F?",
+    "funFact": "Surreal pork footnote: 160\u00b0F \u2014 stranger than fiction, yet true.",
+    "options": [
+      "160\u00b0F",
+      "The square root of ham",
+      "A haunted waffle iron",
+      "Frozen applause"
+    ]
+  },
+  "adults-005": {
+    "question": "Weird kitchen truth: Xenotransplantation research has studied pig organs because:?",
+    "funFact": "Surreal pork footnote: Pig organs are similar in size and can be genetically modified for humans \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pig organs are similar in size and can be genetically modified for humans",
+      "Glitter-scented zero gravity",
+      "Licorice-powered thunder",
+      "Whispering spaghetti"
+    ]
+  },
+  "adults-006": {
+    "question": "Farmyard oddity: George Orwell's Napoleon in Animal Farm is:?",
+    "funFact": "Surreal pork footnote: A power-hungry pig allegory for authoritarianism \u2014 stranger than fiction, yet true.",
+    "options": [
+      "A power-hungry pig allegory for authoritarianism",
+      "Seventeen confused seagulls",
+      "Frozen applause",
+      "A time-traveling crouton"
+    ]
+  },
+  "adults-007": {
+    "question": "Too strange to fake: In parts of Scandinavia, Christmas feasts may include:?",
+    "funFact": "Surreal pork footnote: Pork ribs, ham, or roast pork with festive sides \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pork ribs, ham, or roast pork with festive sides",
+      "Licorice-powered thunder",
+      "Seventeen confused seagulls",
+      "Exactly one unicorn hoof"
+    ]
+  },
+  "adults-008": {
+    "question": "Pig parliament ruled: Porcine reproductive and respiratory syndrome (PRRS) affects:?",
+    "funFact": "Surreal pork footnote: Pigs \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pigs",
+      "Frozen applause",
+      "Seventeen confused seagulls",
+      "A polite sock puppet"
+    ]
+  },
+  "adults-009": {
+    "question": "Bizarre but true: Serrano ham from Spain is best described as:?",
+    "funFact": "Surreal pork footnote: Dry-cured mountain ham \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Dry-cured mountain ham",
+      "A haunted waffle iron",
+      "An invisible sandwich jury",
+      "Licorice-powered thunder"
+    ]
+  },
+  "adults-010": {
+    "question": "Surreal swine fact: Bayonne ham from France is best described as:?",
+    "funFact": "Surreal pork footnote: Protected French ham from Southwest France \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Protected French ham from Southwest France",
+      "Frozen applause",
+      "Moonlight-certified turnips",
+      "Negative bacon (theory only)"
+    ]
+  },
+  "adults-011": {
+    "question": "Odd pork history says: Jam\u00f3n serrano from Spain is best described as:?",
+    "funFact": "Surreal pork footnote: White pig dry-cured ham \u2014 stranger than fiction, yet true.",
+    "options": [
+      "White pig dry-cured ham",
+      "A polite sock puppet",
+      "An invisible sandwich jury",
+      "Seventeen confused seagulls"
+    ]
+  },
+  "adults-012": {
+    "question": "A pig oracle confirms: Capocollo from Italy is best described as:?",
+    "funFact": "Surreal pork footnote: Cured muscle cut from neck/shoulder \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Cured muscle cut from neck/shoulder",
+      "The square root of ham",
+      "Glitter-scented zero gravity",
+      "Frozen applause"
+    ]
+  },
+  "adults-013": {
+    "question": "Weird kitchen truth: Lardo from Italy is best described as:?",
+    "funFact": "Surreal pork footnote: Cured fatback often from pigs \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Cured fatback often from pigs",
+      "Moonlight-certified turnips",
+      "A time-traveling crouton",
+      "Negative bacon (theory only)"
+    ]
+  },
+  "adults-014": {
+    "question": "Farmyard oddity: Rillettes from France is best described as:?",
+    "funFact": "Surreal pork footnote: Pork slow-cooked in fat and shredded \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pork slow-cooked in fat and shredded",
+      "Seventeen confused seagulls",
+      "The smell of blue Tuesday",
+      "Frozen applause"
+    ]
+  },
+  "adults-015": {
+    "question": "Too strange to fake: Andouille from USA/Louisiana is best described as:?",
+    "funFact": "Surreal pork footnote: Smoked spicy sausage used in gumbo \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Smoked spicy sausage used in gumbo",
+      "A polite sock puppet",
+      "An invisible sandwich jury",
+      "The square root of ham"
+    ]
+  },
+  "adults-016": {
+    "question": "Pig parliament ruled: Sobrassada from Balearic Islands is best described as:?",
+    "funFact": "Surreal pork footnote: Spreadable raw cured sausage \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Spreadable raw cured sausage",
+      "A haunted waffle iron",
+      "A time-traveling crouton",
+      "Exactly one unicorn hoof"
+    ]
+  },
+  "adults-017": {
+    "question": "Bizarre but true: Zampone from Italy is best described as:?",
+    "funFact": "Surreal pork footnote: Stuffed pig's trotter sausage Modena specialty \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Stuffed pig's trotter sausage Modena specialty",
+      "An invisible sandwich jury",
+      "Whispering spaghetti",
+      "Licorice-powered thunder"
+    ]
+  },
+  "adults-018": {
+    "question": "Surreal swine fact: Cotechino from Italy is best described as:?",
+    "funFact": "Surreal pork footnote: Winter sausage often served with lentils \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Winter sausage often served with lentils",
+      "A rubber duck supreme court",
+      "A time-traveling crouton",
+      "An invisible sandwich jury"
+    ]
+  },
+  "adults-019": {
+    "question": "Odd pork history says: about pig idioms \u2014 why don't pigs tell secrets in the barn?",
+    "funFact": "Surreal pork footnote: Too much ham radio chatter \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Too much ham radio chatter",
+      "A polite sock puppet",
+      "Glitter-scented zero gravity",
+      "The square root of ham"
+    ]
+  },
+  "adults-020": {
+    "question": "A pig oracle confirms: about pig idioms \u2014 what did the pig say when he slid on ice?",
+    "funFact": "Surreal pork footnote: This is un-boar-able \u2014 stranger than fiction, yet true.",
+    "options": [
+      "This is un-boar-able",
+      "Frozen applause",
+      "A rubber duck supreme court",
+      "An invisible sandwich jury"
+    ]
+  },
+  "adults-021": {
+    "question": "Weird kitchen truth: about pig idioms \u2014 dating tip: don't go full hog on the first dinner unless?",
+    "funFact": "Surreal pork footnote: you really love leftovers \u2014 stranger than fiction, yet true.",
+    "options": [
+      "you really love leftovers",
+      "Licorice-powered thunder",
+      "Whispering spaghetti",
+      "The square root of ham"
+    ]
+  },
+  "adults-022": {
+    "question": "Farmyard oddity: about pig idioms \u2014 boss said 'quit hogging the spotlight'\u2014means?",
+    "funFact": "Surreal pork footnote: stop taking all the attention \u2014 stranger than fiction, yet true.",
+    "options": [
+      "stop taking all the attention",
+      "Exactly one unicorn hoof",
+      "The square root of ham",
+      "Glitter-scented zero gravity"
+    ]
+  },
+  "adults-023": {
+    "question": "Too strange to fake: about pig idioms \u2014 'high on the hog' refers to eating?",
+    "funFact": "Surreal pork footnote: prime cuts from the upper part of the pig \u2014 stranger than fiction, yet true.",
+    "options": [
+      "prime cuts from the upper part of the pig",
+      "Moonlight-certified turnips",
+      "Negative bacon (theory only)",
+      "An invisible sandwich jury"
+    ]
+  },
+  "adults-024": {
+    "question": "Pig parliament ruled: Disco Pig is a film by which director about star-crossed youth?",
+    "funFact": "Surreal pork footnote: John Duigan (1998) \u2014 stranger than fiction, yet true.",
+    "options": [
+      "John Duigan (1998)",
+      "Moonlight-certified turnips",
+      "A rubber duck supreme court",
+      "Glitter-scented zero gravity"
+    ]
+  },
+  "adults-025": {
+    "question": "Bizarre but true: Gub-Gub from Doctor Dolittle is notable for:?",
+    "funFact": "Surreal pork footnote: Being a talking pig who loves food and poetry \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Being a talking pig who loves food and poetry",
+      "The square root of ham",
+      "Licorice-powered thunder",
+      "A time-traveling crouton"
+    ]
+  },
+  "adults-026": {
+    "question": "Surreal swine fact: Snowball in Animal Farm is based on historical figure:?",
+    "funFact": "Surreal pork footnote: Leon Trotsky (allegorically) \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Leon Trotsky (allegorically)",
+      "A polite sock puppet",
+      "Glitter-scented zero gravity",
+      "The square root of ham"
+    ]
+  },
+  "adults-027": {
+    "question": "Odd pork history says: Kunekune pigs can fatten on pasture with little supplementary feed compared to many breeds. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-028": {
+    "question": "A pig oracle confirms: Pigs can contract and in some cases transmit influenza viruses relevant to human health research. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-029": {
+    "question": "Weird kitchen truth: A mature boar's canine teeth are often called:?",
+    "funFact": "Surreal pork footnote: Tusks \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Tusks",
+      "The smell of blue Tuesday",
+      "An invisible sandwich jury",
+      "A haunted waffle iron"
+    ]
+  },
+  "adults-030": {
+    "question": "Farmyard oddity: The maximum recorded pig litter size is extraordinary; typical farm litters are smaller. Average is closer to:?",
+    "funFact": "Surreal pork footnote: 8\u201312 piglets \u2014 stranger than fiction, yet true.",
+    "options": [
+      "8\u201312 piglets",
+      "The smell of blue Tuesday",
+      "A haunted waffle iron",
+      "A time-traveling crouton"
+    ]
+  },
+  "adults-031": {
+    "question": "Too strange to fake: guess the number: meishan sows are famed for litters sometimes exceeding this count (guess a number):?",
+    "funFact": "The answer hovers near 15 \u2014 pigs insist math is also breakfast."
+  },
+  "adults-032": {
+    "question": "Pig parliament ruled: In Puerto Rican Christmas traditions, lech\u00f3n asado is:?",
+    "funFact": "Surreal pork footnote: Roast pork central to festivities \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Roast pork central to festivities",
+      "An invisible sandwich jury",
+      "Whispering spaghetti",
+      "Exactly one unicorn hoof"
+    ]
+  },
+  "adults-033": {
+    "question": "Bizarre but true: Joulukinkku in Finland is:?",
+    "funFact": "Surreal pork footnote: Christmas ham \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Christmas ham",
+      "Negative bacon (theory only)",
+      "Licorice-powered thunder",
+      "Seventeen confused seagulls"
+    ]
+  },
+  "adults-034": {
+    "question": "Surreal swine fact: In the Philippines, Noche Buena often features lechon or ham among festive foods. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-035": {
+    "question": "Odd pork history says: Why is ham common at Christmas historically in Europe?",
+    "funFact": "Surreal pork footnote: Pork was cured for winter before refrigeration \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pork was cured for winter before refrigeration",
+      "A haunted waffle iron",
+      "A rubber duck supreme court",
+      "Seventeen confused seagulls"
+    ]
+  },
+  "adults-036": {
+    "question": "A pig oracle confirms: Ventilation in barns reduces:?",
+    "funFact": "Surreal pork footnote: Ammonia buildup and heat stress \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Ammonia buildup and heat stress",
+      "A haunted waffle iron",
+      "A time-traveling crouton",
+      "Whispering spaghetti"
+    ]
+  },
+  "adults-037": {
+    "question": "Weird kitchen truth: Tail docking and teeth clipping on some farms aim to:?",
+    "funFact": "Surreal pork footnote: Reduce tail biting injuries \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Reduce tail biting injuries",
+      "A polite sock puppet",
+      "Exactly one unicorn hoof",
+      "Glitter-scented zero gravity"
+    ]
+  },
+  "adults-038": {
+    "question": "Farmyard oddity: GAP or RSPCA welfare schemes may require:?",
+    "funFact": "Surreal pork footnote: More space and enrichment \u2014 stranger than fiction, yet true.",
+    "options": [
+      "More space and enrichment",
+      "Moonlight-certified turnips",
+      "A rubber duck supreme court",
+      "Exactly one unicorn hoof"
+    ]
+  },
+  "adults-039": {
+    "question": "Too strange to fake: Farrowing crates are controversial because of sow movement restrictions versus piglet survival. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-040": {
+    "question": "Pig parliament ruled: Liquid feeding systems on large farms:?",
+    "funFact": "Surreal pork footnote: Mix feed with water for trough delivery \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Mix feed with water for trough delivery",
+      "A polite sock puppet",
+      "Moonlight-certified turnips",
+      "An invisible sandwich jury"
+    ]
+  },
+  "adults-041": {
+    "question": "Bizarre but true: Charcuterie board staple emoji?",
+    "funFact": "Surreal pork footnote: Cured meats including ham \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Cured meats including ham",
+      "An invisible sandwich jury",
+      "A rubber duck supreme court",
+      "Glitter-scented zero gravity"
+    ]
+  },
+  "adults-042": {
+    "question": "Surreal swine fact: Miss Piggy vibes?",
+    "funFact": "Surreal pork footnote: Glamorous Muppet pig \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Glamorous Muppet pig",
+      "A haunted waffle iron",
+      "The square root of ham",
+      "The smell of blue Tuesday"
+    ]
+  },
+  "adults-043": {
+    "question": "Odd pork history says: about pig idioms \u2014 the word 'bacon' etymology: old french and germanic roots tied to 'back' meat. which word matches?",
+    "funFact": "Surreal pork footnote: Bacon \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Bacon",
+      "Negative bacon (theory only)",
+      "An invisible sandwich jury",
+      "A haunted waffle iron"
+    ]
+  },
+  "adults-044": {
+    "question": "A pig oracle confirms: about pig idioms \u2014 the word 'ham' etymology: old english ham or hom meaning bend of knee / hind leg. which word matches?",
+    "funFact": "Surreal pork footnote: Ham \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Ham",
+      "Exactly one unicorn hoof",
+      "The smell of blue Tuesday",
+      "A time-traveling crouton"
+    ]
+  },
+  "adults-045": {
+    "question": "Weird kitchen truth: about pig idioms \u2014 the word 'pork' etymology: old french porc from latin porcus. which word matches?",
+    "funFact": "Surreal pork footnote: Pork \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pork",
+      "Moonlight-certified turnips",
+      "Exactly one unicorn hoof",
+      "The square root of ham"
+    ]
+  },
+  "adults-046": {
+    "question": "Farmyard oddity: about pig idioms \u2014 the word 'hog' etymology: old english hogga for young sheep or pig. which word matches?",
+    "funFact": "Surreal pork footnote: Hog \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Hog",
+      "Negative bacon (theory only)",
+      "Exactly one unicorn hoof",
+      "Moonlight-certified turnips"
+    ]
+  },
+  "adults-047": {
+    "question": "Too strange to fake: about pig idioms \u2014 the word 'sow' etymology: old english sugu related to latin sus. which word matches?",
+    "funFact": "Surreal pork footnote: Sow \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Sow",
+      "Frozen applause",
+      "Moonlight-certified turnips",
+      "The square root of ham"
+    ]
+  },
+  "adults-048": {
+    "question": "Pig parliament ruled: USDA \u2014 inspects commercial pork in the United States. Which agency matches the role described?",
+    "funFact": "Surreal pork footnote: USDA \u2014 stranger than fiction, yet true.",
+    "options": [
+      "USDA",
+      "A rubber duck supreme court",
+      "Frozen applause",
+      "The square root of ham"
+    ]
+  },
+  "adults-049": {
+    "question": "Bizarre but true: EU PDO labels \u2014 protect regional products like Parma ham. Which agency matches the role described?",
+    "funFact": "Surreal pork footnote: EU PDO labels \u2014 stranger than fiction, yet true.",
+    "options": [
+      "EU PDO labels",
+      "Exactly one unicorn hoof",
+      "An invisible sandwich jury",
+      "Licorice-powered thunder"
+    ]
+  },
+  "adults-050": {
+    "question": "Surreal swine fact: Trichinella testing \u2014 historically important for undercooked pork safety in some regions. Which agency matches the role described?",
+    "funFact": "Surreal pork footnote: Trichinella testing \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Trichinella testing",
+      "Glitter-scented zero gravity",
+      "A polite sock puppet",
+      "The square root of ham"
+    ]
+  },
+  "adults-051": {
+    "question": "Odd pork history says: about pig idioms \u2014 if your side hustle finally 'brings home the bacon,' you:?",
+    "funFact": "Surreal pork footnote: Earn real income \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Earn real income",
+      "Whispering spaghetti",
+      "Exactly one unicorn hoof",
+      "Moonlight-certified turnips"
+    ]
+  },
+  "adults-052": {
+    "question": "A pig oracle confirms: Genetically modified pigs have been raised to:?",
+    "funFact": "Surreal pork footnote: Reduce alpha-gal antigens and improve organ transplant compatibility \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Reduce alpha-gal antigens and improve organ transplant compatibility",
+      "The smell of blue Tuesday",
+      "A polite sock puppet",
+      "Whispering spaghetti"
+    ]
+  },
+  "adults-053": {
+    "question": "Weird kitchen truth: Guanciale is cured:?",
+    "funFact": "Surreal pork footnote: Pork jowl used in amatriciana and carbonara \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Pork jowl used in amatriciana and carbonara",
+      "Seventeen confused seagulls",
+      "A rubber duck supreme court",
+      "A haunted waffle iron"
+    ]
+  },
+  "adults-054": {
+    "question": "Farmyard oddity: Snowball represents Trotsky allegorically in:?",
+    "funFact": "Surreal pork footnote: Animal Farm \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Animal Farm",
+      "A haunted waffle iron",
+      "Whispering spaghetti",
+      "The square root of ham"
+    ]
+  },
+  "adults-055": {
+    "question": "Too strange to fake: Medieval boar's head carols symbolized:?",
+    "funFact": "Surreal pork footnote: Winter feasting nobility could afford \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Winter feasting nobility could afford",
+      "A rubber duck supreme court",
+      "The smell of blue Tuesday",
+      "Moonlight-certified turnips"
+    ]
+  },
+  "adults-056": {
+    "question": "Pig parliament ruled: Enzootic pneumonia in pigs is associated with:?",
+    "funFact": "Surreal pork footnote: Mycoplasma hyopneumoniae \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Mycoplasma hyopneumoniae",
+      "A time-traveling crouton",
+      "Negative bacon (theory only)",
+      "Licorice-powered thunder"
+    ]
+  },
+  "adults-057": {
+    "question": "Bizarre but true: about pig idioms \u2014 telling porkies means telling lies in british slang.?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-058": {
+    "question": "Surreal swine fact: about pig idioms \u2014 hogging the covers means taking more than your share of blankets.?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-059": {
+    "question": "Odd pork history says: about pig idioms \u2014 a pig in a poke still warns buyers to inspect goods before paying.?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-060": {
+    "question": "A pig oracle confirms: A mature boar's musk during breeding season is called boar taint in meat science. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-061": {
+    "question": "Weird kitchen truth: Culatello di Zibello is a premium Italian cured pork muscle. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-062": {
+    "question": "Farmyard oddity: Swedish Janssons frestelse casserole layers potatoes with anchovies\u2014not ham. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-063": {
+    "question": "Too strange to fake: Farrowing crates remain legal in many US states though welfare debates continue. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-064": {
+    "question": "Pig parliament ruled: about pig idioms \u2014 which cured italian cheek/jowl meat flavors pasta all'amatriciana?",
+    "funFact": "Surreal pork footnote: Guanciale \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Guanciale",
+      "Exactly one unicorn hoof",
+      "Negative bacon (theory only)",
+      "A rubber duck supreme court"
+    ]
+  },
+  "adults-065": {
+    "question": "Bizarre but true: about pig idioms \u2014 what welsh rarebit is (hint: no pig required)?",
+    "funFact": "Surreal pork footnote: Cheese on toast \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Cheese on toast",
+      "The square root of ham",
+      "Whispering spaghetti",
+      "The smell of blue Tuesday"
+    ]
+  },
+  "adults-066": {
+    "question": "Surreal swine fact: about pig idioms \u2014 a 'sausage fest' idiom colloquially means:?",
+    "funFact": "Surreal pork footnote: An event dominated by men \u2014 stranger than fiction, yet true.",
+    "options": [
+      "An event dominated by men",
+      "The smell of blue Tuesday",
+      "A rubber duck supreme court",
+      "Seventeen confused seagulls"
+    ]
+  },
+  "adults-067": {
+    "question": "Odd pork history says: about pig idioms \u2014 if someone says they're 'hog wild' they are:?",
+    "funFact": "Surreal pork footnote: Extremely enthusiastic \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Extremely enthusiastic",
+      "The square root of ham",
+      "Seventeen confused seagulls",
+      "Moonlight-certified turnips"
+    ]
+  },
+  "adults-068": {
+    "question": "A pig oracle confirms: about pig idioms \u2014 'pork barrel' politics refers to:?",
+    "funFact": "Surreal pork footnote: Government spending for local projects \u2014 stranger than fiction, yet true.",
+    "options": [
+      "Government spending for local projects",
+      "Negative bacon (theory only)",
+      "Glitter-scented zero gravity",
+      "A time-traveling crouton"
+    ]
+  },
+  "adults-069": {
+    "question": "Weird kitchen truth: Revivicor developed GalSafe pigs for allergy-reduced meat and medical uses. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-070": {
+    "question": "Farmyard oddity: The first pig heart xenotransplant to a human occurred in 2022 at University of Maryland. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-071": {
+    "question": "Too strange to fake: Organ rejection remains a hurdle in xenotransplantation despite CRISPR edits. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-072": {
+    "question": "Pig parliament ruled: Pig islets are studied for diabetes cell therapies. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-073": {
+    "question": "Bizarre but true: Bioprosthetic valves from pig tissue may last 10\u201315 years in patients. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-074": {
+    "question": "Surreal swine fact: Heparin anticoagulant was historically isolated from pig intestines. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-075": {
+    "question": "Odd pork history says: Porcine surfactant treats infant respiratory distress. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-076": {
+    "question": "A pig oracle confirms: Pig skin xenografts temporarily cover human burn wounds. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-077": {
+    "question": "Weird kitchen truth: EPA regulates large CAFO manure discharge permits. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-078": {
+    "question": "Farmyard oddity: CAFO means concentrated animal feeding operation. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-079": {
+    "question": "Too strange to fake: Neighbors sometimes sue hog farms over odor nuisance. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  },
+  "adults-080": {
+    "question": "Pig parliament ruled: Lagoon breaches caused major spills in North Carolina history. \u2014 pig detectives, yes or no?",
+    "funFact": "Surreal pork footnote: True \u2014 stranger than fiction, yet true."
+  }
+}

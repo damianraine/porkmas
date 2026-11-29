@@ -35,6 +35,7 @@ import tv.porkmas.app.ui.PorkGold
 import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.tvBringIntoViewOnFocus
 import tv.porkmas.app.ui.components.ConfettiLayer
+import tv.porkmas.app.ui.components.GameSurpriseHost
 import tv.porkmas.app.ui.components.PorkCutDiagram
 import tv.porkmas.app.ui.components.RewardPigOverlay
 import tv.porkmas.core.model.RewardAnimation
@@ -132,7 +133,8 @@ fun NameTheCutPlayScreen(
         compact = true,
         scrollContent = false,
     ) {
-        Column(Modifier.fillMaxSize()) {
+        GameSurpriseHost(Modifier.fillMaxSize()) {
+            Column(Modifier.fillMaxSize()) {
             if (r == null || engine.finished) {
                 Text("No more chops — time to crown a winner!", color = Color.White, fontSize = 24.sp)
                 PorkButton("See winners", onClick = onFinish)
@@ -208,6 +210,7 @@ fun NameTheCutPlayScreen(
                         kidsMode = false,
                     )
                 }
+            }
             }
         }
     }
