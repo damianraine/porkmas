@@ -19,7 +19,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -105,8 +107,13 @@ fun SausageCatchGame(onBack: () -> Unit) {
             PorkButton("▶") { basket = (basket + 1).coerceAtMost(4) }
         }
         Canvas(Modifier.fillMaxWidth().height(200.dp)) {
-            drawRoundRect(Color(0xFF8B1A2B), Offset(size.width * sausageLane / 5f, 0f), androidx.compose.ui.geometry.Size(40f, 80f), 8f)
-            drawRect(Color(0xFFF5C542), Offset(size.width * basket / 5f, size.height - 40f), androidx.compose.ui.geometry.Size(60f, 20f))
+            drawRoundRect(
+                Color(0xFF8B1A2B),
+                Offset(size.width * sausageLane / 5f, 0f),
+                Size(40f, 80f),
+                CornerRadius(8f, 8f),
+            )
+            drawRect(Color(0xFFF5C542), Offset(size.width * basket / 5f, size.height - 40f), Size(60f, 20f))
         }
     }
 }
@@ -168,8 +175,9 @@ fun HiddenPigletGame(onBack: () -> Unit) {
             (0 until 16).joinToString(" ") { i ->
                 when {
                     i == hide && found -> "🐷"
-                    revealed[i] -> if (i == hide) "🐷" else "🌿"
-                    else "❓"
+                    revealed[i] && i == hide -> "🐷"
+                    revealed[i] -> "🌿"
+                    else -> "❓"
                 }
             },
             fontSize = 22.sp,
