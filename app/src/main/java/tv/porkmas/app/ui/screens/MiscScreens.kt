@@ -120,6 +120,7 @@ fun HowToPlayScreen(onBack: () -> Unit) {
             BodyCopy("• Fire TV / Android TV remote: D-pad moves focus, OK / Select / centre activates, Back retreats.")
             BodyCopy("• Trivia: set teams, answer in turns, collect curly tails per category.")
             BodyCopy("• Music keeps playing — jukebox shows timed lyrics when LRC files are present.")
+            BodyCopy("• Musical Porktues: dance when the pig dances, freeze on OINK! Host can press Oink now.")
             PorkButton("Got it!", Modifier.focusRequester(focus), onClick = onBack)
         }
     }
@@ -130,6 +131,7 @@ fun PlaygroundMenuScreen(onPick: (String) -> Unit, onBack: () -> Unit) {
     val focus = remember { FocusRequester() }
     RequestInitialFocus(focus)
     val games = listOf(
+        "musical_porktues" to "Musical Porktues",
         "muddy_puddle" to "Muddy Puddle Jump",
         "sausage_catch" to "Catch the Falling Sausages",
         "memory" to "Pig Memory Match",

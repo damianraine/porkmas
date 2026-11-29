@@ -21,3 +21,4 @@ google-services.json
 .vscode/
 out/
 content/songs-import/
+emulator.log

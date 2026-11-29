@@ -16,6 +16,7 @@ sealed interface PorkRoute {
     data object Jukebox : PorkRoute
     data object Settings : PorkRoute
     data object HowToPlay : PorkRoute
+    data object MusicalPorktues : PorkRoute
 }
 
 class PorkNavigator : ViewModel() {
