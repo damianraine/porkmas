@@ -75,7 +75,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "multiple_choice",
-    "question": "Jamón ibérico comes primarily from which country?",
+    "question": "Jam\u00f3n ib\u00e9rico comes primarily from which country?",
     "options": [
       "Spain",
       "Canada",
@@ -545,7 +545,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "multiple_choice",
-    "question": "Which country is strongly linked to Bánh mì often with pork?",
+    "question": "Which country is strongly linked to B\u00e1nh m\u00ec often with pork?",
     "options": [
       "Vietnam",
       "Antarctica",
@@ -745,7 +745,7 @@
     "category": "Christmas Pigs",
     "type": "picture",
     "question": "What tradition fits this emoji pair?",
-    "pictureEmoji": "🐷🧒",
+    "pictureEmoji": "\ud83d\udc37\ud83e\uddd2",
     "options": [
       "Children's TV pig",
       "Deep-sea fish",
@@ -875,12 +875,12 @@
   {
     "category": "Pork Pies & Food",
     "type": "multiple_choice",
-    "question": "NDSU guidance for whole-muscle pork roasts targets 145°F with rest time.",
+    "question": "NDSU guidance for whole-muscle pork roasts targets 145\u00b0F with rest time.",
     "options": [
       "True for roasts with rest",
-      "False—always 200°F",
-      "False—always 100°F",
-      "False—no cooking needed"
+      "False\u2014always 200\u00b0F",
+      "False\u2014always 100\u00b0F",
+      "False\u2014no cooking needed"
     ],
     "correctIndex": 0,
     "difficulty": 4,
@@ -919,7 +919,7 @@
     "type": "multiple_choice",
     "question": "Weaning age for piglets on commercial farms is often around:",
     "options": [
-      "3–4 weeks (facilities vary)",
+      "3\u20134 weeks (facilities vary)",
       "10 years",
       "1 day only",
       "Never"
@@ -1072,8 +1072,8 @@
     "category": "Down on the Farm",
     "type": "guess_number",
     "question": "Approximate daily feed intake for a market hog near finish weight (kg)",
-    "correctNumber": 2.5,
-    "numberTolerance": 1.0,
+    "correctNumber": 2,
+    "numberTolerance": 1,
     "difficulty": 4,
     "id": "family-086"
   },
@@ -1546,7 +1546,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Peruvian chicharrón fries pork in its own fat.",
+    "question": "Peruvian chicharr\u00f3n fries pork in its own fat.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-145"
@@ -1554,7 +1554,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Colombian bandeja paisa includes chicharrón.",
+    "question": "Colombian bandeja paisa includes chicharr\u00f3n.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-146"
@@ -1594,7 +1594,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Yucatán sour orange marinade flavors cochinita.",
+    "question": "Yucat\u00e1n sour orange marinade flavors cochinita.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-151"
@@ -1602,7 +1602,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Carnitas Michoacán slow-fry pork in copper pots traditionally.",
+    "question": "Carnitas Michoac\u00e1n slow-fry pork in copper pots traditionally.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-152"
@@ -1634,7 +1634,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Menudo blanco is tripe soup—not pork-centric.",
+    "question": "Menudo blanco is tripe soup\u2014not pork-centric.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-156"
@@ -1666,7 +1666,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Peru cuy is guinea pig—not domestic hog.",
+    "question": "Peru cuy is guinea pig\u2014not domestic hog.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-160"
@@ -1682,7 +1682,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Trinidad doubles are chickpea—not pork.",
+    "question": "Trinidad doubles are chickpea\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-162"
@@ -1690,7 +1690,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Cuban lechón asado roasts whole pig for celebrations.",
+    "question": "Cuban lech\u00f3n asado roasts whole pig for celebrations.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-163"
@@ -1706,7 +1706,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Dominican chicharrón crisps pork belly bites.",
+    "question": "Dominican chicharr\u00f3n crisps pork belly bites.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-165"
@@ -1738,7 +1738,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Québec tourtière pie seasons minced pork for Christmas.",
+    "question": "Qu\u00e9bec tourti\u00e8re pie seasons minced pork for Christmas.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-169"
@@ -1802,7 +1802,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "St. Louis gooey butter cake is sweet—not pork.",
+    "question": "St. Louis gooey butter cake is sweet\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-177"
@@ -1810,7 +1810,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Chicago Italian beef is beef—not pork.",
+    "question": "Chicago Italian beef is beef\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-178"
@@ -1818,7 +1818,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Detroit coney dogs use beef franks—not pork-only.",
+    "question": "Detroit coney dogs use beef franks\u2014not pork-only.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-179"
@@ -1826,7 +1826,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Cincinnati chili atop spaghetti is beef—not pork.",
+    "question": "Cincinnati chili atop spaghetti is beef\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-180"
@@ -1874,7 +1874,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Nürnberg rostbratwurst are small pork sausages.",
+    "question": "N\u00fcrnberg rostbratwurst are small pork sausages.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-186"
@@ -1914,7 +1914,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Leberkäse Bavarian meatloaf is finely ground pork and beef.",
+    "question": "Leberk\u00e4se Bavarian meatloaf is finely ground pork and beef.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-191"
@@ -1962,7 +1962,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Jägerschnitzel serves cutlet with mushroom gravy.",
+    "question": "J\u00e4gerschnitzel serves cutlet with mushroom gravy.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-197"
@@ -1970,7 +1970,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Käsespätzle is cheese noodles—not pork.",
+    "question": "K\u00e4sesp\u00e4tzle is cheese noodles\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-198"
@@ -1978,7 +1978,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Spätzle sides accompany pork roasts in Alsace.",
+    "question": "Sp\u00e4tzle sides accompany pork roasts in Alsace.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-199"
@@ -2010,7 +2010,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Confit de canard is duck—not pork.",
+    "question": "Confit de canard is duck\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-203"
@@ -2026,7 +2026,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Pâté de campagne coarse pork liver pâté.",
+    "question": "P\u00e2t\u00e9 de campagne coarse pork liver p\u00e2t\u00e9.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-205"
@@ -2058,7 +2058,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Tarte flambée Alsatian flatbread may add bacon lardons.",
+    "question": "Tarte flamb\u00e9e Alsatian flatbread may add bacon lardons.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-209"
@@ -2114,7 +2114,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Serrano and ibérico differ by breed and diet.",
+    "question": "Serrano and ib\u00e9rico differ by breed and diet.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-216"
@@ -2122,7 +2122,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Bellota ibérico pigs graze acorns in dehesa pastures.",
+    "question": "Bellota ib\u00e9rico pigs graze acorns in dehesa pastures.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-217"
@@ -2130,7 +2130,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Cebo ibérico pigs eat farm feed mostly.",
+    "question": "Cebo ib\u00e9rico pigs eat farm feed mostly.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-218"
@@ -2138,7 +2138,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Jamón ibérico de bellota commands premium prices.",
+    "question": "Jam\u00f3n ib\u00e9rico de bellota commands premium prices.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-219"
@@ -2146,7 +2146,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Paleta is shoulder ham cured like jamón.",
+    "question": "Paleta is shoulder ham cured like jam\u00f3n.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-220"
@@ -2194,7 +2194,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Cocido madrileño stew combines chickpeas and pork meats.",
+    "question": "Cocido madrile\u00f1o stew combines chickpeas and pork meats.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-226"
@@ -2226,7 +2226,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Arrosticini Abruzzo skewers grill lamb traditionally—not pork.",
+    "question": "Arrosticini Abruzzo skewers grill lamb traditionally\u2014not pork.",
     "correctBool": true,
     "difficulty": 3,
     "id": "family-230"

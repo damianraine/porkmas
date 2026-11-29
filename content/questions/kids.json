@@ -18,7 +18,7 @@
     "category": "Pig Facts",
     "type": "picture",
     "question": "What animal is this emoji?",
-    "pictureEmoji": "🐷",
+    "pictureEmoji": "\ud83d\udc37",
     "options": [
       "Pig",
       "Cow",
@@ -108,7 +108,7 @@
     "category": "Pig Facts",
     "type": "picture",
     "question": "Which farm animal has a curly tail in many stories?",
-    "pictureEmoji": "🐖",
+    "pictureEmoji": "\ud83d\udc16",
     "options": [
       "Pig",
       "Horse",
@@ -306,7 +306,7 @@
     "category": "Famous Pigs",
     "type": "picture",
     "question": "Peppa Pig's family loves muddy puddles. Pick the emoji that fits a pig:",
-    "pictureEmoji": "👨‍👩‍👧",
+    "pictureEmoji": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67",
     "options": [
       "Family fun outside",
       "Only fish",
@@ -420,7 +420,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "multiple_choice",
-    "question": "Which country is famous for jamón (cured ham)?",
+    "question": "Which country is famous for jam\u00f3n (cured ham)?",
     "options": [
       "Spain",
       "Iceland only",
@@ -508,7 +508,7 @@
     "correctNumber": 3,
     "numberTolerance": 1,
     "difficulty": 2,
-    "funFact": "Farmers often say 'three months, three weeks, and three days'—about 114 days.",
+    "funFact": "Farmers often say 'three months, three weeks, and three days'\u2014about 114 days.",
     "id": "kids-039"
   },
   {
@@ -648,7 +648,7 @@
     "type": "multiple_choice",
     "question": "Do pigs have sweat glands like humans that cool them easily?",
     "options": [
-      "Not much—they cool off in water or mud",
+      "Not much\u2014they cool off in water or mud",
       "Yes, they sweat rivers",
       "They never get warm",
       "They only live in snow"
@@ -705,9 +705,9 @@
     "question": "Are pigs hooved animals?",
     "options": [
       "Yes",
-      "No—they have feathers",
-      "No—they have fins",
-      "No—they have wheels"
+      "No\u2014they have feathers",
+      "No\u2014they have fins",
+      "No\u2014they have wheels"
     ],
     "correctIndex": 0,
     "difficulty": 2,
@@ -747,9 +747,9 @@
     "question": "Do pigs have four legs?",
     "options": [
       "Yes",
-      "No—six legs",
-      "No—they hop on one",
-      "No—they slither"
+      "No\u2014six legs",
+      "No\u2014they hop on one",
+      "No\u2014they slither"
     ],
     "correctIndex": 0,
     "difficulty": 1,
@@ -761,9 +761,9 @@
     "question": "Is the pig scientifically a mammal?",
     "options": [
       "Yes",
-      "No—it is a fish",
-      "No—it is a rock",
-      "No—it is a plant"
+      "No\u2014it is a fish",
+      "No\u2014it is a rock",
+      "No\u2014it is a plant"
     ],
     "correctIndex": 0,
     "difficulty": 1,
@@ -775,7 +775,7 @@
     "question": "Can pigs recognize other pigs and people?",
     "options": [
       "Yes",
-      "No—they recognize nothing",
+      "No\u2014they recognize nothing",
       "Only colors",
       "Only numbers over 1000"
     ],
@@ -1064,7 +1064,7 @@
     "type": "multiple_choice",
     "question": "In Germany, Schweinebraten can be a pork roast for festive meals.",
     "options": [
-      "True statement—pork roast for holidays",
+      "True statement\u2014pork roast for holidays",
       "Pigs only eat Christmas trees",
       "Hams are banned in winter",
       "Bacon is a winter sport"
@@ -1110,7 +1110,7 @@
     "category": "Pork Pies & Food",
     "type": "picture",
     "question": "What food or animal matches this emoji?",
-    "pictureEmoji": "🥓",
+    "pictureEmoji": "\ud83e\udd53",
     "options": [
       "Bacon",
       "Broccoli",
@@ -1183,7 +1183,7 @@
     "question": "Pigs have 44 teeth when adults",
     "correctBool": true,
     "difficulty": 2,
-    "funFact": "Pigs have 44 teeth when adults—more than humans' 32.",
+    "funFact": "Pigs have 44 teeth when adults\u2014more than humans' 32.",
     "id": "kids-096"
   },
   {
@@ -1201,7 +1201,7 @@
     "question": "Mini pigs still need lots of care and space",
     "correctBool": true,
     "difficulty": 2,
-    "funFact": "Mini pigs still need lots of care and space—they are not toy animals.",
+    "funFact": "Mini pigs still need lots of care and space\u2014they are not toy animals.",
     "id": "kids-098"
   },
   {
@@ -1694,7 +1694,7 @@
     "category": "Pig Facts",
     "type": "picture",
     "question": "Which animal sniffs with a flat nose?",
-    "pictureEmoji": "🐽",
+    "pictureEmoji": "\ud83d\udc3d",
     "options": [
       "Pig",
       "Shark",
@@ -2308,7 +2308,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Cochinita pibil is slow-roasted pork in Yucatán cuisine.",
+    "question": "Cochinita pibil is slow-roasted pork in Yucat\u00e1n cuisine.",
     "correctBool": true,
     "difficulty": 1,
     "id": "kids-216"
@@ -2428,7 +2428,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Pâté can be made from pork liver and fat.",
+    "question": "P\u00e2t\u00e9 can be made from pork liver and fat.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-231"
@@ -2556,7 +2556,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Iberian pigs eat acorns for jamón ibérico de bellota.",
+    "question": "Iberian pigs eat acorns for jam\u00f3n ib\u00e9rico de bellota.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-247"
@@ -2604,7 +2604,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Kunekune means 'fat and round' in Māori.",
+    "question": "Kunekune means 'fat and round' in M\u0101ori.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-253"
@@ -2612,7 +2612,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Micro pigs are marketing terms—not truly teacup-sized forever.",
+    "question": "Micro pigs are marketing terms\u2014not truly teacup-sized forever.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-254"
@@ -2780,7 +2780,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Sweating like a pig is ironic—pigs wallow instead.",
+    "question": "Sweating like a pig is ironic\u2014pigs wallow instead.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-275"
@@ -2804,7 +2804,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "2026 is a Fire Horse year—not Pig (2019 was recent Pig year).",
+    "question": "2026 is a Fire Horse year\u2014not Pig (2019 was recent Pig year).",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-278"
@@ -2908,7 +2908,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Tempeh is not pork—it is fermented soy.",
+    "question": "Tempeh is not pork\u2014it is fermented soy.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-291"
@@ -3252,7 +3252,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Bánh mì thịt uses Vietnamese pork fillings.",
+    "question": "B\u00e1nh m\u00ec th\u1ecbt uses Vietnamese pork fillings.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-334"
@@ -3260,7 +3260,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Bún chả pairs grilled pork with noodles in Hanoi.",
+    "question": "B\u00fan ch\u1ea3 pairs grilled pork with noodles in Hanoi.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-335"
@@ -3580,7 +3580,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Kung pao chicken is chicken—not pork.",
+    "question": "Kung pao chicken is chicken\u2014not pork.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-375"
@@ -3604,7 +3604,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Peking duck is duck—not pork.",
+    "question": "Peking duck is duck\u2014not pork.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-378"
@@ -3676,7 +3676,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Takoyaki balls are octopus—not pork.",
+    "question": "Takoyaki balls are octopus\u2014not pork.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-387"
@@ -3732,7 +3732,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Sundae is Korean blood sausage—not ice cream.",
+    "question": "Sundae is Korean blood sausage\u2014not ice cream.",
     "correctBool": true,
     "difficulty": 2,
     "id": "kids-394"

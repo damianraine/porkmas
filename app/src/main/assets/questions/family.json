@@ -1,0 +1,2282 @@
+[
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Approximately how long is the gestation period of a domestic pig?",
+    "options": [
+      "About 114 days (3 months, 3 weeks, 3 days)",
+      "9 months exactly like humans",
+      "30 days",
+      "2 years"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-001"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "How many teeth can an adult pig have? (nearest whole number)",
+    "correctNumber": 44,
+    "numberTolerance": 2,
+    "difficulty": 3,
+    "id": "family-002"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pigs are considered among the most intelligent domestic animals.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-003"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Which organ from pigs has been used in human heart valve replacement surgery?",
+    "options": [
+      "Heart valve (bioprosthetic valves)",
+      "Liver only for taste",
+      "Hoof",
+      "Tail"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-004"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Why did farmers historically use pigs to find truffles?",
+    "options": [
+      "Pigs are attracted to truffle scent and root well",
+      "Pigs glow near mushrooms",
+      "Pigs only eat truffles",
+      "Pigs repel truffles"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-005"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which Italian city is strongly associated with prosciutto di Parma?",
+    "options": [
+      "Parma",
+      "Venice only",
+      "Naples only",
+      "Milan only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-006"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Jam\u00f3n ib\u00e9rico comes primarily from which country?",
+    "options": [
+      "Spain",
+      "Canada",
+      "Egypt",
+      "New Zealand"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-007"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "What part of the pig is traditionally used to make bacon in the UK and USA?",
+    "options": [
+      "Pork belly",
+      "Pig tail only",
+      "Pig ear only",
+      "Hoof only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-008"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Black pudding is a type of blood sausage that can include pork fat.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-009"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Who created the children's series Peppa Pig?",
+    "options": [
+      "Neville Astley and Mark Baker",
+      "Walt Disney alone",
+      "Dr. Seuss alone",
+      "Roald Dahl alone"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-010"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "In Animal Farm, which pig leads the rebellion alongside Snowball at first?",
+    "options": [
+      "Napoleon and Snowball",
+      "Wilbur and Charlotte",
+      "Babe and Fly",
+      "Peppa and George"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-011"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Which film features a pig who herds sheep?",
+    "options": [
+      "Babe",
+      "Jaws",
+      "Finding Nemo",
+      "The Lion King"
+    ],
+    "correctIndex": 0,
+    "difficulty": 2,
+    "id": "family-012"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "In the UK, 'pigs in blankets' at Christmas most often refers to:",
+    "options": [
+      "Small sausages wrapped in bacon",
+      "Pigs wearing coats",
+      "Turkey stuffed with fish",
+      "Mince pies only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-013"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "A honey-glazed Christmas ham is often scored in a pattern called:",
+    "options": [
+      "Diamond or crosshatch scoring before glazing",
+      "Only blue paint",
+      "Only holes with no glaze",
+      "Ice scoring"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-014"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "What is a barrow?",
+    "options": [
+      "A castrated male pig",
+      "A female pig with piglets",
+      "A wild boar in Africa only",
+      "A type of chicken"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-015"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Farrowing refers to:",
+    "options": [
+      "A sow giving birth to piglets",
+      "Harvesting wheat",
+      "Milking cows",
+      "Shearing sheep"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-016"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "What does 'bringing home the bacon' historically refer to?",
+    "options": [
+      "Earning a living / winning a prize pig in fair games",
+      "Only vegetable gardening",
+      "Only swimming",
+      "Only knitting"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-017"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "The domestic pig's scientific name is:",
+    "options": [
+      "Sus scrofa domesticus",
+      "Canis lupus",
+      "Felis catus",
+      "Equus caballus"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-018"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Compared to dogs, pigs in studies often:",
+    "options": [
+      "Learn commands and solve puzzles well",
+      "Cannot learn at all",
+      "Only sleep",
+      "Only fly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-019"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Chitterlings (chitlins) are traditionally prepared from:",
+    "options": [
+      "Pig intestines",
+      "Pig feathers",
+      "Cow milk only",
+      "Apple peels only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-020"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Mortadella is a large Italian sausage traditionally made with:",
+    "options": [
+      "Pork and sometimes pistachios",
+      "Only rice",
+      "Only seaweed",
+      "Only corn syrup"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-021"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Country ham in the American South is typically:",
+    "options": [
+      "Salt-cured and aged",
+      "Eaten raw without curing",
+      "Made from tofu",
+      "Frozen instantly only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-022"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Wilbur is saved in Charlotte's Web because Charlotte weaves words into her web calling him:",
+    "options": [
+      "Some Pig / Terrific / Radiant / Humble",
+      "Only 'Breakfast'",
+      "Only 'Sold'",
+      "Only 'Invisible'"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-023"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Porky Pig debuted in the 1930s from which studio?",
+    "options": [
+      "Warner Bros. (Looney Tunes)",
+      "Pixar only",
+      "Studio Ghibli only",
+      "DreamWorks only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-024"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "The Muppet Miss Piggy's signature move includes:",
+    "options": [
+      "Karate chop ('hi-yah!')",
+      "Only sleeping",
+      "Only diving",
+      "Only typing"
+    ],
+    "correctIndex": 0,
+    "difficulty": 2,
+    "id": "family-025"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "A gilt becomes a sow after:",
+    "options": [
+      "Farrowing (giving birth)",
+      "Flying",
+      "Laying eggs",
+      "Growing wool"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-026"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Biosecurity on pig farms helps prevent:",
+    "options": [
+      "Disease spread between herds",
+      "Pigs learning math",
+      "Rain",
+      "Sunlight"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-027"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is often used for pulled pork?",
+    "options": [
+      "Shoulder",
+      "Loin",
+      "Belly",
+      "Ham"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-028"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is source of pork chops?",
+    "options": [
+      "Loin",
+      "Shoulder",
+      "Belly",
+      "Ham"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-029"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is source of bacon?",
+    "options": [
+      "Belly",
+      "Shoulder",
+      "Loin",
+      "Ham"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-030"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is rear leg, cured as ham?",
+    "options": [
+      "Ham",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-031"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is popular for barbecue?",
+    "options": [
+      "Ribs",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-032"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is lean, quick-cooking cut?",
+    "options": [
+      "Tenderloin",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-033"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is used for guanciale in Italian cooking?",
+    "options": [
+      "Jowl",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-034"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is lower leg, used in stews?",
+    "options": [
+      "Hock",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-035"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is another shoulder-style cut?",
+    "options": [
+      "Picnic shoulder",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-036"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which pork cut is longer rib section from belly side?",
+    "options": [
+      "Spare ribs",
+      "Shoulder",
+      "Loin",
+      "Belly"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-037"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to Schweinshaxe (roasted pork knuckle)?",
+    "options": [
+      "Germany",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-038"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to Lechon (whole roasted pig)?",
+    "options": [
+      "Philippines",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-039"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to Char siu (barbecued pork)?",
+    "options": [
+      "China",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-040"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to B\u00e1nh m\u00ec often with pork?",
+    "options": [
+      "Vietnam",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-041"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to Kielbasa (sausage often pork-based)?",
+    "options": [
+      "Poland",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-042"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to Goulash can include pork?",
+    "options": [
+      "Hungary",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-043"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to Feijoada often includes pork?",
+    "options": [
+      "Brazil",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-044"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Which country is strongly linked to BBQ pulled pork sandwiches?",
+    "options": [
+      "USA",
+      "Antarctica",
+      "No country",
+      "Only fictional"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-045"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Stollen: German Christmas bread sometimes with marzipan 'pig' good-luck symbols",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-046"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Roast suckling pig: served at festive meals in several cultures including some Latin American Christmas celebrations",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-047"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Candy canes: required by law to contain pork",
+    "correctBool": false,
+    "difficulty": 2,
+    "id": "family-048"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Yule ham: glazed ham appears on many North American holiday tables",
+    "correctBool": true,
+    "difficulty": 2,
+    "id": "family-049"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The expression 'Make a silk purse out of a sow's ear' means:",
+    "options": [
+      "try to make something fine from poor materials",
+      "Pigs can talk",
+      "Pigs are birds",
+      "Pigs never eat"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-050"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The expression 'Buy a pig in a poke' means:",
+    "options": [
+      "buy something unseen and risk disappointment",
+      "Pigs can talk",
+      "Pigs are birds",
+      "Pigs never eat"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-051"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The expression 'Cast pearls before swine' means:",
+    "options": [
+      "offer something valuable to those who won't appreciate it",
+      "Pigs can talk",
+      "Pigs are birds",
+      "Pigs never eat"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-052"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The expression 'Pig out' means:",
+    "options": [
+      "eat a large amount eagerly",
+      "Pigs can talk",
+      "Pigs are birds",
+      "Pigs never eat"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-053"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "The expression 'Sweat like a pig' means:",
+    "options": [
+      "perspire heavily",
+      "Pigs can talk",
+      "Pigs are birds",
+      "Pigs never eat"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-054"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "Average litter size for domestic pigs (whole number)",
+    "correctNumber": 10,
+    "numberTolerance": 4,
+    "difficulty": 3,
+    "id": "family-055"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "Approximate maximum running speed of a pig in km/h",
+    "correctNumber": 17,
+    "numberTolerance": 5,
+    "difficulty": 3,
+    "id": "family-056"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "guess_number",
+    "question": "Years pigs may live on good farms (rounded)",
+    "correctNumber": 15,
+    "numberTolerance": 5,
+    "difficulty": 3,
+    "id": "family-057"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "picture",
+    "question": "What tradition fits this emoji pair?",
+    "pictureEmoji": "\ud83d\udc37\ud83e\uddd2",
+    "options": [
+      "Children's TV pig",
+      "Deep-sea fish",
+      "Mountain",
+      "Car brand"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-058"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "For Peppa Pig, which fact is correct: 2004?",
+    "options": [
+      "2004",
+      "1920",
+      "1989",
+      "2018"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-059"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "For Babe, which fact is correct: 1995?",
+    "options": [
+      "1995",
+      "2005",
+      "1965",
+      "2020"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-060"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "For Charlotte's Web, which fact is correct: 1952 novel by E. B. White?",
+    "options": [
+      "E. B. White",
+      "J. K. Rowling only",
+      "Hemingway only",
+      "Tolkien only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-061"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "For Percy Pig, which fact is correct: Marks & Spencer?",
+    "options": [
+      "Marks & Spencer",
+      "NASA",
+      "IKEA only",
+      "UN only"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-062"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Crossbreeding pigs can improve growth and meat quality.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-063"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pigs are monogastric animals (single-chambered stomach).",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "family-064"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pasture-raised pigs may forage for plants and roots.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-065"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "All commercial pork is identical with no breed differences.",
+    "correctBool": false,
+    "difficulty": 3,
+    "id": "family-066"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Sus scrofa domesticus is the scientific name for:",
+    "options": [
+      "The domestic pig",
+      "The domestic cow",
+      "The domestic sheep",
+      "The domestic chicken"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-067"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "multiple_choice",
+    "question": "Which vitamin do pigs synthesize from sunlight on their skin like humans?",
+    "options": [
+      "Vitamin D",
+      "Vitamin Z",
+      "Vitamin only from moonlight",
+      "None ever"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-068"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "NDSU guidance for whole-muscle pork roasts targets 145\u00b0F with rest time.",
+    "options": [
+      "True for roasts with rest",
+      "False\u2014always 200\u00b0F",
+      "False\u2014always 100\u00b0F",
+      "False\u2014no cooking needed"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-069"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "multiple_choice",
+    "question": "Babe avoided becoming Christmas dinner because he learned to:",
+    "options": [
+      "Herd sheep",
+      "Fly a jet",
+      "Win chess",
+      "Paint portraits"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-070"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "multiple_choice",
+    "question": "Joulukinkku mustard-crusted ham is associated with:",
+    "options": [
+      "Finland",
+      "Only deserts",
+      "Only Antarctica",
+      "Only the Moon"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-071"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "multiple_choice",
+    "question": "Weaning age for piglets on commercial farms is often around:",
+    "options": [
+      "3\u20134 weeks (facilities vary)",
+      "10 years",
+      "1 day only",
+      "Never"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-072"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "multiple_choice",
+    "question": "'In a pig's eye' expresses:",
+    "options": [
+      "Strong disbelief",
+      "Guaranteed success",
+      "Deep sleep",
+      "Swimming skill"
+    ],
+    "correctIndex": 0,
+    "difficulty": 3,
+    "id": "family-073"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "Pigs can use mirrors to find hidden food in some experiments.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "family-074"
+  },
+  {
+    "category": "Pig Facts",
+    "type": "true_false",
+    "question": "A pig's sense of smell is among its strongest senses.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-075"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Prosciutto di Parma has EU protected designation of origin.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "family-076"
+  },
+  {
+    "category": "Famous Pigs",
+    "type": "true_false",
+    "question": "Neville Astley co-created Peppa Pig.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-077"
+  },
+  {
+    "category": "Christmas Pigs",
+    "type": "true_false",
+    "question": "Swedish julbord buffets often include Christmas ham.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-078"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Artificial insemination is common in modern swine breeding.",
+    "correctBool": true,
+    "difficulty": 4,
+    "id": "family-079"
+  },
+  {
+    "category": "Pig Puns",
+    "type": "true_false",
+    "question": "Casting pearls before swine means offering value to the unappreciative.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-080"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Smithfield is best known as: Virginia ham brand and pork processor history. Which name fits?",
+    "options": [
+      "Smithfield",
+      "Fictional only",
+      "Car manufacturer",
+      "Software firm"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-081"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Hormel is best known as: company behind Spam and many pork products. Which name fits?",
+    "options": [
+      "Hormel",
+      "Fictional only",
+      "Car manufacturer",
+      "Software firm"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-082"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Oscar Mayer is best known as: famous wiener and bacon brand in the USA. Which name fits?",
+    "options": [
+      "Oscar Mayer",
+      "Fictional only",
+      "Car manufacturer",
+      "Software firm"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-083"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "Tyson Foods is best known as: major US meat company including pork plants. Which name fits?",
+    "options": [
+      "Tyson Foods",
+      "Fictional only",
+      "Car manufacturer",
+      "Software firm"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-084"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "multiple_choice",
+    "question": "WH Group is best known as: global pork company owning Smithfield. Which name fits?",
+    "options": [
+      "WH Group",
+      "Fictional only",
+      "Car manufacturer",
+      "Software firm"
+    ],
+    "correctIndex": 0,
+    "difficulty": 4,
+    "id": "family-085"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "guess_number",
+    "question": "Approximate daily feed intake for a market hog near finish weight (kg)",
+    "correctNumber": 2,
+    "numberTolerance": 1,
+    "difficulty": 4,
+    "id": "family-086"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "guess_number",
+    "question": "Typical weaning litter size target on farms (piglets)",
+    "correctNumber": 11,
+    "numberTolerance": 3,
+    "difficulty": 3,
+    "id": "family-087"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "guess_number",
+    "question": "Market hog weight in kg in many US systems (rounded)",
+    "correctNumber": 125,
+    "numberTolerance": 20,
+    "difficulty": 4,
+    "id": "family-088"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Farrowing rooms keep newborn piglets warm under heat lamps.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-089"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Gestation crates have been phased out or restricted in several US states and EU rules.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-090"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Enrichment toys reduce boredom behaviors in group-housed pigs.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-091"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Foot-and-mouth disease affects cloven-hoofed animals including pigs.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-092"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "African swine fever devastated hog herds in Asia in recent years.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-093"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Biosecurity showers prevent visitors from tracking disease into barns.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-094"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "All-in all-out flow helps break disease cycles between pig batches.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-095"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Manure lagoons must be managed to prevent environmental spills.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-096"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Anaerobic digesters can capture methane from pig manure.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-097"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cover crops absorb nutrients from fields fertilized with manure.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-098"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Nitrates from runoff are regulated near waterways on hog farms.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-099"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Group housing sows after gestation is increasingly required in the EU.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-100"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Boar taint can affect meat from intact males; castration or genetics address it.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-101"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Immunocastration vaccines exist in some countries to reduce taint.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-102"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "PSE pork (pale soft exudative) results from stress and rapid chilling issues.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-103"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "DFD pork (dark firm dry) can follow long stress before slaughter.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-104"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "pH drop in muscle after slaughter affects pork water-holding capacity.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-105"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Marbling in pork is measured differently than in beef but affects juiciness.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-106"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Heritage breeds like Mangalica have higher fat content.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-107"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Lean genetic lines grow faster with less backfat.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-108"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Beta agonists were used in some markets to increase leanness (banned in EU).",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-109"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Ractopamine is banned in EU pork imports from some countries.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-110"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Mycoplasma hyopneumoniae causes enzootic pneumonia in pigs.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-111"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "PRRS virus reduces growth and reproductive performance.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-112"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porcine epidemic diarrhea virus (PEDV) kills newborn piglets.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-113"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Swine influenza strains swap genes with human and avian flu viruses.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-114"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Ringworm can pass between pigs and caretakers occasionally.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-115"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Salmonella screening matters for pork food safety.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-116"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Listeria risk rises in ready-to-eat deli meats if mishandled.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-117"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Trichinella spiralis is rare in commercial pork with proper cooking.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-118"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Freezing pork at specified times historically controlled trichinella.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-119"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "HACCP plans control hazards in pork processing plants.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-120"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "USDA FSIS inspects US slaughter facilities.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-121"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Casing-peeling machines produce skinless sausages.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-122"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Nitrites in cured meats inhibit botulism and fix pink color.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-123"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Uncured bacon uses celery powder as nitrite source in some labels.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-124"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Dry-cured hams age months or years before sale.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-125"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Wet-cured hams inject brine for faster processing.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-126"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Smoke rings on barbecue are from nitrogen dioxide, not always pork-only.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-127"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Pellet smokers use wood fuel for flavor.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-128"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Competition barbecue teams rest pork butts in insulated coolers.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-129"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Carryover cooking raises pork temperature after removing from heat.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-130"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Thermometers prevent undercooked pork chops.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-131"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Brining adds salt and sometimes sugar to pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-132"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Dry rubs coat ribs with paprika, brown sugar, and pepper.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-133"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Mustard slather helps rub stick to pork shoulder.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-134"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Bark on smoked pork is flavorful crust from rub and smoke.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-135"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Texas smoked brisket is beef; Texas also smokes pork ribs.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-136"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Memphis ribs favor dry rubs and mustard sauces.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-137"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "KC barbecue mixes tomato-molasses sauce with pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-138"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Carolina whole hog uses vinegar-pepper sauces.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-139"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Eastern NC sauce is vinegar and pepper without tomato.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-140"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Lexington NC adds ketchup to vinegar sauce.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-141"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "South Carolina mustard sauce pairs with pulled pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-142"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Alabama white sauce tops smoked chicken and sometimes pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-143"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Hawaiian kalua pig imu cooking uses hot rocks and banana leaves.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-144"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Peruvian chicharr\u00f3n fries pork in its own fat.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-145"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Colombian bandeja paisa includes chicharr\u00f3n.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-146"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Argentine asado can grill pork sausages among meats.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-147"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Uruguayan parrilladas mix meats including pork ribs.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-148"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Chilean longaniza sausages often contain pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-149"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Mexican cochinita pibil wraps pork in banana leaves with achiote.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-150"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Yucat\u00e1n sour orange marinade flavors cochinita.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-151"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Carnitas Michoac\u00e1n slow-fry pork in copper pots traditionally.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-152"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Al pastor vertical spit cooking traces Lebanese shawarma influence.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-153"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Tacos de guisado may simmer pork in adobo.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-154"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Pozole rojo uses red chiles with hominy and pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-155"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Menudo blanco is tripe soup\u2014not pork-centric.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-156"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Tamal de puerco wraps pork in masa for holidays.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-157"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Hallacas Venezuelan tamales can hide pork stew.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-158"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Feijoada black bean stew features pork parts in Brazil.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-159"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Peru cuy is guinea pig\u2014not domestic hog.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-160"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Jamaican jerk seasoning grills pork and chicken.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-161"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Trinidad doubles are chickpea\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-162"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Cuban lech\u00f3n asado roasts whole pig for celebrations.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-163"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Puerto Rican pernil is roasted pork shoulder for holidays.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-164"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Dominican chicharr\u00f3n crisps pork belly bites.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-165"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Haitian griot fries marinated pork cubes.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-166"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Martinique boudin may include blood sausage with pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-167"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Acadian rappie pie layers shredded meat sometimes including pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-168"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Qu\u00e9bec tourti\u00e8re pie seasons minced pork for Christmas.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-169"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Newfoundland toutons fry dough with salt pork scraps.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-170"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Maritime baked beans simmer with salt pork fat.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-171"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Boston baked beans historically used salt pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-172"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Pennsylvania scrapple uses pork trimmings and cornmeal.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-173"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Goetta Cincinnati sausage-grain loaf includes pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-174"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Kentucky burgoo stew sometimes adds pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-175"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Missouri toasted ravioli appetizer is beef/pork filled breaded pasta.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-176"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "St. Louis gooey butter cake is sweet\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-177"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Chicago Italian beef is beef\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-178"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Detroit coney dogs use beef franks\u2014not pork-only.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-179"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cincinnati chili atop spaghetti is beef\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-180"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Midwest pork tenderloin sandwiches pound and bread pork cutlets.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-181"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Iowa State Fair sells pork chop on a stick.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-182"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Indiana breaded tenderloin rivals Iowa versions.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-183"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Wisconsin bratwurst often mixes pork and veal.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-184"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "German bratwurst variants use pork exclusively in some recipes.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-185"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "N\u00fcrnberg rostbratwurst are small pork sausages.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-186"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Thuringian sausage seasons pork with marjoram.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-187"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Weisswurst Bavarian white sausage uses veal and pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-188"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Currywurst Berlin street food tops pork sausage with curry ketchup.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-189"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Bockwurst is pork and veal sausage for beer gardens.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-190"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Leberk\u00e4se Bavarian meatloaf is finely ground pork and beef.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-191"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Sauerbraten can marinate beef or sometimes pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-192"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Schweinshaxe Munich beer hall roasts pork knuckle crisp.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-193"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Eisbein is another name for boiled or roasted pork knuckle.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-194"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Schnitzel Wiener style can be pork in modern Austrian menus.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-195"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cordon bleu stuffs ham and cheese inside breaded cutlet.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-196"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "J\u00e4gerschnitzel serves cutlet with mushroom gravy.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-197"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "K\u00e4sesp\u00e4tzle is cheese noodles\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-198"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Sp\u00e4tzle sides accompany pork roasts in Alsace.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-199"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Choucroute garnie Alsatian dish piles pork meats on sauerkraut.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-200"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Andouille French tripe sausage differs from Louisiana andouille.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-201"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cassoulet Toulouse bean stew includes pork confit duck optional.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-202"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Confit de canard is duck\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-203"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Rillettes du Mans shred pork in fat for spreading.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-204"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "P\u00e2t\u00e9 de campagne coarse pork liver p\u00e2t\u00e9.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-205"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Boudin blanc white sausage uses pork without blood.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-206"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Boudin noir blood sausage includes pork and blood.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-207"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Andouillette controversial sausage uses chitterlings.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-208"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Tarte flamb\u00e9e Alsatian flatbread may add bacon lardons.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-209"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Quiche Lorraine traditionally includes lardons.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-210"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Croque monsieur grills ham and cheese sandwich.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-211"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Croque madame adds fried egg atop croque monsieur.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-212"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Jambon-beurre Parisian snack is ham on buttered baguette.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-213"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Bayonne ham is cured in southwest France.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-214"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Jambon de Savoie is another French dry ham.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-215"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Serrano and ib\u00e9rico differ by breed and diet.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-216"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Bellota ib\u00e9rico pigs graze acorns in dehesa pastures.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-217"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cebo ib\u00e9rico pigs eat farm feed mostly.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-218"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Jam\u00f3n ib\u00e9rico de bellota commands premium prices.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-219"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Paleta is shoulder ham cured like jam\u00f3n.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-220"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Lomo embuchado cures pork loin in spices.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-221"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Sobrasada spreadable Balearic raw cured sausage.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-222"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Butifarra Catalan fresh pork sausage grilled.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-223"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Morcilla Spanish blood sausage varies by region.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-224"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Chorizo Riojano has protected geographic indication.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-225"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Cocido madrile\u00f1o stew combines chickpeas and pork meats.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-226"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Fabada asturiana beans stew with morcilla and chorizo.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-227"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Porchetta Romana rolls herb pork belly around loin for markets.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-228"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porchetta Abruzzo style roasts whole seasoned pig.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-229"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Arrosticini Abruzzo skewers grill lamb traditionally\u2014not pork.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-230"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porchetta sandwiches appear at Italian street festivals.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-231"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Porchettiamo events celebrate porchetta culture.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-232"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porchetta bark crackles when skin roasts crisp.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-233"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Porchetta fennel pollen seasons some recipes.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-234"
+  },
+  {
+    "category": "Pork Pies & Food",
+    "type": "true_false",
+    "question": "Porchetta garlic paste layers under skin for flavor.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-235"
+  },
+  {
+    "category": "Down on the Farm",
+    "type": "true_false",
+    "question": "Porchetta slow roast can take hours for even cooking.",
+    "correctBool": true,
+    "difficulty": 3,
+    "id": "family-236"
+  }
+]

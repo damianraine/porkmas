@@ -38,12 +38,12 @@
   {
     "category": "Pork Pies & Food",
     "type": "multiple_choice",
-    "question": "NDSU and food safety guides recommend cooking ground pork to what minimum internal temperature in °F?",
+    "question": "NDSU and food safety guides recommend cooking ground pork to what minimum internal temperature in \u00b0F?",
     "options": [
-      "160°F",
-      "120°F",
-      "90°F",
-      "40°F"
+      "160\u00b0F",
+      "120\u00b0F",
+      "90\u00b0F",
+      "40\u00b0F"
     ],
     "correctIndex": 0,
     "difficulty": 4,
@@ -136,7 +136,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "multiple_choice",
-    "question": "Jamón serrano from Spain is best described as:",
+    "question": "Jam\u00f3n serrano from Spain is best described as:",
     "options": [
       "White pig dry-cured ham",
       "A vegan cheese",
@@ -290,7 +290,7 @@
   {
     "category": "Pig Puns",
     "type": "multiple_choice",
-    "question": "Boss said 'quit hogging the spotlight'—means",
+    "question": "Boss said 'quit hogging the spotlight'\u2014means",
     "options": [
       "stop taking all the attention",
       "buy a pig lamp",
@@ -323,7 +323,7 @@
       "John Duigan (1998)",
       "Spielberg 1970",
       "Nolan 2024",
-      "None—it's a book only"
+      "None\u2014it's a book only"
     ],
     "correctIndex": 0,
     "difficulty": 4,
@@ -392,8 +392,8 @@
     "type": "multiple_choice",
     "question": "The maximum recorded pig litter size is extraordinary; typical farm litters are smaller. Average is closer to:",
     "options": [
-      "8–12 piglets",
-      "0–1 piglets always",
+      "8\u201312 piglets",
+      "0\u20131 piglets always",
       "100 piglets always",
       "200 piglets always"
     ],
@@ -413,7 +413,7 @@
   {
     "category": "Christmas Pigs",
     "type": "multiple_choice",
-    "question": "In Puerto Rican Christmas traditions, lechón asado is:",
+    "question": "In Puerto Rican Christmas traditions, lech\u00f3n asado is:",
     "options": [
       "Roast pork central to festivities",
       "A snow sport",
@@ -528,7 +528,7 @@
     "category": "Pork Pies & Food",
     "type": "picture",
     "question": "Charcuterie board staple emoji?",
-    "pictureEmoji": "🧀🍖",
+    "pictureEmoji": "\ud83e\uddc0\ud83c\udf56",
     "options": [
       "Cured meats including ham",
       "Only cereal",
@@ -543,7 +543,7 @@
     "category": "Famous Pigs",
     "type": "picture",
     "question": "Miss Piggy vibes?",
-    "pictureEmoji": "💄🐷",
+    "pictureEmoji": "\ud83d\udc84\ud83d\udc37",
     "options": [
       "Glamorous Muppet pig",
       "Robot",
@@ -627,7 +627,7 @@
   {
     "category": "Down on the Farm",
     "type": "multiple_choice",
-    "question": "USDA — inspects commercial pork in the United States. Which agency matches the role described?",
+    "question": "USDA \u2014 inspects commercial pork in the United States. Which agency matches the role described?",
     "options": [
       "USDA",
       "Moon Club",
@@ -641,7 +641,7 @@
   {
     "category": "Down on the Farm",
     "type": "multiple_choice",
-    "question": "EU PDO labels — protect regional products like Parma ham. Which agency matches the role described?",
+    "question": "EU PDO labels \u2014 protect regional products like Parma ham. Which agency matches the role described?",
     "options": [
       "EU PDO labels",
       "Moon Club",
@@ -655,7 +655,7 @@
   {
     "category": "Down on the Farm",
     "type": "multiple_choice",
-    "question": "Trichinella testing — historically important for undercooked pork safety in some regions. Which agency matches the role described?",
+    "question": "Trichinella testing \u2014 historically important for undercooked pork safety in some regions. Which agency matches the role described?",
     "options": [
       "Trichinella testing",
       "Moon Club",
@@ -793,7 +793,7 @@
   {
     "category": "Christmas Pigs",
     "type": "true_false",
-    "question": "Swedish Janssons frestelse casserole layers potatoes with anchovies—not ham.",
+    "question": "Swedish Janssons frestelse casserole layers potatoes with anchovies\u2014not ham.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-062"
@@ -911,7 +911,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Bioprosthetic valves from pig tissue may last 10–15 years in patients.",
+    "question": "Bioprosthetic valves from pig tissue may last 10\u201315 years in patients.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-073"
@@ -1135,7 +1135,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Kobe beef is wagyu—not pork.",
+    "question": "Kobe beef is wagyu\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-101"
@@ -1151,7 +1151,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Secreto ibérico is a hidden cut under fat cap.",
+    "question": "Secreto ib\u00e9rico is a hidden cut under fat cap.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-103"
@@ -1175,7 +1175,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Presa ibérica marinates simply with salt before searing.",
+    "question": "Presa ib\u00e9rica marinates simply with salt before searing.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-106"
@@ -1183,7 +1183,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Jamón tasting slices paper-thin at room temperature.",
+    "question": "Jam\u00f3n tasting slices paper-thin at room temperature.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-107"
@@ -1191,7 +1191,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Jamón knife jamón jamonero is long and flexible.",
+    "question": "Jam\u00f3n knife jam\u00f3n jamonero is long and flexible.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-108"
@@ -1207,7 +1207,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Tapas bars hang legs of jamón serrano from ceilings.",
+    "question": "Tapas bars hang legs of jam\u00f3n serrano from ceilings.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-110"
@@ -1215,7 +1215,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Tinto de verano pairs with jamón snacks in summer.",
+    "question": "Tinto de verano pairs with jam\u00f3n snacks in summer.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-111"
@@ -1223,7 +1223,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Sherry fino complements salty jamón.",
+    "question": "Sherry fino complements salty jam\u00f3n.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-112"
@@ -1231,7 +1231,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Manzanilla sherry suits ibérico fat richness.",
+    "question": "Manzanilla sherry suits ib\u00e9rico fat richness.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-113"
@@ -1255,7 +1255,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Castilian lechazo is lamb—not suckling pig.",
+    "question": "Castilian lechazo is lamb\u2014not suckling pig.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-116"
@@ -1311,7 +1311,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Polish kiełbasa wiejska is country pork sausage.",
+    "question": "Polish kie\u0142basa wiejska is country pork sausage.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-123"
@@ -1343,7 +1343,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Armenian basturma air-dries spiced beef—not pork mostly.",
+    "question": "Armenian basturma air-dries spiced beef\u2014not pork mostly.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-127"
@@ -1351,7 +1351,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Turkish pastırma is beef—not pork.",
+    "question": "Turkish past\u0131rma is beef\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-128"
@@ -1359,7 +1359,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Israeli shawarma often uses turkey or lamb—not pork.",
+    "question": "Israeli shawarma often uses turkey or lamb\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-129"
@@ -1375,7 +1375,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Egyptian hamam mahshi is pigeon—not pork.",
+    "question": "Egyptian hamam mahshi is pigeon\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-131"
@@ -1383,7 +1383,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Moroccan tagine is lamb or chicken—not traditional pork.",
+    "question": "Moroccan tagine is lamb or chicken\u2014not traditional pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-132"
@@ -1399,7 +1399,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Botswana seswaa shreds beef—not pork.",
+    "question": "Botswana seswaa shreds beef\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-134"
@@ -1407,7 +1407,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Kenyan nyama choma grills goat—pork less common.",
+    "question": "Kenyan nyama choma grills goat\u2014pork less common.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-135"
@@ -1415,7 +1415,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Nigerian suya spices beef skewers—not pork focus.",
+    "question": "Nigerian suya spices beef skewers\u2014not pork focus.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-136"
@@ -1423,7 +1423,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Ethiopian tibs sautés meat—pork uncommon in Orthodox areas.",
+    "question": "Ethiopian tibs saut\u00e9s meat\u2014pork uncommon in Orthodox areas.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-137"
@@ -1511,7 +1511,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Vietnamese thịt kho caramelizes pork belly with eggs.",
+    "question": "Vietnamese th\u1ecbt kho caramelizes pork belly with eggs.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-148"
@@ -1519,7 +1519,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Cambodian loc lac stir-fries beef—not pork traditionally.",
+    "question": "Cambodian loc lac stir-fries beef\u2014not pork traditionally.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-149"
@@ -1575,7 +1575,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Chicken katsu is poultry—not pork.",
+    "question": "Chicken katsu is poultry\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-156"
@@ -1631,7 +1631,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Yakisoba pan stuffs noodles in bun—not pork-focused.",
+    "question": "Yakisoba pan stuffs noodles in bun\u2014not pork-focused.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-163"
@@ -1687,7 +1687,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Tibetan momos sometimes fill with yak—not pork.",
+    "question": "Tibetan momos sometimes fill with yak\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-170"
@@ -1775,7 +1775,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Maori hāngi cooks pork in earth ovens for gatherings.",
+    "question": "Maori h\u0101ngi cooks pork in earth ovens for gatherings.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-181"
@@ -1815,7 +1815,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Faroe Islands slaughtered grind whales—not pigs for tradition.",
+    "question": "Faroe Islands slaughtered grind whales\u2014not pigs for tradition.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-186"
@@ -1879,7 +1879,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Belgian stoofvlees braises beef—not pork.",
+    "question": "Belgian stoofvlees braises beef\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-194"
@@ -1895,7 +1895,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Liège waffles are sweet—not pork.",
+    "question": "Li\u00e8ge waffles are sweet\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-196"
@@ -1927,7 +1927,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Austrian backhendl is fried chicken—not pork.",
+    "question": "Austrian backhendl is fried chicken\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-200"
@@ -1943,7 +1943,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Czech vepřo knedlo zelo roasts pork with dumplings and sauerkraut.",
+    "question": "Czech vep\u0159o knedlo zelo roasts pork with dumplings and sauerkraut.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-202"
@@ -1951,7 +1951,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Hungarian disznótor pork slaughter feast processes whole hog.",
+    "question": "Hungarian diszn\u00f3tor pork slaughter feast processes whole hog.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-203"
@@ -1975,7 +1975,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Serbian ćevapi uses minced meat mixes sometimes including pork.",
+    "question": "Serbian \u0107evapi uses minced meat mixes sometimes including pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-206"
@@ -1983,7 +1983,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Bosnian sudžuk sausage dries spiced pork links.",
+    "question": "Bosnian sud\u017euk sausage dries spiced pork links.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-207"
@@ -1991,7 +1991,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Albanian fërgesë peppers stew can include pork.",
+    "question": "Albanian f\u00ebrges\u00eb peppers stew can include pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-208"
@@ -1999,7 +1999,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Macedonian tavče gravče beans stew may add smoked pork.",
+    "question": "Macedonian tav\u010de grav\u010de beans stew may add smoked pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-209"
@@ -2039,7 +2039,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Danish flæskesteg roasts pork belly with crispy crackling.",
+    "question": "Danish fl\u00e6skesteg roasts pork belly with crispy crackling.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-214"
@@ -2119,7 +2119,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Haggis is sheep offal—not pork.",
+    "question": "Haggis is sheep offal\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-224"
@@ -2127,7 +2127,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Cock-a-leekie soup is chicken—not pork.",
+    "question": "Cock-a-leekie soup is chicken\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-225"
@@ -2135,7 +2135,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Cullen skink soup is smoked haddock—not pork.",
+    "question": "Cullen skink soup is smoked haddock\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-226"
@@ -2143,7 +2143,7 @@
   {
     "category": "Pig Facts",
     "type": "true_false",
-    "question": "Craster kippers smoke herring—not pork.",
+    "question": "Craster kippers smoke herring\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-227"
@@ -2151,7 +2151,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Arbroath smokies are haddock—not pork.",
+    "question": "Arbroath smokies are haddock\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-228"
@@ -2231,7 +2231,7 @@
   {
     "category": "Down on the Farm",
     "type": "true_false",
-    "question": "Coronation chicken is poultry—not pork.",
+    "question": "Coronation chicken is poultry\u2014not pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-238"
@@ -2247,7 +2247,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Bowlers and fedoras are hats—not edible pork.",
+    "question": "Bowlers and fedoras are hats\u2014not edible pork.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-240"
@@ -2583,7 +2583,7 @@
   {
     "category": "Pork Pies & Food",
     "type": "true_false",
-    "question": "Fozzie Bear tells bad jokes—not pork jokes only.",
+    "question": "Fozzie Bear tells bad jokes\u2014not pork jokes only.",
     "correctBool": true,
     "difficulty": 4,
     "id": "adults-282"

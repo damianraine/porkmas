@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+"""Validate Porkmas question banks (counts, schema, integer fields)."""
 """Validate trivia question JSON files for structure, count, and uniqueness."""
 
 from __future__ import annotations
