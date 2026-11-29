@@ -1,8 +1,6 @@
 package tv.porkmas.app.ui.screens
 
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -25,9 +23,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -40,14 +36,13 @@ import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
 import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.tvBringIntoViewOnFocus
+import tv.porkmas.app.ui.components.AutoSizeText
 import tv.porkmas.app.ui.components.ConfettiLayer
 import tv.porkmas.app.ui.components.RewardPigOverlay
-import tv.porkmas.app.ui.components.drawCartoonPig
 import tv.porkmas.core.model.GameRound
 import tv.porkmas.core.model.QuestionCategory
 import tv.porkmas.core.model.QuestionType
 import tv.porkmas.core.model.RewardAnimation
-import tv.porkmas.core.model.Team
 import tv.porkmas.core.model.TriviaSetup
 import tv.porkmas.core.model.TriviaTier
 import tv.porkmas.core.trivia.TeamFactory
@@ -162,150 +157,120 @@ fun TriviaPlayScreen(
     val scoreLines = remember(scoreboardTick, engine) { TriviaScoreboard.lines(engine) }
 
     PorkmasScaffold(
-        title = "Curly Tail Pursuit",
-        subtitle = tierLabel(setup.tier),
+        title = "${tierLabel(setup.tier)} · Curly Tail",
+        subtitle = "",
         compact = true,
         scrollContent = false,
     ) {
         Column(Modifier.fillMaxSize()) {
-            if (r != null) {
-                val answering = engine.teams[r.teamIndex]
-                if (nextUpTeam != null) {
-                    NextUpBanner(nextUpTeam!!)
-                } else {
-                    TeamTurnBanner(answering)
-                }
-            }
-            Spacer(Modifier.height(8.dp))
-            ScoreRow(
-                scoreLines = scoreLines,
-                activeTeamIndex = r?.teamIndex,
-            )
-            Spacer(Modifier.height(10.dp))
             if (r == null || engine.finished) {
-                Text("Final squeal! Well played.", color = Color.White, fontSize = 28.sp)
+                Text("Final squeal! Well played.", color = Color.White, fontSize = 24.sp)
                 PorkButton("See Winners") { onFinish() }
                 return@Column
             }
+            val cat = engine.currentCategory()
+            val metaLine = buildString {
+                append("Round · ${cat?.label ?: "Bonus"}")
+                if (setup.timerSeconds != null) append(" · Time ${secondsLeft}s")
+            }
+            val turnLabel = nextUpTeam?.let { "Next up: $it" }
+                ?: "${engine.teams[r.teamIndex].name}'s turn!"
+            CompactGameHeader(
+                scoreLines = scoreLines,
+                activeTeamIndex = r.teamIndex,
+                turnLabel = turnLabel,
+                metaLine = metaLine,
+            )
+            Spacer(Modifier.height(4.dp))
             Row(
                 Modifier
                     .fillMaxWidth()
                     .weight(1f),
-                horizontalArrangement = Arrangement.spacedBy(16.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 Column(
                     Modifier
-                        .weight(0.58f)
+                        .weight(0.56f)
                         .fillMaxHeight(),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    val cat = engine.currentCategory()
-                    Text(
-                        "Round · ${if (cat != null) cat.label else "Bonus"}",
-                        color = PorkGold,
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.SemiBold,
-                    )
-                    if (setup.timerSeconds != null) {
-                        Text("Time: $secondsLeft", color = Color.White, fontSize = 18.sp)
-                    }
-                    Text(
-                        r.question.question,
-                        color = Color.White,
-                        fontSize = 26.sp,
-                        fontWeight = FontWeight.Bold,
-                        lineHeight = 32.sp,
-                        softWrap = true,
-                    )
-                    if (r.question.type == QuestionType.PICTURE) {
-                        Text(r.question.pictureEmoji, fontSize = 64.sp)
-                    }
+                    val optionLabels = playOptionLabels(r)
                     val answersEnabled = !awaitingNextRound
-                    when (r.question.type) {
-                        QuestionType.MULTIPLE_CHOICE, QuestionType.PICTURE -> {
-                            r.question.options.forEachIndexed { idx, opt ->
-                                PorkButton(opt, enabled = answersEnabled) {
-                                    val ok = r.question.isCorrect(choiceIndex = idx)
-                                    submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
-                                        showReward = anim
-                                        feedback = msg
-                                        nextUpTeam = nextName
-                                        awaitingNextRound = true
-                                        answerGeneration++
-                                    }
-                                }
+                    ScrollableQuestionAndAnswers(
+                        modifier = Modifier.weight(1f).fillMaxWidth(),
+                        focusSeed = r.question.id,
+                        enabled = answersEnabled,
+                        optionLabels = optionLabels,
+                        onPick = { pickedIndex ->
+                            val ok = isPlayAnswerCorrect(r, pickedIndex)
+                            submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
+                                showReward = anim
+                                feedback = msg
+                                nextUpTeam = nextName
+                                awaitingNextRound = true
+                                answerGeneration++
                             }
-                        }
-                        QuestionType.TRUE_FALSE -> {
-                            PorkButton("True", enabled = answersEnabled) {
-                                val ok = r.question.isCorrect(boolAnswer = true)
-                                submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { a, m, n ->
-                                    showReward = a; feedback = m; nextUpTeam = n; awaitingNextRound = true; answerGeneration++
-                                }
-                            }
-                            PorkButton("False", enabled = answersEnabled) {
-                                val ok = r.question.isCorrect(boolAnswer = false)
-                                submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { a, m, n ->
-                                    showReward = a; feedback = m; nextUpTeam = n; awaitingNextRound = true; answerGeneration++
-                                }
-                            }
-                        }
-                        QuestionType.GUESS_NUMBER -> {
-                            val guesses = listOf(
-                                r.question.correctNumber - r.question.numberTolerance,
-                                r.question.correctNumber,
-                                r.question.correctNumber + r.question.numberTolerance,
-                                r.question.correctNumber + r.question.numberTolerance * 2,
-                            ).distinct().sorted()
-                            guesses.forEach { g ->
-                                PorkButton("$g", enabled = answersEnabled) {
-                                    val ok = r.question.isCorrect(numberGuess = g)
-                                    submitAnswer(engine, r, ok, kids, onScoreTick = { scoreboardTick++ }) { a, m, n ->
-                                        showReward = a; feedback = m; nextUpTeam = n; awaitingNextRound = true; answerGeneration++
-                                    }
-                                }
-                            }
-                        }
-                    }
-                    if (feedback.isNotEmpty()) {
-                        Text(feedback, color = PorkGold, fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                    }
-                    PorkButton("Quit to Menu", onClick = onHome)
-                }
-                Box(
-                    Modifier
-                        .weight(0.42f)
-                        .fillMaxHeight()
-                        .clip(RoundedCornerShape(16.dp))
-                        .background(Color.Black.copy(alpha = 0.25f))
-                        .padding(12.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    val anim = showReward
-                    if (anim != null) {
-                        RewardPigOverlay(
-                            animation = anim,
-                            kidsMode = kids,
-                            sizeDp = 300.dp,
-                            modifier = Modifier.fillMaxSize(),
-                        ) { /* cleared when next round loads */ }
-                    } else {
-                        val mascot = engine.teams[r.teamIndex]
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            TeamPigAvatar(mascot, size = 200.dp)
-                            Spacer(Modifier.height(8.dp))
-                            Text(
-                                "Cheer for\n${mascot.name}!",
-                                color = Color(mascot.colourArgb),
-                                fontSize = 22.sp,
-                                fontWeight = FontWeight.Bold,
-                                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                        },
+                        questionContent = {
+                            AutoSizeText(
+                                text = r.question.question,
+                                maxLines = 3,
+                                maxFontSize = 20.sp,
+                                minFontSize = 14.sp,
                             )
-                        }
-                    }
+                            if (r.question.type == QuestionType.PICTURE) {
+                                Text(r.question.pictureEmoji, fontSize = 36.sp)
+                            }
+                        },
+                        belowOptions = {
+                            if (feedback.isNotEmpty()) {
+                                Text(
+                                    feedback,
+                                    color = PorkGold,
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis,
+                                    modifier = Modifier.tvBringIntoViewOnFocus(),
+                                )
+                            }
+                        },
+                    )
+                    PorkButton("Quit", Modifier.tvBringIntoViewOnFocus(), onClick = onHome)
+                }
+                Box(Modifier.weight(0.44f).fillMaxHeight()) {
+                    TeamGameRewardColumn(
+                        showReward = showReward,
+                        mascotTeam = engine.teams[r.teamIndex],
+                        kidsMode = kids,
+                    )
                 }
             }
         }
+    }
+}
+
+private fun playOptionLabels(round: GameRound): List<String> = when (round.question.type) {
+    QuestionType.MULTIPLE_CHOICE, QuestionType.PICTURE -> round.question.options
+    QuestionType.TRUE_FALSE -> listOf("True", "False")
+    QuestionType.GUESS_NUMBER -> {
+        val q = round.question
+        listOf(
+            q.correctNumber - q.numberTolerance,
+            q.correctNumber,
+            q.correctNumber + q.numberTolerance,
+            q.correctNumber + q.numberTolerance * 2,
+        ).distinct().sorted().map { it.toString() }
+    }
+}
+
+private fun isPlayAnswerCorrect(round: GameRound, index: Int): Boolean = when (round.question.type) {
+    QuestionType.MULTIPLE_CHOICE, QuestionType.PICTURE -> round.question.isCorrect(choiceIndex = index)
+    QuestionType.TRUE_FALSE -> round.question.isCorrect(boolAnswer = index == 0)
+    QuestionType.GUESS_NUMBER -> {
+        val q = round.question
+        val guesses = playOptionLabels(round).mapNotNull { it.toIntOrNull() }
+        val guess = guesses.getOrNull(index) ?: return false
+        q.isCorrect(numberGuess = guess)
     }
 }
 
@@ -335,105 +300,6 @@ private fun submitAnswer(
             "Splat! Wrong — mud on the snout."
         }
         onResult(RewardAnimation.WIGGLE, msg, nextName)
-    }
-}
-
-@Composable
-private fun TeamTurnBanner(team: Team) {
-    val colour = Color(team.colourArgb)
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .background(colour.copy(alpha = 0.32f))
-            .border(3.dp, colour, RoundedCornerShape(14.dp))
-            .padding(horizontal = 16.dp, vertical = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(14.dp),
-    ) {
-        TeamPigAvatar(team, size = 56.dp)
-        Text(
-            "${team.name}'s turn!",
-            color = Color.White,
-            fontSize = 34.sp,
-            fontWeight = FontWeight.Black,
-        )
-    }
-}
-
-@Composable
-private fun NextUpBanner(teamName: String) {
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .background(PorkGold.copy(alpha = 0.25f))
-            .border(2.dp, PorkGold, RoundedCornerShape(14.dp))
-            .padding(horizontal = 16.dp, vertical = 12.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(
-            "Next up: $teamName",
-            color = PorkGold,
-            fontSize = 30.sp,
-            fontWeight = FontWeight.ExtraBold,
-        )
-    }
-}
-
-@Composable
-private fun TeamPigAvatar(team: Team, size: androidx.compose.ui.unit.Dp) {
-    Canvas(Modifier.width(size).height(size)) {
-        drawCartoonPig(
-            centre = center,
-            sizePx = this.size.minDimension,
-            body = Color(team.colourArgb).copy(alpha = 0.85f),
-        )
-    }
-}
-
-@Composable
-private fun ScoreRow(
-    scoreLines: List<tv.porkmas.core.trivia.TeamScoreLine>,
-    activeTeamIndex: Int?,
-) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        scoreLines.forEachIndexed { index, line ->
-            val isActive = index == activeTeamIndex
-            val colour = Color(line.colourArgb)
-            Column(
-                Modifier
-                    .weight(1f)
-                    .graphicsLayer {
-                        alpha = if (isActive) 1f else 0.48f
-                        scaleX = if (isActive) 1.05f else 0.95f
-                        scaleY = if (isActive) 1.05f else 0.95f
-                    }
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(if (isActive) colour.copy(0.38f) else Color(0xFF1E1E1E).copy(0.55f))
-                    .border(
-                        width = if (isActive) 3.dp else 1.dp,
-                        color = if (isActive) colour else Color.White.copy(0.2f),
-                        shape = RoundedCornerShape(12.dp),
-                    )
-                    .padding(horizontal = 10.dp, vertical = 8.dp),
-            ) {
-                Text(
-                    line.name,
-                    color = colour,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = if (isActive) 18.sp else 15.sp,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                Text("Score: ${line.score}", color = Color.White, fontSize = if (isActive) 20.sp else 16.sp)
-                Text(
-                    "Tails: ${line.tailsCollected}/${line.tailGoal}",
-                    color = PorkGold,
-                    fontSize = 14.sp,
-                )
-            }
-        }
     }
 }
 
