@@ -70,8 +70,12 @@ fun JukeboxScreen(
 fun SettingsScreen(
     volume: Float,
     muted: Boolean,
+    versionLabel: String,
+    updateStatus: String?,
+    updating: Boolean,
     onVolume: (Float) -> Unit,
     onMute: (Boolean) -> Unit,
+    onUpdate: () -> Unit,
     onBack: () -> Unit,
 ) {
     PorkmasScaffold(title = "Settings", subtitle = "Tweak the trotters") {
@@ -79,6 +83,16 @@ fun SettingsScreen(
             Text("Music volume", color = Color.White, fontSize = 22.sp)
             Slider(value = volume, onValueChange = onVolume)
             PorkButton(if (muted) "Unmute Music" else "Mute Music") { onMute(!muted) }
+            Text("Installed: $versionLabel", color = PorkGold, fontSize = 20.sp)
+            PorkButton(if (updating) "Updating…" else "Update app", selected = true, onClick = onUpdate)
+            if (!updateStatus.isNullOrBlank()) {
+                Text(updateStatus, color = Color.White, fontSize = 18.sp)
+            }
+            Text(
+                "Updates download from the continuous GitHub release. If install is blocked, allow Porkmas to install unknown apps.",
+                color = Color.White.copy(alpha = 0.8f),
+                fontSize = 16.sp,
+            )
             PorkButton("Back", onClick = onBack)
         }
     }

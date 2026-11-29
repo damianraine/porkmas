@@ -5,6 +5,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -27,6 +28,7 @@ import tv.porkmas.app.ui.screens.SettingsScreen
 import tv.porkmas.app.ui.screens.TriviaPlayScreen
 import tv.porkmas.app.ui.screens.TriviaSetupScreen
 import tv.porkmas.app.ui.screens.TriviaWinnerScreen
+import tv.porkmas.app.ui.screens.UpdatePromptOverlay
 import tv.porkmas.core.model.TriviaSetup
 import tv.porkmas.core.trivia.TriviaEngine
 
@@ -67,6 +69,7 @@ class MainActivity : ComponentActivity() {
 fun PorkmasRoot(app: PorkmasApp) {
     val navigator: PorkNavigator = viewModel()
     val session: TriviaSessionViewModel = viewModel()
+    val updates: UpdateViewModel = viewModel()
     val volume by app.settings.musicVolume.collectAsStateWithLifecycle(initialValue = 0.75f)
     val muted by app.settings.musicMuted.collectAsStateWithLifecycle(initialValue = false)
     val nowPlaying by app.music.nowPlaying.collectAsStateWithLifecycle()
@@ -84,7 +87,21 @@ fun PorkmasRoot(app: PorkmasApp) {
     val activity = scope as? MainActivity
 
     when (val route = navigator.route) {
-        PorkRoute.MainMenu -> MainMenuScreen(nowPlaying) { navigator.push(it) }
+        PorkRoute.MainMenu -> {
+            LaunchedEffect(Unit) { updates.checkOnLaunch() }
+            Box {
+                MainMenuScreen(nowPlaying) { navigator.push(it) }
+                updates.updatePrompt?.let { remote ->
+                    UpdatePromptOverlay(
+                        remote = remote,
+                        status = updates.updateStatus,
+                        updating = updates.updating,
+                        onUpdate = { updates.runUpdate() },
+                        onLater = { updates.dismissPrompt() },
+                    )
+                }
+            }
+        }
         is PorkRoute.TriviaSetup -> TriviaSetupScreen(
             route.tier,
             onStart = { setup ->
@@ -128,8 +145,15 @@ fun PorkmasRoot(app: PorkmasApp) {
         PorkRoute.Settings -> SettingsScreen(
             volume = volume,
             muted = muted,
+            versionLabel = updates.installedLabel,
+            updateStatus = updates.updateStatus,
+            updating = updates.updating,
             onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
             onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
+            onUpdate = {
+                updates.dismissPrompt()
+                updates.runUpdate()
+            },
             onBack = { navigator.pop() },
         )
         PorkRoute.HowToPlay -> HowToPlayScreen(onBack = { navigator.pop() })

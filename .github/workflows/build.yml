@@ -119,4 +119,4 @@ jobs:
           else
             gh release create "${TAG}" --title "${TITLE}" --notes "${NOTES}" "${FLAGS[@]}"
           fi
-          gh release upload "${TAG}" dist/porkmas.apk --clobber
+          gh release upload "${TAG}" dist/porkmas.apk dist/version-meta.properties --clobber
