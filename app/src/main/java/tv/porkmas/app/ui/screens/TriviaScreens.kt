@@ -42,11 +42,15 @@ import tv.porkmas.app.ui.components.AutoSizeText
 import tv.porkmas.app.ui.components.ConfettiLayer
 import tv.porkmas.app.ui.components.GameSurpriseHost
 import tv.porkmas.app.ui.components.RewardPigOverlay
+import tv.porkmas.app.ui.components.TriviaAnswerFxOverlay
+import tv.porkmas.app.ui.components.TriviaAnswerMoment
+import tv.porkmas.core.model.RewardAnimation
 import androidx.compose.ui.platform.LocalContext
 import tv.porkmas.core.model.GameRound
 import tv.porkmas.core.model.QuestionCategory
 import tv.porkmas.core.model.QuestionType
-import tv.porkmas.core.model.RewardAnimation
+
+import kotlin.random.Random
 import tv.porkmas.core.model.TriviaSetup
 import tv.porkmas.core.model.TriviaTier
 import tv.porkmas.core.trivia.TeamFactory
@@ -125,7 +129,8 @@ fun TriviaPlayScreen(
     onHome: () -> Unit,
 ) {
     var round by remember { mutableStateOf<GameRound?>(null) }
-    var showReward by remember { mutableStateOf<RewardAnimation?>(null) }
+    var answerFx by remember { mutableStateOf<TriviaAnswerMoment?>(null) }
+    var lastAnswerOk by remember { mutableStateOf<Boolean?>(null) }
     var feedback by remember { mutableStateOf("") }
     var secondsLeft by remember { mutableIntStateOf(setup.timerSeconds ?: 0) }
     var scoreboardTick by remember { mutableIntStateOf(0) }
@@ -143,11 +148,18 @@ fun TriviaPlayScreen(
 
     LaunchedEffect(answerGeneration) {
         if (answerGeneration == 0) return@LaunchedEffect
-        delay(if (kids) 1_600L else 1_200L)
+        delay(
+            when (lastAnswerOk) {
+                true -> 2_550L
+                false -> 2_050L
+                null -> if (kids) 1_600L else 1_200L
+            },
+        )
         round = engine.nextRound()
         awaitingNextRound = false
         nextUpTeam = null
-        showReward = null
+        answerFx = null
+        lastAnswerOk = null
         feedback = ""
     }
 
@@ -170,6 +182,7 @@ fun TriviaPlayScreen(
         scrollContent = false,
     ) {
         GameSurpriseHost(Modifier.fillMaxSize()) {
+            Box(Modifier.fillMaxSize()) {
             Column(Modifier.fillMaxSize()) {
             if (r == null || engine.finished) {
                 Text("Final squeal! Well played.", color = Color.White, fontSize = 24.sp)
@@ -210,8 +223,9 @@ fun TriviaPlayScreen(
                         optionLabels = optionLabels,
                         onPick = { pickedIndex ->
                             val ok = isPlayAnswerCorrect(r, pickedIndex)
-                            submitAnswer(engine, r, ok, kids, sfx, onScoreTick = { scoreboardTick++ }) { anim, msg, nextName ->
-                                showReward = anim
+                            submitAnswer(engine, r, ok, kids, sfx, onScoreTick = { scoreboardTick++ }) { moment, msg, nextName ->
+                                answerFx = moment
+                                lastAnswerOk = ok
                                 feedback = msg
                                 nextUpTeam = nextName
                                 awaitingNextRound = true
@@ -247,12 +261,14 @@ fun TriviaPlayScreen(
                 }
                 Box(Modifier.weight(0.44f).fillMaxHeight()) {
                     TeamGameRewardColumn(
-                        showReward = showReward,
+                        showReward = null,
                         mascotTeam = engine.teams[r.teamIndex],
                         kidsMode = kids,
                     )
                 }
             }
+            }
+            TriviaAnswerFxOverlay(answerFx)
             }
         }
     }
@@ -290,27 +306,28 @@ private fun submitAnswer(
     kids: Boolean,
     sfx: TriviaAnswerSfx,
     onScoreTick: () -> Unit,
-    onResult: (RewardAnimation, String, String) -> Unit,
+    onResult: (TriviaAnswerMoment, String, String) -> Unit,
 ) {
     engine.recordAnswer(round, correct)
     onScoreTick()
     if (correct) sfx.playCorrect() else sfx.playIncorrect()
     val nextName = engine.activeTeam.name
+    val teamName = engine.teams[round.teamIndex].name
+    val moment = TriviaAnswerMoment(correct, teamName, Random.nextInt(3))
     if (correct) {
-        val anim = if (kids) RewardAnimation.JIG else engine.pickReward(mooningAllowed = true)
         val msg = if (kids) {
-            "Brilliant oink! You're amazing! +${round.question.points}"
+            "Brilliant! +${round.question.points} points."
         } else {
-            "OINK YES! +${round.question.points}"
+            "Correct! +${round.question.points} points."
         }
-        onResult(anim, msg, nextName)
+        onResult(moment, msg, nextName)
     } else {
         val msg = if (kids) {
-            "Good try! You'll get the next one!"
+            "Not quite — try the next one!"
         } else {
-            "Splat! Wrong — mud on the snout."
+            "Wrong answer — next team's turn."
         }
-        onResult(RewardAnimation.WIGGLE, msg, nextName)
+        onResult(moment, msg, nextName)
     }
 }
 

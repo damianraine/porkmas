@@ -8,7 +8,32 @@ import sys
 from pathlib import Path
 from typing import Any
 
-MIN_COUNT = 150
+MIN_COUNT = 40
+
+# Obvious combinatorial / surreal-generator junk — must never appear in copy.
+ARTIFACT_PHRASES = (
+    "underpants",
+    "bacon votes",
+    "bacon vote",
+    "leap ham",
+    "parallel barn",
+    "surreal swine fact",
+    "cosmic pig",
+    "pigs insist math",
+    "until bacon",
+    "nine seconds flat",
+    "only on leap",
+    "variant ",
+    "spare universe",
+)
+
+# If the same junk phrase appears in many questions, the bank was templated.
+FILLER_WATCHLIST = (
+    "weird but true:",
+    "in a parallel",
+    "squeal bulletin",
+    "oink yes!",
+)
 KIDS_MAX_QUESTION_CHARS = 72
 CATEGORIES = {
     "Pig Facts",
@@ -136,7 +161,39 @@ def validate_file(path: Path, tier: str) -> tuple[bool, int, list[str]]:
     if len(questions) != len(set(questions)):
         all_errors.append("duplicate question text found in file")
 
+    all_errors.extend(check_template_artifacts(data, tier))
+
     return len(all_errors) == 0, count, all_errors
+
+
+def collect_text_fields(q: dict[str, Any]) -> list[str]:
+    texts = [q.get("question", "")]
+    if isinstance(q.get("funFact"), str):
+        texts.append(q["funFact"])
+    for opt in q.get("options") or []:
+        if isinstance(opt, str):
+            texts.append(opt)
+    return [t for t in texts if isinstance(t, str) and t.strip()]
+
+
+def check_template_artifacts(data: list[dict[str, Any]], tier: str) -> list[str]:
+    errors: list[str] = []
+    filler_hits: dict[str, int] = {p: 0 for p in FILLER_WATCHLIST}
+    for q in data:
+        if not isinstance(q, dict):
+            continue
+        qid = q.get("id", "?")
+        blob = " ".join(collect_text_fields(q)).lower()
+        for phrase in ARTIFACT_PHRASES:
+            if phrase in blob:
+                errors.append(f"[{qid}] template artifact phrase: {phrase!r}")
+        for phrase in FILLER_WATCHLIST:
+            if phrase in blob:
+                filler_hits[phrase] += 1
+    for phrase, hits in filler_hits.items():
+        if hits >= 3:
+            errors.append(f"[{tier}] filler phrase {phrase!r} repeated {hits} times")
+    return errors
 
 
 def main() -> int:

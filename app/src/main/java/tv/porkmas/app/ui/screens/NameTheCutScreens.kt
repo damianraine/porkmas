@@ -36,6 +36,9 @@ import tv.porkmas.app.ui.RequestInitialFocus
 import tv.porkmas.app.ui.tvBringIntoViewOnFocus
 import tv.porkmas.app.ui.components.ConfettiLayer
 import tv.porkmas.app.ui.components.GameSurpriseHost
+import tv.porkmas.app.ui.components.TriviaAnswerFxOverlay
+import tv.porkmas.app.ui.components.TriviaAnswerMoment
+import kotlin.random.Random
 import tv.porkmas.app.ui.components.PorkCutDiagram
 import tv.porkmas.app.ui.components.RewardPigOverlay
 import tv.porkmas.core.model.RewardAnimation
@@ -105,7 +108,8 @@ fun NameTheCutPlayScreen(
     DisposableEffect(Unit) { onDispose { sfx.release() } }
 
     var round by remember { mutableStateOf<CutRound?>(null) }
-    var showReward by remember { mutableStateOf<RewardAnimation?>(null) }
+    var answerFx by remember { mutableStateOf<TriviaAnswerMoment?>(null) }
+    var lastAnswerOk by remember { mutableStateOf<Boolean?>(null) }
     var feedback by remember { mutableStateOf("") }
     var scoreboardTick by remember { mutableIntStateOf(0) }
     var answerGeneration by remember { mutableIntStateOf(0) }
@@ -116,11 +120,12 @@ fun NameTheCutPlayScreen(
 
     LaunchedEffect(answerGeneration) {
         if (answerGeneration == 0) return@LaunchedEffect
-        delay(1_800L)
+        delay(when (lastAnswerOk) { true -> 2_550L; false -> 2_050L; else -> 1_800L })
         round = engine.nextRound()
         awaitingNextRound = false
         nextUpTeam = null
-        showReward = null
+        answerFx = null
+        lastAnswerOk = null
         feedback = ""
     }
 
@@ -134,6 +139,7 @@ fun NameTheCutPlayScreen(
         scrollContent = false,
     ) {
         GameSurpriseHost(Modifier.fillMaxSize()) {
+            Box(Modifier.fillMaxSize()) {
             Column(Modifier.fillMaxSize()) {
             if (r == null || engine.finished) {
                 Text("No more chops — time to crown a winner!", color = Color.White, fontSize = 24.sp)
@@ -166,14 +172,15 @@ fun NameTheCutPlayScreen(
                             engine.recordAnswer(r, ok)
                             scoreboardTick++
                             val nextName = engine.activeTeam.name
+                            val teamName = engine.teams[r.teamIndex].name
+                            answerFx = TriviaAnswerMoment(ok, teamName, Random.nextInt(3))
+                            lastAnswerOk = ok
                             if (ok) {
                                 sfx.playCorrect()
-                                showReward = engine.pickReward(mooningAllowed = true)
-                                feedback = "Oink yes! That's ${r.cut.label}. ${r.cut.fact}"
+                                feedback = "Correct! That's ${r.cut.label}. ${r.cut.fact}"
                             } else {
                                 sfx.playIncorrect()
-                                showReward = RewardAnimation.WIGGLE
-                                feedback = "Squeal! It was ${r.cut.label}. ${r.cut.fact}"
+                                feedback = "It was ${r.cut.label}. ${r.cut.fact}"
                             }
                             nextUpTeam = nextName
                             awaitingNextRound = true
@@ -205,12 +212,14 @@ fun NameTheCutPlayScreen(
                 }
                 Box(Modifier.weight(0.44f).fillMaxHeight()) {
                     TeamGameRewardColumn(
-                        showReward = showReward,
+                        showReward = null,
                         mascotTeam = engine.teams[r.teamIndex],
                         kidsMode = false,
                     )
                 }
             }
+            }
+            TriviaAnswerFxOverlay(answerFx)
             }
         }
     }
