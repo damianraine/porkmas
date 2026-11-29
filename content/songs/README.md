@@ -1,7 +1,5 @@
-# Porkmas songs
+# Porkmas songs (archived)
 
-Production tracks live in `app/src/main/assets/music/` (MP3) and `app/src/main/assets/lyrics/` (LRC). The playlist manifest is `app/src/main/assets/songs.json` (source copy: `content/songs/songs.json`).
+Built-in Christmas vocals are **no longer shipped** in the Porkmas APK. Party music comes from **Spotify** on the TV.
 
-See **docs/songs-production.md** for how the vocal album was produced.
-
-To refresh assets: update `content/songs/songs.json` and MP3/LRC files, then copy into `app/src/main/assets/` before release.
+This folder keeps the historical manifest/schema for owners who still have MP3/LRC masters elsewhere.

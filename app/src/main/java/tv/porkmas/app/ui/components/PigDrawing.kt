@@ -11,6 +11,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
+import androidx.compose.ui.unit.Dp
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -70,6 +71,7 @@ fun DrawScope.drawCartoonPig(
 fun RewardPigOverlay(
     animation: RewardAnimation,
     modifier: Modifier = Modifier,
+    sizeDp: Dp = 220.dp,
     kidsMode: Boolean = false,
     onDone: () -> Unit = {},
 ) {
@@ -109,7 +111,7 @@ fun RewardPigOverlay(
         }
         onDone()
     }
-    Box(modifier.size(220.dp), contentAlignment = Alignment.Center) {
+    Box(modifier.then(Modifier.size(sizeDp)), contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
             val rot = when (animation) {
                 RewardAnimation.DISCO -> disco

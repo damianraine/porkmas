@@ -83,7 +83,6 @@ fun MusicalPorktuesScreen(
 private fun PorktuesSetup(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
     val focus = remember { FocusRequester() }
     val context = LocalContext.current
-    val spotifyMode = vm.usesSpotify
     RequestInitialFocus(focus)
     PorkmasScaffold(
         title = "Musical Porktues",
@@ -97,15 +96,12 @@ private fun PorktuesSetup(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
                 PorkButton("Gap: ${vm.gapPreset.label}") { vm.cycleGapPreset() }
                 PorkButton("Freeze: ${vm.freezePreset.label}") { vm.cycleFreezePreset() }
             }
-            if (spotifyMode) {
-                BodyCopy(
-                    "Start some music in Spotify first, then come back here and press Start. " +
-                        "Porkmas will pause Spotify on each freeze and resume when dancing again.",
-                )
-                PorkButton("Open Spotify") { SpotifyLauncher.openSpotify(context) }
-            } else {
-                BodyCopy("OK during play = pause/resume music · Back = exit · Host can tap Oink now!")
-            }
+            BodyCopy(
+                "Start some music in Spotify first, then come back here and press Start. " +
+                    "Porkmas will pause Spotify on each freeze and resume when dancing again.",
+            )
+            PorkButton("Open Spotify") { SpotifyLauncher.openSpotify(context) }
+            BodyCopy("OK during play = pause/resume Spotify · Back = exit · Host can tap Oink now!")
             PorkButton("Start the stomp!", Modifier.focusRequester(focus), selected = true) { vm.startGame() }
             PorkButton("Back", onClick = onBack)
         }

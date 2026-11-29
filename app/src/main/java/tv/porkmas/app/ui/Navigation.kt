@@ -13,7 +13,7 @@ sealed interface PorkRoute {
     data class TriviaWinner(val tier: TriviaTier) : PorkRoute
     data object PlaygroundMenu : PorkRoute
     data class MiniGame(val id: String) : PorkRoute
-    data object Jukebox : PorkRoute
+    data object OpenSpotify : PorkRoute
     data object Settings : PorkRoute
     data object HowToPlay : PorkRoute
     data object MusicalPorktues : PorkRoute

@@ -1,6 +1,6 @@
 # Porkmas 🐷🎄
 
-**Porkmas** is a pig-themed Christmas family party game for **Android TV** / Google TV. Silly, warm, British, and family-friendly (with the occasional cheeky pun in Adults mode). Pass the remote, pick teams, collect curly tails, and keep the festive oink-music rolling.
+**Porkmas** is a pig-themed Christmas family party game for **Android TV** / Google TV. Silly, warm, British, and family-friendly (with the occasional cheeky pun in Adults mode). Pass the remote, pick teams, collect curly tails, and let **Spotify** supply the party playlist — Porkmas only plays short sound effects during games.
 
 ## Download
 
@@ -22,24 +22,19 @@ The app reads `versionCode` / `versionName` from the GitHub **`continuous`** rel
 
 - **Kids / Family / Adults trivia** — team setup (2–6 teams), curly-tail category pursuit, multiple choice, true/false, guess-the-number, picture questions, optional timer.
 - **Piglet Playground** — seven D-pad mini-games for little trotters.
-- **Always-on music** — looping playlist from `songs.json` (MP3 assets); Jukebox shows **timed LRC karaoke**.
+- **Spotify for music** — start a playlist in Spotify; Porkmas never plays background music or takes audio focus. **Open Spotify** on the menu launches the TV app (`com.spotify.tv.android`, falling back to `com.spotify.music`). **Musical Porktues** pauses/resumes Spotify via media keys.
 - **Reward pig** — jig, disco, conga, or (Adults) cartoon mooning celebrate; wrong answers get a muddy oink.
 
 ## Project layout
 
 | Path | Purpose |
 |------|---------|
-| `app/` | Android TV Compose UI, music player, assets |
+| `app/` | Android TV Compose UI, sound effects, assets |
 | `core/` | Game logic (teams, scoring, question sessions) + unit tests |
 | `content/questions/*.json` | Question banks (source of truth; copied into APK assets) |
-| `content/songs/` | Manifest schema + drop-in instructions |
-| `app/src/main/assets/songs.json` | Playlist manifest (7 vocal tracks; shuffled loop) |
-| `app/src/main/assets/music/*.mp3` | Owner-produced vocal MP3s |
-| `docs/songs-production.md` | How the soundtrack was made |
-| `app/src/main/assets/lyrics/*.lrc` | Karaoke timing for the Jukebox |
+| `content/songs/` | Archived song production metadata (not shipped in the APK) |
 | `scripts/generate_questions.py` | Regenerate / extend trivia JSON |
 | `scripts/validate_questions.py` | CI validation (≥150 per tier) |
-| `scripts/generate_songs.py` | Regenerate OGG instrumentals |
 | `app/porkmas-sideload.jks` | Public sideload signing key (password in `app/build.gradle.kts`) |
 
 ## Build locally
@@ -67,16 +62,13 @@ adb install -r dist/porkmas.apk
 python3 scripts/generate_questions.py
 python3 scripts/validate_questions.py
 cp content/questions/*.json app/src/main/assets/questions/
-
 ```
-
-Add your finished **MP3 + LRC** files per `content/songs/README.md`.
 
 ## Art & audio notes
 
 UI pigs are **Compose vector/canvas** drawables so they stay sharp at 1080p/4K. Drop in richer illustrations under `app/src/main/res/` or extend `ui/components/` when custom art arrives.
 
-A tiny **placeholder MP3** loops until owner-produced vocal tracks replace the manifest entries.
+Short **WAV** sound effects (OINK, rewards, wrong answers) ship in `app/src/main/res/raw/`. Full-length music is **Spotify only**.
 
 ## Licence
 

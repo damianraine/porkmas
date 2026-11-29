@@ -10,7 +10,6 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
-import tv.porkmas.app.data.MusicPlaybackLease
 import tv.porkmas.app.data.OinkSfx
 import tv.porkmas.core.porktues.DanceGapPreset
 import tv.porkmas.core.porktues.FreezePausePreset
@@ -26,7 +25,6 @@ enum class PorktuesPhase {
 class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
     private val porkmas = app as PorkmasApp
     private val oink = OinkSfx(app)
-    private var lease: MusicPlaybackLease? = null
     private var danceJob: Job? = null
 
     var phase by mutableStateOf(PorktuesPhase.Setup)
@@ -37,8 +35,6 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
         private set
     var roundsPlayed by mutableIntStateOf(0)
         private set
-
-    val usesSpotify: Boolean get() = !porkmas.music.isPorkmasSource()
 
     fun cycleGapPreset() {
         val next = (gapPreset.ordinal + 1) % DanceGapPreset.entries.size
@@ -52,19 +48,13 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
 
     fun startGame() {
         if (phase != PorktuesPhase.Setup) return
-        lease = porkmas.music.acquireExclusivePlayback()
         roundsPlayed = 0
         phase = PorktuesPhase.Dancing
-        if (porkmas.music.isPorkmasSource()) {
-            porkmas.music.gamePlay()
-        }
         scheduleOinkRound()
     }
 
     fun exitGame() {
         danceJob?.cancel()
-        lease?.close()
-        lease = null
         phase = PorktuesPhase.Setup
     }
 
@@ -72,12 +62,12 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
         when (phase) {
             PorktuesPhase.Dancing -> {
                 danceJob?.cancel()
-                porkmas.music.gamePause()
+                porkmas.spotify.pause()
                 phase = PorktuesPhase.HostPaused
             }
             PorktuesPhase.HostPaused -> {
                 phase = PorktuesPhase.Dancing
-                porkmas.music.gamePlay()
+                porkmas.spotify.play()
                 scheduleOinkRound()
             }
             else -> Unit
@@ -103,7 +93,7 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun triggerFreeze() {
         danceJob?.cancel()
-        porkmas.music.gamePause()
+        porkmas.spotify.pause()
         oink.playOink(volume = 1f)
         currentPose = FreezePose.random()
         phase = PorktuesPhase.Frozen
@@ -112,10 +102,7 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
             if (phase == PorktuesPhase.Frozen) {
                 roundsPlayed++
                 phase = PorktuesPhase.Dancing
-                if (porkmas.music.isPorkmasSource()) {
-                    porkmas.music.skipNext()
-                }
-                porkmas.music.gamePlay()
+                porkmas.spotify.play()
                 scheduleOinkRound()
             }
         }

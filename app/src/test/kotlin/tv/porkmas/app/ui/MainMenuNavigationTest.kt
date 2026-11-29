@@ -14,7 +14,7 @@ class MainMenuNavigationTest {
             PorkRoute.TriviaSetup(TriviaTier.FAMILY),
             PorkRoute.TriviaSetup(TriviaTier.ADULTS),
             PorkRoute.PlaygroundMenu,
-            PorkRoute.Jukebox,
+            PorkRoute.OpenSpotify,
             PorkRoute.Settings,
             PorkRoute.HowToPlay,
             PorkRoute.MusicalPorktues,

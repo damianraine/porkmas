@@ -15,6 +15,7 @@ import tv.porkmas.core.trivia.QuestionSession
 import tv.porkmas.core.trivia.QuestionValidator
 import tv.porkmas.core.trivia.TeamFactory
 import tv.porkmas.core.trivia.TriviaEngine
+import tv.porkmas.core.trivia.TriviaScoreboard
 import java.nio.file.Files
 import java.nio.file.Paths
 import kotlin.random.Random
@@ -39,6 +40,24 @@ class TriviaLogicTest {
         engine.recordAnswer(round, true)
         assertEquals(1, engine.teams[0].score)
         assertEquals(0, engine.teams[1].score)
+        val displayed = TriviaScoreboard.lines(engine)
+        assertEquals(1, displayed[0].score)
+        assertEquals(0, displayed[1].score)
+        assertEquals(1, displayed[0].tailsCollected)
+    }
+
+    @Test
+    fun scoreboardShowsZeroBeforeFirstAnswer() {
+        val qs = sampleQuestions(5)
+        val engine = TriviaEngine(
+            TriviaSetup(TriviaTier.KIDS, 2, listOf("Hamalot", "Crackling")),
+            qs,
+            Random(3),
+        )
+        engine.nextRound()
+        val before = TriviaScoreboard.lines(engine)
+        assertEquals(0, before[0].score)
+        assertEquals(0, before[0].tailsCollected)
     }
 
     @Test

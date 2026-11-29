@@ -35,8 +35,8 @@ import tv.porkmas.app.ui.components.FestiveFarmyard
 fun PorkmasScaffold(
     title: String,
     subtitle: String = "",
-    nowPlaying: String = "",
     compact: Boolean = false,
+    scrollContent: Boolean = true,
     modifier: Modifier = Modifier,
     content: @Composable () -> Unit,
 ) {
@@ -74,23 +74,6 @@ fun PorkmasScaffold(
                         )
                     }
                 }
-                if (nowPlaying.isNotEmpty()) {
-                    Box(
-                        Modifier
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(PorkInk.copy(0.55f))
-                            .padding(horizontal = 12.dp, vertical = 6.dp),
-                    ) {
-                        Text(
-                            "🎵 $nowPlaying",
-                            color = PorkCream,
-                            fontSize = 14.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                }
             }
             Spacer(Modifier.height(if (compact) 8.dp else 12.dp))
             Box(
@@ -101,13 +84,19 @@ fun PorkmasScaffold(
                     .background(PorkInk.copy(alpha = 0.58f))
                     .padding(16.dp),
             ) {
-                val scroll = rememberScrollState()
-                Column(
-                    Modifier
-                        .fillMaxSize()
-                        .verticalScroll(scroll),
-                ) {
-                    content()
+                if (scrollContent) {
+                    val scroll = rememberScrollState()
+                    Column(
+                        Modifier
+                            .fillMaxSize()
+                            .verticalScroll(scroll),
+                    ) {
+                        content()
+                    }
+                } else {
+                    Column(Modifier.fillMaxSize()) {
+                        content()
+                    }
                 }
             }
         }

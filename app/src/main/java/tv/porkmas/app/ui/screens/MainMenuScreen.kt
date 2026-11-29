@@ -18,7 +18,6 @@ import tv.porkmas.core.model.TriviaTier
 
 @Composable
 fun MainMenuScreen(
-    nowPlaying: String,
     onNavigate: (PorkRoute) -> Unit,
 ) {
     val focus = remember { FocusRequester() }
@@ -26,7 +25,6 @@ fun MainMenuScreen(
     PorkmasScaffold(
         title = "🐷 Porkmas",
         subtitle = "D-pad · OK · Back",
-        nowPlaying = nowPlaying,
         compact = true,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -52,8 +50,8 @@ fun MainMenuScreen(
                 PorkButton("Musical Porktues", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
                     onNavigate(PorkRoute.MusicalPorktues)
                 }
-                PorkButton("Jukebox", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
-                    onNavigate(PorkRoute.Jukebox)
+                PorkButton("Open Spotify", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
+                    onNavigate(PorkRoute.OpenSpotify)
                 }
                 PorkButton("Settings", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
                     onNavigate(PorkRoute.Settings)
