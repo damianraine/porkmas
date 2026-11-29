@@ -1,13 +1,91 @@
 {
-  "version": 1,
+  "album": "Porkmas",
+  "artist": "Porkmas Pig Choir",
+  "format": "MP3 256 kbps, 44.1 kHz stereo, -14 LUFS",
   "songs": [
     {
-      "id": "placeholder",
-      "title": "Porkmas Placeholder (your vocals are coming)",
-      "filename": "placeholder.mp3",
-      "durationMs": 12000,
-      "parodyOf": "Hold the gravy — owner-produced tracks drop in soon",
-      "lyricsFile": "placeholder.lrc"
+      "title": "All I Want for Christmas Is Pork",
+      "id": "all-i-want-for-christmas-is-pork",
+      "filename": "all-i-want-for-christmas-is-pork.mp3",
+      "duration_sec": 112.04,
+      "parody_of": "All I Want for Christmas Is You (Mariah Carey)",
+      "bpm": 150,
+      "lead_voice": "jenny",
+      "harmony_voice": "alan",
+      "lyrics_txt": "all-i-want-for-christmas-is-pork.txt",
+      "lyrics_lrc": "all-i-want-for-christmas-is-pork.lrc"
+    },
+    {
+      "title": "Holy Pork",
+      "id": "holy-pork",
+      "filename": "holy-pork.mp3",
+      "duration_sec": 163.74,
+      "parody_of": "O Holy Night / Silent Night (carols)",
+      "bpm": 76,
+      "lead_voice": "alan",
+      "harmony_voice": "jenny",
+      "lyrics_txt": "holy-pork.txt",
+      "lyrics_lrc": "holy-pork.lrc"
+    },
+    {
+      "title": "Jingle Swine",
+      "id": "jingle-swine",
+      "filename": "jingle-swine.mp3",
+      "duration_sec": 121.81,
+      "parody_of": "Jingle Bells (James Lord Pierpont)",
+      "bpm": 138,
+      "lead_voice": "alan",
+      "harmony_voice": "cori",
+      "lyrics_txt": "jingle-swine.txt",
+      "lyrics_lrc": "jingle-swine.lrc"
+    },
+    {
+      "title": "Rockin' Around the Christmas Trough",
+      "id": "rockin-around-the-christmas-trough",
+      "filename": "rockin-around-the-christmas-trough.mp3",
+      "duration_sec": 111.73,
+      "parody_of": "Rockin' Around the Christmas Tree (Brenda Lee)",
+      "bpm": 150,
+      "lead_voice": "jenny",
+      "harmony_voice": "cori",
+      "lyrics_txt": "rockin-around-the-christmas-trough.txt",
+      "lyrics_lrc": "rockin-around-the-christmas-trough.lrc"
+    },
+    {
+      "title": "Last Christmas I Gave You My Ham",
+      "id": "last-christmas-i-gave-you-my-ham",
+      "filename": "last-christmas-i-gave-you-my-ham.mp3",
+      "duration_sec": 155.22,
+      "parody_of": "Last Christmas (Wham!)",
+      "bpm": 108,
+      "lead_voice": "alan",
+      "harmony_voice": "jenny",
+      "lyrics_txt": "last-christmas-i-gave-you-my-ham.txt",
+      "lyrics_lrc": "last-christmas-i-gave-you-my-ham.lrc"
+    },
+    {
+      "title": "Pigs in a Blanket Wonderland",
+      "id": "pigs-in-a-blanket-wonderland",
+      "filename": "pigs-in-a-blanket-wonderland.mp3",
+      "duration_sec": 133.3,
+      "parody_of": "Winter Wonderland (Felix Bernard & Richard Smith)",
+      "bpm": 126,
+      "lead_voice": "jenny",
+      "harmony_voice": "alan",
+      "lyrics_txt": "pigs-in-a-blanket-wonderland.txt",
+      "lyrics_lrc": "pigs-in-a-blanket-wonderland.lrc"
+    },
+    {
+      "title": "Deck the Sty",
+      "id": "deck-the-sty",
+      "filename": "deck-the-sty.mp3",
+      "duration_sec": 127.11,
+      "parody_of": "Deck the Halls (traditional)",
+      "bpm": 132,
+      "lead_voice": "alan",
+      "harmony_voice": "jenny",
+      "lyrics_txt": "deck-the-sty.txt",
+      "lyrics_lrc": "deck-the-sty.lrc"
     }
   ]
 }

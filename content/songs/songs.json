@@ -1,0 +1,119 @@
+{
+  "album": "Porkmas",
+  "artist": "Porkmas Pig Choir",
+  "format": "MP3 256 kbps, 44.1 kHz stereo, -14 LUFS",
+  "songs": [
+    {
+      "title": "All I Want for Christmas Is Pork",
+      "id": "all-i-want-for-christmas-is-pork",
+      "filename": "all-i-want-for-christmas-is-pork.mp3",
+      "duration_sec": 112.04,
+      "parody_of": "All I Want for Christmas Is You (Mariah Carey)",
+      "bpm": 150,
+      "lead_voice": "jenny",
+      "harmony_voice": "alan",
+      "lyrics_txt": "lyrics/all-i-want-for-christmas-is-pork.txt",
+      "lyrics_lrc": "lyrics/all-i-want-for-christmas-is-pork.lrc",
+      "stems": {
+        "vocals": "stems/all-i-want-for-christmas-is-pork_vocals.flac",
+        "instrumental": "stems/all-i-want-for-christmas-is-pork_instrumental.flac"
+      }
+    },
+    {
+      "title": "Holy Pork",
+      "id": "holy-pork",
+      "filename": "holy-pork.mp3",
+      "duration_sec": 163.74,
+      "parody_of": "O Holy Night / Silent Night (carols)",
+      "bpm": 76,
+      "lead_voice": "alan",
+      "harmony_voice": "jenny",
+      "lyrics_txt": "lyrics/holy-pork.txt",
+      "lyrics_lrc": "lyrics/holy-pork.lrc",
+      "stems": {
+        "vocals": "stems/holy-pork_vocals.flac",
+        "instrumental": "stems/holy-pork_instrumental.flac"
+      }
+    },
+    {
+      "title": "Jingle Swine",
+      "id": "jingle-swine",
+      "filename": "jingle-swine.mp3",
+      "duration_sec": 121.81,
+      "parody_of": "Jingle Bells (James Lord Pierpont)",
+      "bpm": 138,
+      "lead_voice": "alan",
+      "harmony_voice": "cori",
+      "lyrics_txt": "lyrics/jingle-swine.txt",
+      "lyrics_lrc": "lyrics/jingle-swine.lrc",
+      "stems": {
+        "vocals": "stems/jingle-swine_vocals.flac",
+        "instrumental": "stems/jingle-swine_instrumental.flac"
+      }
+    },
+    {
+      "title": "Rockin' Around the Christmas Trough",
+      "id": "rockin-around-the-christmas-trough",
+      "filename": "rockin-around-the-christmas-trough.mp3",
+      "duration_sec": 111.73,
+      "parody_of": "Rockin' Around the Christmas Tree (Brenda Lee)",
+      "bpm": 150,
+      "lead_voice": "jenny",
+      "harmony_voice": "cori",
+      "lyrics_txt": "lyrics/rockin-around-the-christmas-trough.txt",
+      "lyrics_lrc": "lyrics/rockin-around-the-christmas-trough.lrc",
+      "stems": {
+        "vocals": "stems/rockin-around-the-christmas-trough_vocals.flac",
+        "instrumental": "stems/rockin-around-the-christmas-trough_instrumental.flac"
+      }
+    },
+    {
+      "title": "Last Christmas I Gave You My Ham",
+      "id": "last-christmas-i-gave-you-my-ham",
+      "filename": "last-christmas-i-gave-you-my-ham.mp3",
+      "duration_sec": 155.22,
+      "parody_of": "Last Christmas (Wham!)",
+      "bpm": 108,
+      "lead_voice": "alan",
+      "harmony_voice": "jenny",
+      "lyrics_txt": "lyrics/last-christmas-i-gave-you-my-ham.txt",
+      "lyrics_lrc": "lyrics/last-christmas-i-gave-you-my-ham.lrc",
+      "stems": {
+        "vocals": "stems/last-christmas-i-gave-you-my-ham_vocals.flac",
+        "instrumental": "stems/last-christmas-i-gave-you-my-ham_instrumental.flac"
+      }
+    },
+    {
+      "title": "Pigs in a Blanket Wonderland",
+      "id": "pigs-in-a-blanket-wonderland",
+      "filename": "pigs-in-a-blanket-wonderland.mp3",
+      "duration_sec": 133.3,
+      "parody_of": "Winter Wonderland (Felix Bernard & Richard Smith)",
+      "bpm": 126,
+      "lead_voice": "jenny",
+      "harmony_voice": "alan",
+      "lyrics_txt": "lyrics/pigs-in-a-blanket-wonderland.txt",
+      "lyrics_lrc": "lyrics/pigs-in-a-blanket-wonderland.lrc",
+      "stems": {
+        "vocals": "stems/pigs-in-a-blanket-wonderland_vocals.flac",
+        "instrumental": "stems/pigs-in-a-blanket-wonderland_instrumental.flac"
+      }
+    },
+    {
+      "title": "Deck the Sty",
+      "id": "deck-the-sty",
+      "filename": "deck-the-sty.mp3",
+      "duration_sec": 127.11,
+      "parody_of": "Deck the Halls (traditional)",
+      "bpm": 132,
+      "lead_voice": "alan",
+      "harmony_voice": "jenny",
+      "lyrics_txt": "lyrics/deck-the-sty.txt",
+      "lyrics_lrc": "lyrics/deck-the-sty.lrc",
+      "stems": {
+        "vocals": "stems/deck-the-sty_vocals.flac",
+        "instrumental": "stems/deck-the-sty_instrumental.flac"
+      }
+    }
+  ]
+}

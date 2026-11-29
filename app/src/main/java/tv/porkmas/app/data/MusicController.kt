@@ -25,7 +25,7 @@ class MusicController(context: Context) {
 
     private val player: ExoPlayer = ExoPlayer.Builder(context).build().apply {
         repeatMode = Player.REPEAT_MODE_ALL
-        shuffleModeEnabled = false
+        shuffleModeEnabled = true
         volume = 0.75f
     }
 
@@ -44,9 +44,7 @@ class MusicController(context: Context) {
     private val handler = Handler(Looper.getMainLooper())
     private val tick = object : Runnable {
         override fun run() {
-            if (player.isPlaying) {
-                _positionMs.value = player.currentPosition
-            }
+            _positionMs.value = player.currentPosition
             handler.postDelayed(this, 120)
         }
     }
@@ -54,29 +52,46 @@ class MusicController(context: Context) {
     init {
         player.addListener(object : Player.Listener {
             override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
-                val idx = player.currentMediaItemIndex.coerceAtLeast(0)
-                _trackIndex.value = idx
-                val song = songs.getOrNull(idx)
-                _nowPlaying.value = song?.title.orEmpty()
-                _positionMs.value = 0L
-                _lyrics.value = song?.let { loadLrc(it) }.orEmpty()
+                syncFromPlayer()
+            }
+
+            override fun onShuffleModeEnabledChanged(shuffleModeEnabled: Boolean) {
+                syncFromPlayer()
             }
         })
         if (songs.isNotEmpty()) {
             songs.forEach { song ->
-                player.addMediaItem(MediaItem.fromUri("asset:///music/${song.filename}"))
+                player.addMediaItem(
+                    MediaItem.Builder()
+                        .setUri("asset:///music/${song.filename}")
+                        .setMediaId(song.id)
+                        .build(),
+                )
             }
             player.prepare()
+            player.shuffleModeEnabled = true
             player.playWhenReady = true
-            _lyrics.value = loadLrc(songs.first())
+            syncFromPlayer()
         }
         handler.post(tick)
     }
 
+    private fun syncFromPlayer() {
+        val id = player.currentMediaItem?.mediaId
+        val song = songs.find { it.id == id } ?: songs.getOrNull(player.currentMediaItemIndex)
+        _trackIndex.value = songs.indexOfFirst { it.id == song?.id }.coerceAtLeast(0)
+        _nowPlaying.value = song?.title.orEmpty()
+        _lyrics.value = song?.let { loadLrc(it) }.orEmpty()
+        if (!player.isPlaying && player.playbackState == Player.STATE_IDLE) {
+            _positionMs.value = 0L
+        }
+    }
+
     private fun loadLrc(song: SongEntry): List<LrcLine> {
-        if (song.lyricsFile.isBlank()) return emptyList()
+        val path = song.lrcAssetPath()
+        if (path.isBlank()) return emptyList()
         return try {
-            val text = assets.open("lyrics/${song.lyricsFile}").bufferedReader().readText()
+            val text = assets.open("lyrics/$path").bufferedReader().readText()
             LrcParser.parse(text)
         } catch (_: Exception) {
             emptyList()
@@ -91,7 +106,10 @@ class MusicController(context: Context) {
         if (player.mediaItemCount > 0) player.seekToNextMediaItem()
     }
 
-    fun currentSong(): SongEntry? = songs.getOrNull(_trackIndex.value)
+    fun currentSong(): SongEntry? {
+        val id = player.currentMediaItem?.mediaId
+        return songs.find { it.id == id } ?: songs.getOrNull(_trackIndex.value)
+    }
 
     fun release() {
         handler.removeCallbacks(tick)

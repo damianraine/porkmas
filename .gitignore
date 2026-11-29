@@ -20,3 +20,4 @@ google-services.json
 *.hprof
 .vscode/
 out/
+content/songs-import/
