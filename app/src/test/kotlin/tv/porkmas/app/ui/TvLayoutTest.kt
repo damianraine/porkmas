@@ -26,6 +26,7 @@ class TvLayoutTest {
         "Family Trivia",
         "Adults Trivia",
         "Playground",
+        "Party Pigs",
         "Musical Porktues",
         "Open Spotify",
         "Settings",

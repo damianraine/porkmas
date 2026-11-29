@@ -33,6 +33,7 @@ import tv.porkmas.app.ui.screens.TriviaPlayScreen
 import tv.porkmas.app.ui.screens.TriviaSetupScreen
 import tv.porkmas.app.ui.screens.TriviaWinnerScreen
 import tv.porkmas.app.ui.screens.MusicalPorktuesScreen
+import tv.porkmas.app.ui.screens.PartyPigsScreen
 import tv.porkmas.app.ui.screens.UpdatePromptOverlay
 import tv.porkmas.core.model.TriviaSetup
 import tv.porkmas.core.trivia.TriviaEngine
@@ -173,6 +174,7 @@ fun PorkmasRoot(app: PorkmasApp) {
             )
             PorkRoute.HowToPlay -> HowToPlayScreen(onBack = { navigator.pop() })
             PorkRoute.MusicalPorktues -> MusicalPorktuesScreen(onBack = { navigator.pop() })
+            PorkRoute.PartyPigs -> PartyPigsScreen(onBack = { navigator.pop() })
         }
     }
 }
@@ -184,5 +186,5 @@ private fun stackDepth(route: PorkRoute): Int = when (route) {
     is PorkRoute.TriviaWinner -> 3
     PorkRoute.PlaygroundMenu -> 1
     is PorkRoute.MiniGame -> 2
-    PorkRoute.OpenSpotify, PorkRoute.Settings, PorkRoute.HowToPlay, PorkRoute.MusicalPorktues -> 1
+    PorkRoute.OpenSpotify, PorkRoute.Settings, PorkRoute.HowToPlay, PorkRoute.MusicalPorktues, PorkRoute.PartyPigs -> 1
 }
