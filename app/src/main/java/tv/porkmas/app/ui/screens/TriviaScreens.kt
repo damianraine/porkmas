@@ -48,9 +48,10 @@ fun TriviaSetupScreen(
     onStart: (TriviaSetup) -> Unit,
     onBack: () -> Unit,
 ) {
-    var teams by remember { mutableIntStateOf(3) }
-    var names by remember { mutableStateOf(TeamFactory.suggestedNames(3)) }
-  var timerOn by remember { mutableStateOf(false) }
+    val isKids = tier == TriviaTier.KIDS
+    var teams by remember { mutableIntStateOf(if (isKids) 2 else 3) }
+    var names by remember { mutableStateOf(TeamFactory.suggestedNames(if (isKids) 2 else 3)) }
+    var timerOn by remember { mutableStateOf(!isKids) }
     LaunchedEffect(teams) {
         names = names.take(teams) + TeamFactory.suggestedNames(teams).drop(names.size).take((teams - names.size).coerceAtLeast(0))
         if (names.size < teams) names = names + TeamFactory.suggestedNames(teams).take(teams - names.size)
@@ -74,10 +75,14 @@ fun TriviaSetupScreen(
             PorkButton("Shuffle Silly Names", Modifier.tvBringIntoViewOnFocus()) {
                 names = TeamFactory.suggestedNames(teams).shuffled().take(teams)
             }
-            PorkButton(
-                if (timerOn) "Timer: 20s ON" else "Timer: OFF",
-                Modifier.tvBringIntoViewOnFocus(),
-            ) { timerOn = !timerOn }
+            if (isKids) {
+                BodyCopy("No timer — take your time!")
+            } else {
+                PorkButton(
+                    if (timerOn) "Timer: 20s ON" else "Timer: OFF",
+                    Modifier.tvBringIntoViewOnFocus(),
+                ) { timerOn = !timerOn }
+            }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 PorkButton(
                     "Start Game!",
@@ -218,10 +223,20 @@ private fun finishAnswer(
 ) {
     engine.recordAnswer(round, correct)
     if (correct) {
-        val anim = engine.pickReward(mooningAllowed = !kids)
-        onResult(anim, "OINK YES! +${round.question.points}")
+        val anim = if (kids) RewardAnimation.JIG else engine.pickReward(mooningAllowed = true)
+        val msg = if (kids) {
+            "Brilliant oink! You're amazing! +${round.question.points}"
+        } else {
+            "OINK YES! +${round.question.points}"
+        }
+        onResult(anim, msg)
     } else {
-        onResult(RewardAnimation.WIGGLE, "Splat! Wrong — mud on the snout.")
+        val msg = if (kids) {
+            "Good try! You'll get the next one!"
+        } else {
+            "Splat! Wrong — mud on the snout."
+        }
+        onResult(RewardAnimation.WIGGLE, msg)
     }
 }
 

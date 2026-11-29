@@ -2,6 +2,7 @@ package tv.porkmas.app
 
 import android.app.Application
 import android.os.Bundle
+import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
@@ -59,12 +60,31 @@ class PorkmasApp : Application() {
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        keepScreenAwake()
         val app = application as PorkmasApp
         setContent {
             PorkmasTheme {
                 PorkmasRoot(app)
             }
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        keepScreenAwake()
+    }
+
+    override fun onStop() {
+        allowScreenSleep()
+        super.onStop()
+    }
+
+    private fun keepScreenAwake() {
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+    }
+
+    private fun allowScreenSleep() {
+        window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
     }
 
     override fun onDestroy() {

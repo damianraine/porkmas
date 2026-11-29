@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 MIN_COUNT = 150
+KIDS_MAX_QUESTION_CHARS = 72
 CATEGORIES = {
     "Pig Facts",
     "Pork Pies & Food",
@@ -20,6 +21,23 @@ CATEGORIES = {
 TYPES = {"multiple_choice", "true_false", "guess_number", "picture"}
 TIERS = ("kids", "family", "adults")
 CONTENT_DIR = Path(__file__).resolve().parent.parent / "content" / "questions"
+
+
+def validate_mc_picture(q: dict[str, Any], tier: str, qtype: str, errors: list[str]) -> None:
+    opts = q.get("options")
+    if not isinstance(opts, list) or not all(isinstance(o, str) for o in opts):
+        errors.append(f"{qtype} requires options list of strings")
+        return
+    if tier == "kids":
+        if len(opts) < 2 or len(opts) > 3:
+            errors.append("kids questions require 2-3 options")
+    elif len(opts) != 4:
+        errors.append(f"{qtype} requires exactly 4 options for {tier}")
+
+    if "correctIndex" not in q or not isinstance(q["correctIndex"], int):
+        errors.append(f"{qtype} requires correctIndex int")
+    elif opts and not (0 <= q["correctIndex"] < len(opts)):
+        errors.append("correctIndex out of range for options")
 
 
 def validate_question(q: dict[str, Any], tier: str, seen_ids: set[str]) -> list[str]:
@@ -46,27 +64,29 @@ def validate_question(q: dict[str, Any], tier: str, seen_ids: set[str]) -> list[
     if qtype not in TYPES:
         errors.append(f"invalid type: {qtype}")
 
-    if not isinstance(q.get("question"), str) or not q["question"].strip():
+    question = q.get("question")
+    if not isinstance(question, str) or not question.strip():
         errors.append("question must be non-empty string")
+    elif tier == "kids" and len(question) > KIDS_MAX_QUESTION_CHARS:
+        errors.append(f"kids question longer than {KIDS_MAX_QUESTION_CHARS} chars")
 
     diff = q.get("difficulty")
     if not isinstance(diff, int) or diff < 1 or diff > 5:
         errors.append(f"difficulty must be int 1-5, got {diff}")
+    elif tier == "kids" and diff != 1:
+        errors.append("kids difficulty must be 1")
+
+    if tier == "kids" and qtype == "guess_number":
+        errors.append("kids tier must not use guess_number")
 
     if qtype == "multiple_choice":
-        opts = q.get("options")
-        if not isinstance(opts, list) or len(opts) != 4:
-            errors.append("multiple_choice requires exactly 4 options")
-        elif not all(isinstance(o, str) for o in opts):
-            errors.append("options must be strings")
-        if "correctIndex" not in q or not isinstance(q["correctIndex"], int):
-            errors.append("multiple_choice requires correctIndex int")
-        elif opts and (q["correctIndex"] < 0 or q["correctIndex"] > 3):
-            errors.append("correctIndex out of range 0-3")
+        validate_mc_picture(q, tier, "multiple_choice", errors)
 
     elif qtype == "true_false":
         if not isinstance(q.get("correctBool"), bool):
             errors.append("true_false requires correctBool bool")
+        if tier == "kids" and qtype == "true_false":
+            pass  # allowed (two choices)
 
     elif qtype == "guess_number":
         if not isinstance(q.get("correctNumber"), (int, float)):
@@ -78,11 +98,8 @@ def validate_question(q: dict[str, Any], tier: str, seen_ids: set[str]) -> list[
     elif qtype == "picture":
         if not isinstance(q.get("pictureEmoji"), str) or not q["pictureEmoji"]:
             errors.append("picture requires pictureEmoji string")
-        # picture may use multiple_choice-style answer or correctIndex
-        if "correctIndex" in q and q.get("options"):
-            opts = q.get("options")
-            if not isinstance(opts, list) or len(opts) != 4:
-                errors.append("picture with options needs 4 options")
+        if q.get("options"):
+            validate_mc_picture(q, tier, "picture", errors)
 
     if "funFact" in q and q["funFact"] is not None and not isinstance(q["funFact"], str):
         errors.append("funFact must be string or omitted")
