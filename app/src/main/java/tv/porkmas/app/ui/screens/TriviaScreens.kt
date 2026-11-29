@@ -229,10 +229,14 @@ fun TriviaWinnerScreen(
     engine: TriviaEngine?,
     onHome: () -> Unit,
 ) {
-    val e = engine ?: return PorkmasScaffold(title = "Victory Trot!") {
-        Text("No game data.", color = Color.White)
-        PorkButton("Back to Menu", onClick = onHome)
+    if (engine == null) {
+        PorkmasScaffold(title = "Victory Trot!") {
+            Text("No game data.", color = Color.White)
+            PorkButton("Back to Menu", onClick = onHome)
+        }
+        return
     }
+    val e = engine
     PorkmasScaffold(title = "Victory Trot!", subtitle = "Conga in the kitchen!") {
         Box {
             ConfettiLayer(true, Modifier.fillMaxWidth().height(300.dp))
