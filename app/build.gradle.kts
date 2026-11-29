@@ -99,6 +99,7 @@ dependencies {
     implementation(libs.okhttp)
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.ui)
+    implementation("androidx.media3:media3-session:${libs.versions.media3.get()}")
     coreLibraryDesugaring(libs.desugar)
     debugImplementation(libs.compose.ui.tooling)
     testImplementation(platform(libs.compose.bom))

@@ -28,8 +28,16 @@ object QuestionValidator {
             val q = dto.toQuestion()
             if (q == null) issues += ValidationIssue(tier, "Unmappable question ${dto.id}")
             else when (q.type) {
-                QuestionType.MULTIPLE_CHOICE, QuestionType.PICTURE ->
+                QuestionType.MULTIPLE_CHOICE, QuestionType.PICTURE -> {
                     if (q.options.size < 2) issues += ValidationIssue(tier, "Too few options ${dto.id}")
+                    if (tier == TriviaTier.KIDS) {
+                        if (q.options.size > 3) issues += ValidationIssue(tier, "Kids max 3 options ${dto.id}")
+                        if (dto.difficulty != 1) issues += ValidationIssue(tier, "Kids difficulty must be 1 ${dto.id}")
+                        if (dto.question.length > 72) issues += ValidationIssue(tier, "Kids question too long ${dto.id}")
+                    }
+                }
+                QuestionType.GUESS_NUMBER ->
+                    if (tier == TriviaTier.KIDS) issues += ValidationIssue(tier, "Kids cannot use guess_number ${dto.id}")
                 else -> Unit
             }
         }

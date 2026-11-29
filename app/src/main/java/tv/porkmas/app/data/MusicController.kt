@@ -6,6 +6,7 @@ import android.os.Looper
 import androidx.media3.common.MediaItem
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.session.MediaSession
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.serialization.json.Json
@@ -40,6 +41,8 @@ class MusicController(context: Context) {
 
     private val _lyrics = MutableStateFlow<List<LrcLine>>(emptyList())
     val lyrics: StateFlow<List<LrcLine>> = _lyrics
+
+    private val mediaSession: MediaSession = MediaSession.Builder(context, player).build()
 
     private val handler = Handler(Looper.getMainLooper())
     private val tick = object : Runnable {
@@ -150,6 +153,7 @@ class MusicController(context: Context) {
 
     fun release() {
         handler.removeCallbacks(tick)
+        mediaSession.release()
         player.release()
     }
 }
