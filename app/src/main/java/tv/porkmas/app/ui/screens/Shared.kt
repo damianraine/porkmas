@@ -36,6 +36,7 @@ fun PorkmasScaffold(
     title: String,
     subtitle: String = "",
     compact: Boolean = false,
+    scrollContent: Boolean = true,
     modifier: Modifier = Modifier,
     content: @Composable () -> Unit,
 ) {
@@ -83,13 +84,19 @@ fun PorkmasScaffold(
                     .background(PorkInk.copy(alpha = 0.58f))
                     .padding(16.dp),
             ) {
-                val scroll = rememberScrollState()
-                Column(
-                    Modifier
-                        .fillMaxSize()
-                        .verticalScroll(scroll),
-                ) {
-                    content()
+                if (scrollContent) {
+                    val scroll = rememberScrollState()
+                    Column(
+                        Modifier
+                            .fillMaxSize()
+                            .verticalScroll(scroll),
+                    ) {
+                        content()
+                    }
+                } else {
+                    Column(Modifier.fillMaxSize()) {
+                        content()
+                    }
                 }
             }
         }
