@@ -1,14 +1,18 @@
 {
-  "$comment": "Drop finished tracks into app/src/main/assets/music/, LRC into app/src/main/assets/lyrics/, and update app/src/main/assets/songs.json",
-  "version": 1,
+  "$comment": "Shipped in app/src/main/assets/songs.json — stems paths are metadata only (stems not in APK)",
+  "album": "Porkmas",
+  "artist": "Porkmas Pig Choir",
+  "format": "MP3",
   "songs": [
     {
-      "id": "unique-id",
+      "id": "kebab-case-id",
       "title": "Display title",
-      "filename": "track.mp3",
-      "durationMs": 180000,
-      "parodyOf": "Theme hint only — not the original song title",
-      "lyricsFile": "track.lrc"
+      "filename": "kebab-case-id.mp3",
+      "duration_sec": 120.0,
+      "parody_of": "Inspiration (not lyrics)",
+      "bpm": 120,
+      "lyrics_lrc": "song-id.lrc",
+      "lyrics_txt": "song-id.txt"
     }
   ]
 }

@@ -1,12 +1,7 @@
-# Porkmas songs (owner drop-in)
+# Porkmas songs
 
-When your vocal MP3s are ready:
+Production tracks live in `app/src/main/assets/music/` (MP3) and `app/src/main/assets/lyrics/` (LRC). The playlist manifest is `app/src/main/assets/songs.json` (source copy: `content/songs/songs.json`).
 
-1. Copy `*.mp3` → `app/src/main/assets/music/`
-2. Copy `*.lrc` → `app/src/main/assets/lyrics/` (standard `[mm:ss.xx]` timestamps)
-3. Update `app/src/main/assets/songs.json` — see `songs.schema.json` for fields:
-   - `title`, `filename`, `durationMs`, `parodyOf`, `lyricsFile`
+See **docs/songs-production.md** for how the vocal album was produced.
 
-Until then the app ships with `placeholder.mp3` + `placeholder.lrc` only.
-
-Procedural OGG generation has been removed; the app uses **ExoPlayer** looping over the manifest list.
+To refresh assets: update `content/songs/songs.json` and MP3/LRC files, then copy into `app/src/main/assets/` before release.

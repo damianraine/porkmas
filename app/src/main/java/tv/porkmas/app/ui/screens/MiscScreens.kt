@@ -34,7 +34,7 @@ fun JukeboxScreen(
 
     PorkmasScaffold(
         title = "Porkmas Jukebox",
-        subtitle = song?.parodyOf?.takeIf { it.isNotBlank() } ?: "Karaoke oinks — sing along!",
+        subtitle = song?.parody_of?.takeIf { it.isNotBlank() } ?: "Karaoke oinks — sing along!",
         nowPlaying = song?.title.orEmpty(),
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {

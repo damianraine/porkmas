@@ -33,8 +33,9 @@ The app reads `versionCode` / `versionName` from the GitHub **`continuous`** rel
 | `core/` | Game logic (teams, scoring, question sessions) + unit tests |
 | `content/questions/*.json` | Question banks (source of truth; copied into APK assets) |
 | `content/songs/` | Manifest schema + drop-in instructions |
-| `app/src/main/assets/songs.json` | Playlist manifest (title, filename, duration, LRC path) |
-| `app/src/main/assets/music/*.mp3` | Song audio (placeholder until owner vocals land) |
+| `app/src/main/assets/songs.json` | Playlist manifest (7 vocal tracks; shuffled loop) |
+| `app/src/main/assets/music/*.mp3` | Owner-produced vocal MP3s |
+| `docs/songs-production.md` | How the soundtrack was made |
 | `app/src/main/assets/lyrics/*.lrc` | Karaoke timing for the Jukebox |
 | `scripts/generate_questions.py` | Regenerate / extend trivia JSON |
 | `scripts/validate_questions.py` | CI validation (≥150 per tier) |
