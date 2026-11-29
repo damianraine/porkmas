@@ -16,7 +16,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.focusProperties
@@ -50,7 +52,7 @@ fun TriviaAnswerFxOverlay(
     modifier: Modifier = Modifier,
 ) {
     val m = moment ?: return
-    val progress = remember { Animatable(0f) }
+    var progress by remember(m) { mutableFloatStateOf(0f) }
     val infinite = rememberInfiniteTransition(label = "fx")
     val tailWag by infinite.animateFloat(
         -22f,
@@ -65,8 +67,20 @@ fun TriviaAnswerFxOverlay(
         label = "wob",
     )
     LaunchedEffect(m) {
-        progress.snapTo(0f)
-        progress.animateTo(1f, tween(if (m.correct) 2_500 else 2_000, easing = FastOutSlowInEasing))
+        val anim = Animatable(0f)
+        try {
+            anim.snapTo(0f)
+            progress = 0f
+            anim.animateTo(
+                1f,
+                tween(if (m.correct) 2_500 else 2_000, easing = FastOutSlowInEasing),
+            ) {
+                progress = value
+            }
+            progress = 1f
+        } catch (_: Exception) {
+            progress = 1f
+        }
     }
 
     Box(
@@ -76,9 +90,9 @@ fun TriviaAnswerFxOverlay(
         contentAlignment = Alignment.Center,
     ) {
         if (m.correct) {
-            CorrectCelebrationPanel(m, progress.value, tailWag)
+            CorrectCelebrationPanel(m, progress, tailWag)
         } else {
-            SickPigPanel(progress.value, wobble)
+            SickPigPanel(progress, wobble)
         }
     }
 }
@@ -143,13 +157,18 @@ private fun SickPigPanel(progress: Float, wobble: Float) {
                 .padding(top = 28.dp),
         )
         Canvas(Modifier.fillMaxSize()) {
-            drawSickPigScene(
-                centre = Offset(size.width / 2f, size.height * 0.52f),
-                sizePx = size.minDimension * 0.55f,
-                wobble = wobble,
-                erupt = (progress * 2.5f).coerceIn(0f, 1.2f),
-                alpha = fade,
-            )
+            if (size.minDimension < 1f) return@Canvas
+            try {
+                drawSickPigScene(
+                    centre = Offset(size.width / 2f, size.height * 0.52f),
+                    sizePx = size.minDimension * 0.55f,
+                    wobble = wobble,
+                    erupt = (progress * 2.5f).coerceIn(0f, 1.2f),
+                    alpha = fade.coerceIn(0f, 1f),
+                )
+            } catch (_: Exception) {
+                // Decorative only — never take down gameplay.
+            }
         }
     }
 }
@@ -268,6 +287,7 @@ private fun DrawScope.drawSickPigScene(
     erupt: Float,
     alpha: Float,
 ) {
+    if (sizePx < 1f || !sizePx.isFinite() || !alpha.isFinite()) return
     val body = Color(0xFF7EE8A0).copy(alpha)
     val snout = Color(0xFF5BCB82).copy(alpha)
     val r = sizePx * 0.35f
@@ -300,6 +320,9 @@ private fun DrawScope.drawWobblyEye(centre: Offset, radius: Float, drift: Float,
 }
 
 private fun DrawScope.drawVomitSplash(from: Offset, scale: Float, alpha: Float) {
+    val s = scale.coerceAtLeast(0.05f)
+    val radius = (s * 1.8f).coerceAtLeast(1f)
+    if (!from.x.isFinite() || !from.y.isFinite()) return
     val goo = Brush.radialGradient(
         listOf(
             Color(0xFF9AFF6A).copy(alpha),
@@ -307,28 +330,28 @@ private fun DrawScope.drawVomitSplash(from: Offset, scale: Float, alpha: Float) 
             Color(0xFF2E8B2E).copy(alpha * 0.4f),
         ),
         center = from,
-        radius = scale * 1.8f,
+        radius = radius,
     )
     val path = Path().apply {
         moveTo(from.x, from.y)
-        quadraticBezierTo(
-            from.x + scale * 0.8f,
-            from.y + scale * 0.4f,
-            from.x + scale * 1.6f,
-            from.y + scale * 1.1f,
+        quadraticTo(
+            from.x + s * 0.8f,
+            from.y + s * 0.4f,
+            from.x + s * 1.6f,
+            from.y + s * 1.1f,
         )
-        quadraticBezierTo(
-            from.x + scale * 0.4f,
-            from.y + scale * 1.4f,
-            from.x - scale * 1.2f,
-            from.y + scale * 1.0f,
+        quadraticTo(
+            from.x + s * 0.4f,
+            from.y + s * 1.4f,
+            from.x - s * 1.2f,
+            from.y + s * 1.0f,
         )
-        quadraticBezierTo(from.x - scale * 0.5f, from.y + scale * 0.35f, from.x, from.y)
+        quadraticTo(from.x - s * 0.5f, from.y + s * 0.35f, from.x, from.y)
         close()
     }
     drawPath(path, goo)
     repeat(6) { i ->
-        val sp = from + Offset((i - 3) * scale * 0.25f, scale * (0.6f + i * 0.12f))
-        drawCircle(Color(0xFFB8FF90).copy(alpha * 0.8f), scale * 0.12f, sp)
+        val sp = from + Offset((i - 3) * s * 0.25f, s * (0.6f + i * 0.12f))
+        drawCircle(Color(0xFFB8FF90).copy(alpha * 0.8f), (s * 0.12f).coerceAtLeast(1f), sp)
     }
 }
