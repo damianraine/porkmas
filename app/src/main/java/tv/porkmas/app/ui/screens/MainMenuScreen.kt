@@ -47,6 +47,9 @@ fun MainMenuScreen(
                 }
             }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                PorkButton("Party Pigs", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
+                    onNavigate(PorkRoute.PartyPigs)
+                }
                 PorkButton("Musical Porktues", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
                     onNavigate(PorkRoute.MusicalPorktues)
                 }
@@ -56,7 +59,9 @@ fun MainMenuScreen(
                 PorkButton("Settings", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
                     onNavigate(PorkRoute.Settings)
                 }
-                PorkButton("How to Play", Modifier.weight(1f).tvBringIntoViewOnFocus()) {
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                PorkButton("How to Play", Modifier.fillMaxWidth().tvBringIntoViewOnFocus()) {
                     onNavigate(PorkRoute.HowToPlay)
                 }
             }

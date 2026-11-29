@@ -18,6 +18,7 @@ class MainMenuNavigationTest {
             PorkRoute.Settings,
             PorkRoute.HowToPlay,
             PorkRoute.MusicalPorktues,
+            PorkRoute.PartyPigs,
         )
         for (target in targets) {
             nav.goHome()

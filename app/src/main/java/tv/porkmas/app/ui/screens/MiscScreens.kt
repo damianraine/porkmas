@@ -81,7 +81,7 @@ fun HowToPlayScreen(onBack: () -> Unit) {
     PorkmasScaffold(title = "How to Play", subtitle = "Remote tips", compact = true) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             BodyCopy("• Start music in Spotify first — Porkmas never plays its own soundtrack.")
-            BodyCopy("• Pick trivia, Piglet Playground, or Musical Porktues from the barn menu.")
+            BodyCopy("• Pick trivia, Piglet Playground, Party Pigs, or Musical Porktues from the barn menu.")
             BodyCopy("• Fire TV / Android TV remote: D-pad moves focus, OK / Select / centre activates, Back retreats.")
             BodyCopy("• Trivia: set teams, answer in turns, collect curly tails per category.")
             BodyCopy("• Musical Porktues: dance when music plays, freeze on OINK! Porkmas pauses Spotify on each freeze.")
