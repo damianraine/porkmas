@@ -23,7 +23,7 @@ class TvNavigationTest {
             keyUp(Key.DirectionCenter)
         }
         rule.waitForIdle()
-        rule.onNodeWithText("Set up your hog heroes", substring = true).assertIsDisplayed()
+        rule.onNodeWithText("Teams:", substring = true).assertIsDisplayed()
     }
 
     @Test

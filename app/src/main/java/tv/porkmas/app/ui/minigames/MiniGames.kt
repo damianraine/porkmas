@@ -2,6 +2,8 @@ package tv.porkmas.app.ui.minigames
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -35,7 +37,12 @@ import tv.porkmas.core.model.RewardAnimation
 @Composable
 fun MiniGameHost(gameId: String, onBack: () -> Unit) {
     FestiveFarmyard(Modifier.fillMaxSize()) {
-        Box(Modifier.fillMaxSize().padding(24.dp)) {
+        Box(
+            Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(20.dp),
+        ) {
         when (gameId) {
             "muddy_puddle" -> MuddyPuddleGame(onBack)
             "sausage_catch" -> SausageCatchGame(onBack)

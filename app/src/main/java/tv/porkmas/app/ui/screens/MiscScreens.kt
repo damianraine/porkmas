@@ -40,8 +40,9 @@ fun JukeboxScreen(
 
     PorkmasScaffold(
         title = "Porkmas Jukebox",
-        subtitle = song?.parody_of?.takeIf { it.isNotBlank() } ?: "Karaoke oinks — belt out the parodies!",
+        subtitle = song?.parody_of?.takeIf { it.isNotBlank() } ?: "Karaoke",
         nowPlaying = song?.title.orEmpty(),
+        compact = true,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             if (lyrics.isEmpty()) {
@@ -84,7 +85,7 @@ fun SettingsScreen(
     RequestInitialFocus(focus)
     val volPct = (volume * 100).toInt().coerceIn(0, 100)
 
-    PorkmasScaffold(title = "Settings", subtitle = "Twiddle the trotters & grab updates") {
+    PorkmasScaffold(title = "Settings", subtitle = "Volume & updates", compact = true) {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Text("Music volume: $volPct%", color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.Bold)
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -114,7 +115,7 @@ fun SettingsScreen(
 fun HowToPlayScreen(onBack: () -> Unit) {
     val focus = remember { FocusRequester() }
     RequestInitialFocus(focus)
-    PorkmasScaffold(title = "How to Play", subtitle = "Pass the remote, share the snorts") {
+    PorkmasScaffold(title = "How to Play", subtitle = "Remote tips", compact = true) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             BodyCopy("• Pick trivia, Piglet Playground, or jukebox from the barn menu.")
             BodyCopy("• Fire TV / Android TV remote: D-pad moves focus, OK / Select / centre activates, Back retreats.")
@@ -140,7 +141,7 @@ fun PlaygroundMenuScreen(onPick: (String) -> Unit, onBack: () -> Unit) {
         "dress" to "Dress the Pig for Christmas",
         "truffle" to "Truffle Hunt",
     )
-    PorkmasScaffold(title = "Piglet Playground", subtitle = "Seven squealy mini-games for the whole sty") {
+    PorkmasScaffold(title = "Piglet Playground", subtitle = "Mini-games", compact = true) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             games.forEachIndexed { idx, (id, name) ->
                 PorkButton(
