@@ -83,6 +83,7 @@ data class Team(
     val colourArgb: Long,
     var score: Int = 0,
     val curlyTails: MutableSet<QuestionCategory> = mutableSetOf(),
+    val cutsCollected: MutableSet<String> = mutableSetOf(),
 )
 
 enum class RewardAnimation {
@@ -99,6 +100,7 @@ data class TriviaSetup(
     val teamNames: List<String>,
     val timerSeconds: Int? = null,
     val pursuitMode: Boolean = true,
+    val cutRounds: Int? = null,
 )
 
 data class GameRound(

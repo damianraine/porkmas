@@ -34,8 +34,13 @@ import tv.porkmas.app.ui.screens.TriviaSetupScreen
 import tv.porkmas.app.ui.screens.TriviaWinnerScreen
 import tv.porkmas.app.ui.screens.MusicalPorktuesScreen
 import tv.porkmas.app.ui.screens.PartyPigsScreen
+import tv.porkmas.app.ui.screens.NameTheCutSetupScreen
+import tv.porkmas.app.ui.screens.NameTheCutPlayScreen
+import tv.porkmas.app.ui.screens.NameTheCutWinnerScreen
+import tv.porkmas.core.porkcut.NameTheCutEngine
 import tv.porkmas.app.ui.screens.UpdatePromptOverlay
 import tv.porkmas.core.model.TriviaSetup
+import tv.porkmas.core.model.TriviaTier
 import tv.porkmas.core.trivia.TriviaEngine
 
 class PorkmasApp : Application() {
@@ -90,6 +95,7 @@ fun PorkmasRoot(app: PorkmasApp) {
     val navigator: PorkNavigator = viewModel()
     val session: TriviaSessionViewModel = viewModel()
     val updates: UpdateViewModel = viewModel()
+    val cutSession: CutSessionViewModel = viewModel()
     val route = navigator.route
 
     BackHandler {
@@ -175,6 +181,28 @@ fun PorkmasRoot(app: PorkmasApp) {
             PorkRoute.HowToPlay -> HowToPlayScreen(onBack = { navigator.pop() })
             PorkRoute.MusicalPorktues -> MusicalPorktuesScreen(onBack = { navigator.pop() })
             PorkRoute.PartyPigs -> PartyPigsScreen(onBack = { navigator.pop() })
+            PorkRoute.NameTheCutSetup -> NameTheCutSetupScreen(
+                onStart = { setup ->
+                    cutSession.setup = setup
+                    cutSession.engine = NameTheCutEngine(setup)
+                    navigator.push(PorkRoute.NameTheCutPlay)
+                },
+                onBack = { navigator.pop() },
+            )
+            PorkRoute.NameTheCutPlay -> {
+                val setup = cutSession.setup ?: TriviaSetup(TriviaTier.FAMILY, 2, listOf("A", "B"), cutRounds = 10)
+                val engine = cutSession.engine ?: NameTheCutEngine(setup).also { cutSession.engine = it }
+                NameTheCutPlayScreen(
+                    setup = setup,
+                    engine = engine,
+                    onFinish = { navigator.push(PorkRoute.NameTheCutWinner) },
+                    onHome = { navigator.goHome() },
+                )
+            }
+            PorkRoute.NameTheCutWinner -> NameTheCutWinnerScreen(
+                engine = cutSession.engine,
+                onHome = { navigator.goHome() },
+            )
         }
     }
 }
@@ -186,5 +214,8 @@ private fun stackDepth(route: PorkRoute): Int = when (route) {
     is PorkRoute.TriviaWinner -> 3
     PorkRoute.PlaygroundMenu -> 1
     is PorkRoute.MiniGame -> 2
-    PorkRoute.OpenSpotify, PorkRoute.Settings, PorkRoute.HowToPlay, PorkRoute.MusicalPorktues, PorkRoute.PartyPigs -> 1
+    PorkRoute.OpenSpotify, PorkRoute.Settings, PorkRoute.HowToPlay, PorkRoute.MusicalPorktues, PorkRoute.PartyPigs,
+    PorkRoute.NameTheCutSetup -> 1
+    PorkRoute.NameTheCutPlay -> 2
+    PorkRoute.NameTheCutWinner -> 3
 }

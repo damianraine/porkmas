@@ -23,6 +23,7 @@ The app reads `versionCode` / `versionName` from the GitHub **`continuous`** rel
 - **Kids / Family / Adults trivia** — team setup (2–6 teams), curly-tail category pursuit, multiple choice, true/false, guess-the-number, picture questions, optional timer.
 - **Piglet Playground** — seven D-pad mini-games for little trotters.
 - **Spotify for music** — start a playlist in Spotify; Porkmas never plays background music or takes audio focus. **Open Spotify** on the menu launches the TV app (`com.spotify.tv.android`, falling back to `com.spotify.music`). **Musical Porktues** pauses/resumes Spotify via media keys.
+- **Name the Cut** — team game: identify highlighted pork cuts on a side-view pig diagram (UK/US naming).
 - **Party Pigs** — full-screen ambient dancing pigs (snow, disco lights, confetti) to leave running while Spotify plays; remote shows a brief pause/back overlay.
 - **Reward pig** — jig, disco, conga, or (Adults) cartoon mooning celebrate; wrong answers get a muddy oink.
 

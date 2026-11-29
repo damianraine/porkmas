@@ -18,6 +18,9 @@ sealed interface PorkRoute {
     data object HowToPlay : PorkRoute
     data object MusicalPorktues : PorkRoute
     data object PartyPigs : PorkRoute
+    data object NameTheCutSetup : PorkRoute
+    data object NameTheCutPlay : PorkRoute
+    data object NameTheCutWinner : PorkRoute
 }
 
 class PorkNavigator : ViewModel() {
