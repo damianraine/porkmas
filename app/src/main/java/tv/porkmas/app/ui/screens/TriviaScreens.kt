@@ -110,7 +110,6 @@ fun TriviaSetupScreen(
 fun TriviaPlayScreen(
     setup: TriviaSetup,
     engine: TriviaEngine,
-    nowPlaying: String,
     onFinish: () -> Unit,
     onHome: () -> Unit,
 ) {
@@ -137,7 +136,6 @@ fun TriviaPlayScreen(
     PorkmasScaffold(
         title = "Curly Tail Pursuit",
         subtitle = tierLabel(setup.tier),
-        nowPlaying = nowPlaying,
         compact = true,
     ) {
         Column {

@@ -16,21 +16,17 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.viewmodel.compose.viewModel
-import kotlinx.coroutines.launch
-import tv.porkmas.app.data.MusicController
 import tv.porkmas.app.data.QuestionRepository
 import tv.porkmas.app.data.SettingsStore
+import tv.porkmas.app.data.SpotifyBridge
 import tv.porkmas.app.ui.PorkNavigator
 import tv.porkmas.app.ui.PorkRoute
 import tv.porkmas.app.ui.PorkmasTheme
 import tv.porkmas.app.ui.minigames.MiniGameHost
 import tv.porkmas.app.ui.screens.HowToPlayScreen
-import tv.porkmas.app.ui.screens.JukeboxScreen
 import tv.porkmas.app.ui.screens.MainMenuScreen
+import tv.porkmas.app.ui.screens.OpenSpotifyScreen
 import tv.porkmas.app.ui.screens.PlaygroundMenuScreen
 import tv.porkmas.app.ui.screens.SettingsScreen
 import tv.porkmas.app.ui.screens.TriviaPlayScreen
@@ -39,11 +35,10 @@ import tv.porkmas.app.ui.screens.TriviaWinnerScreen
 import tv.porkmas.app.ui.screens.MusicalPorktuesScreen
 import tv.porkmas.app.ui.screens.UpdatePromptOverlay
 import tv.porkmas.core.model.TriviaSetup
-import tv.porkmas.core.music.MusicSource
 import tv.porkmas.core.trivia.TriviaEngine
 
 class PorkmasApp : Application() {
-    lateinit var music: MusicController
+    lateinit var spotify: SpotifyBridge
         private set
     lateinit var questions: QuestionRepository
         private set
@@ -52,7 +47,7 @@ class PorkmasApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        music = MusicController(this)
+        spotify = SpotifyBridge(this)
         questions = QuestionRepository(this)
         settings = SettingsStore(this)
     }
@@ -87,11 +82,6 @@ class MainActivity : ComponentActivity() {
     private fun allowScreenSleep() {
         window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
     }
-
-    override fun onDestroy() {
-        super.onDestroy()
-        if (isFinishing) (application as PorkmasApp).music.release()
-    }
 }
 
 @Composable
@@ -99,28 +89,13 @@ fun PorkmasRoot(app: PorkmasApp) {
     val navigator: PorkNavigator = viewModel()
     val session: TriviaSessionViewModel = viewModel()
     val updates: UpdateViewModel = viewModel()
-    val volume by app.settings.musicVolume.collectAsStateWithLifecycle(initialValue = 0.75f)
-    val muted by app.settings.musicMuted.collectAsStateWithLifecycle(initialValue = false)
-    val musicSource by app.settings.musicSource.collectAsStateWithLifecycle(initialValue = MusicSource.SPOTIFY)
-    val nowPlaying by app.music.nowPlaying.collectAsStateWithLifecycle()
     val route = navigator.route
-    LaunchedEffect(musicSource) {
-        app.music.applyMusicSource(musicSource)
-    }
-    LaunchedEffect(volume, muted, musicSource) {
-        if (musicSource == MusicSource.PORKMAS) {
-            app.music.setVolume(volume, muted)
-        }
-    }
 
     BackHandler {
         if (!navigator.pop()) {
             // stay on menu
         }
     }
-
-    val scope = androidx.compose.ui.platform.LocalContext.current
-    val activity = scope as? MainActivity
 
     AnimatedContent(
         targetState = route,
@@ -136,7 +111,7 @@ fun PorkmasRoot(app: PorkmasApp) {
             PorkRoute.MainMenu -> {
                 LaunchedEffect(Unit) { updates.checkOnLaunch() }
                 Box {
-                    MainMenuScreen(nowPlaying) { navigator.push(it) }
+                    MainMenuScreen { navigator.push(it) }
                     updates.updatePrompt?.let { remote ->
                         UpdatePromptOverlay(
                             remote = remote,
@@ -165,7 +140,6 @@ fun PorkmasRoot(app: PorkmasApp) {
                 TriviaPlayScreen(
                     setup = setup,
                     engine = engine,
-                    nowPlaying = nowPlaying,
                     onFinish = { navigator.push(PorkRoute.TriviaWinner(active.tier)) },
                     onHome = { navigator.goHome() },
                 )
@@ -186,21 +160,11 @@ fun PorkmasRoot(app: PorkmasApp) {
                 onBack = { navigator.pop() },
             )
             is PorkRoute.MiniGame -> MiniGameHost(active.id, onBack = { navigator.pop() })
-            PorkRoute.Jukebox -> JukeboxScreen(
-                music = app.music,
-                onSkip = { app.music.skipNext() },
-                onBack = { navigator.pop() },
-            )
-        PorkRoute.Settings -> SettingsScreen(
-            volume = volume,
-            muted = muted,
-            musicSource = musicSource,
-            versionLabel = updates.installedLabel,
-            updateStatus = updates.updateStatus,
-            updating = updates.updating,
-            onVolume = { v -> activity?.lifecycleScope?.launch { app.settings.setVolume(v) } },
-            onMute = { m -> activity?.lifecycleScope?.launch { app.settings.setMuted(m) } },
-            onMusicSource = { activity?.lifecycleScope?.launch { app.settings.cycleMusicSource() } },
+            PorkRoute.OpenSpotify -> OpenSpotifyScreen(onBack = { navigator.pop() })
+            PorkRoute.Settings -> SettingsScreen(
+                versionLabel = updates.installedLabel,
+                updateStatus = updates.updateStatus,
+                updating = updates.updating,
                 onUpdate = {
                     updates.dismissPrompt()
                     updates.runUpdate()
@@ -220,5 +184,5 @@ private fun stackDepth(route: PorkRoute): Int = when (route) {
     is PorkRoute.TriviaWinner -> 3
     PorkRoute.PlaygroundMenu -> 1
     is PorkRoute.MiniGame -> 2
-    PorkRoute.Jukebox, PorkRoute.Settings, PorkRoute.HowToPlay, PorkRoute.MusicalPorktues -> 1
+    PorkRoute.OpenSpotify, PorkRoute.Settings, PorkRoute.HowToPlay, PorkRoute.MusicalPorktues -> 1
 }

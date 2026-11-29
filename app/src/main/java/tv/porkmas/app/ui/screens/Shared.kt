@@ -35,7 +35,6 @@ import tv.porkmas.app.ui.components.FestiveFarmyard
 fun PorkmasScaffold(
     title: String,
     subtitle: String = "",
-    nowPlaying: String = "",
     compact: Boolean = false,
     modifier: Modifier = Modifier,
     content: @Composable () -> Unit,
@@ -70,23 +69,6 @@ fun PorkmasScaffold(
                             fontSize = if (compact) 18.sp else 20.sp,
                             fontWeight = FontWeight.Medium,
                             maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                }
-                if (nowPlaying.isNotEmpty()) {
-                    Box(
-                        Modifier
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(PorkInk.copy(0.55f))
-                            .padding(horizontal = 12.dp, vertical = 6.dp),
-                    ) {
-                        Text(
-                            "🎵 $nowPlaying",
-                            color = PorkCream,
-                            fontSize = 14.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
                     }

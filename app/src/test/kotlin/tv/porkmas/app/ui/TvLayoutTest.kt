@@ -27,7 +27,7 @@ class TvLayoutTest {
         "Adults Trivia",
         "Playground",
         "Musical Porktues",
-        "Jukebox",
+        "Open Spotify",
         "Settings",
         "How to Play",
     )
@@ -36,7 +36,7 @@ class TvLayoutTest {
     @Config(qualifiers = "sw540dp-w1920dp-h1080dp-ldpi")
     fun mainMenu1080p_allOptionsVisible() {
         composeRule.setContent {
-            PorkmasTheme { MainMenuScreen(nowPlaying = "") {} }
+            PorkmasTheme { MainMenuScreen {} }
         }
         menuLabels.forEach { composeRule.onNodeWithText(it, substring = true).assertIsDisplayed() }
     }
@@ -45,7 +45,7 @@ class TvLayoutTest {
     @Config(qualifiers = "sw360dp-w1280dp-h720dp-ldpi")
     fun mainMenu720p_allOptionsVisible() {
         composeRule.setContent {
-            PorkmasTheme { MainMenuScreen(nowPlaying = "") {} }
+            PorkmasTheme { MainMenuScreen {} }
         }
         menuLabels.forEach { composeRule.onNodeWithText(it, substring = true).assertIsDisplayed() }
     }
