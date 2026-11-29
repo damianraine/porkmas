@@ -71,7 +71,7 @@ fun FestiveFarmyard(
 }
 
 private fun DrawScope.drawSnowField(phase: Float) {
-    val baseY = size.height * 0.72f
+    val baseY = size.height * 0.82f
     val path = Path().apply {
         moveTo(0f, size.height)
         lineTo(0f, baseY + 20f)
@@ -104,7 +104,7 @@ private fun DrawScope.drawBarn(left: Float, top: Float) {
 }
 
 private fun DrawScope.drawFence() {
-    val y = size.height * 0.68f
+    val y = size.height * 0.78f
     val posts = (size.width / 56f).toInt()
     repeat(posts) { i ->
         val x = i * 56f

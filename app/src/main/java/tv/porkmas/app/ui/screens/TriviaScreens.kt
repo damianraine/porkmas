@@ -30,6 +30,7 @@ import tv.porkmas.app.ui.BodyCopy
 import tv.porkmas.app.ui.PorkButton
 import tv.porkmas.app.ui.PorkGold
 import tv.porkmas.app.ui.RequestInitialFocus
+import tv.porkmas.app.ui.tvBringIntoViewOnFocus
 import tv.porkmas.app.ui.components.ConfettiLayer
 import tv.porkmas.app.ui.components.RewardPigOverlay
 import tv.porkmas.core.model.GameRound
@@ -54,24 +55,37 @@ fun TriviaSetupScreen(
         names = names.take(teams) + TeamFactory.suggestedNames(teams).drop(names.size).take((teams - names.size).coerceAtLeast(0))
         if (names.size < teams) names = names + TeamFactory.suggestedNames(teams).take(teams - names.size)
     }
-    val focus = remember { FocusRequester() }
-    RequestInitialFocus(focus)
-    PorkmasScaffold(title = "${tierLabel(tier)} Trivia", subtitle = "Set up your hog heroes") {
-        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    val startFocus = remember { FocusRequester() }
+    RequestInitialFocus(startFocus, delayMs = 150L)
+    PorkmasScaffold(
+        title = "${tierLabel(tier)} Trivia",
+        subtitle = "Teams & timer",
+        compact = true,
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             BodyCopy("Teams: $teams")
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                PorkButton("Fewer", Modifier.focusRequester(focus)) { if (teams > 2) teams-- }
-                PorkButton("More") { if (teams < 6) teams++ }
+                PorkButton("Fewer", Modifier.tvBringIntoViewOnFocus()) { if (teams > 2) teams-- }
+                PorkButton("More", Modifier.tvBringIntoViewOnFocus()) { if (teams < 6) teams++ }
             }
             names.take(teams).forEachIndexed { i, name ->
-                Text("Team ${i + 1}: $name", color = PorkGold, fontSize = 20.sp)
+                Text("Team ${i + 1}: $name", color = PorkGold, fontSize = 18.sp)
             }
-            PorkButton("Shuffle Silly Names") {
+            PorkButton("Shuffle Silly Names", Modifier.tvBringIntoViewOnFocus()) {
                 names = TeamFactory.suggestedNames(teams).shuffled().take(teams)
             }
-            PorkButton(if (timerOn) "Timer: 20s ON" else "Timer: OFF") { timerOn = !timerOn }
+            PorkButton(
+                if (timerOn) "Timer: 20s ON" else "Timer: OFF",
+                Modifier.tvBringIntoViewOnFocus(),
+            ) { timerOn = !timerOn }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                PorkButton("Start!", selected = true) {
+                PorkButton(
+                    "Start Game!",
+                    Modifier
+                        .focusRequester(startFocus)
+                        .tvBringIntoViewOnFocus(),
+                    selected = true,
+                ) {
                     onStart(
                         TriviaSetup(
                             tier = tier,
@@ -81,7 +95,7 @@ fun TriviaSetupScreen(
                         ),
                     )
                 }
-                PorkButton("Back", onClick = onBack)
+                PorkButton("Back", Modifier.tvBringIntoViewOnFocus(), onClick = onBack)
             }
         }
     }
@@ -119,6 +133,7 @@ fun TriviaPlayScreen(
         title = "Curly Tail Pursuit",
         subtitle = tierLabel(setup.tier),
         nowPlaying = nowPlaying,
+        compact = true,
     ) {
         Column {
             ScoreRow(engine)
@@ -242,7 +257,7 @@ fun TriviaWinnerScreen(
         return
     }
     val e = engine
-    PorkmasScaffold(title = "Victory Trot!", subtitle = "Conga in the kitchen!") {
+    PorkmasScaffold(title = "Victory Trot!", subtitle = "Winners", compact = true) {
         Box {
             ConfettiLayer(true, Modifier.fillMaxWidth().height(300.dp))
             Column {

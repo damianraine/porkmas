@@ -104,6 +104,8 @@ dependencies {
     testImplementation(platform(libs.compose.bom))
     testImplementation("androidx.compose.runtime:runtime")
     testImplementation(libs.kotlin.test.junit5)
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    testImplementation("org.robolectric:robolectric:4.14.1")
     testRuntimeOnly(libs.junit.platform.launcher)
     androidTestImplementation(platform(libs.compose.bom))
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")

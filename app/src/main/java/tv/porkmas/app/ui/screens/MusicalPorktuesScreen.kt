@@ -83,7 +83,8 @@ private fun PorktuesSetup(vm: MusicalPorktuesViewModel, onBack: () -> Unit) {
     RequestInitialFocus(focus)
     PorkmasScaffold(
         title = "Musical Porktues",
-        subtitle = "Dance while the pig boogies — freeze when you hear OINK!",
+        subtitle = "Dance · freeze on OINK",
+        compact = true,
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             BodyCopy("Like musical statues, but oinkier. When the music stops and you hear OINK!, everyone freezes.")

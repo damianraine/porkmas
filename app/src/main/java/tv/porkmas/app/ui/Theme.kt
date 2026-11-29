@@ -85,6 +85,7 @@ fun PorkButton(
     val interaction = remember { MutableInteractionSource() }
     Box(
         modifier
+            .tvBringIntoViewOnFocus()
             .scale(scale)
             .shadow(if (focused) 18.dp else 6.dp, shape, ambientColor = PorkGold.copy(0.6f), spotColor = PorkPink.copy(0.5f))
             .clip(shape)
@@ -106,7 +107,7 @@ fun PorkButton(
             )
             .onFocusChanged { focused = it.isFocused }
             .then(if (enabled) Modifier.tvClickable(onClick, interaction) else Modifier.skipIfDisabled(false))
-            .padding(PaddingValues(horizontal = 24.dp, vertical = 16.dp)),
+            .padding(PaddingValues(horizontal = 18.dp, vertical = 12.dp)),
     ) {
         Text(
             label,
@@ -115,7 +116,7 @@ fun PorkButton(
                 selected || focused -> PorkInk
                 else -> PorkCream
             },
-            fontSize = 24.sp,
+            fontSize = 20.sp,
             fontWeight = FontWeight.ExtraBold,
             letterSpacing = 0.5.sp,
         )
