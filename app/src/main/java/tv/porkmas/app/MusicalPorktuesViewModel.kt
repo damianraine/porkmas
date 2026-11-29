@@ -38,6 +38,8 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
     var roundsPlayed by mutableIntStateOf(0)
         private set
 
+    val usesSpotify: Boolean get() = !porkmas.music.isPorkmasSource()
+
     fun cycleGapPreset() {
         val next = (gapPreset.ordinal + 1) % DanceGapPreset.entries.size
         gapPreset = DanceGapPreset.entries[next]
@@ -53,7 +55,9 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
         lease = porkmas.music.acquireExclusivePlayback()
         roundsPlayed = 0
         phase = PorktuesPhase.Dancing
-        porkmas.music.gamePlay()
+        if (porkmas.music.isPorkmasSource()) {
+            porkmas.music.gamePlay()
+        }
         scheduleOinkRound()
     }
 
@@ -108,7 +112,9 @@ class MusicalPorktuesViewModel(app: Application) : AndroidViewModel(app) {
             if (phase == PorktuesPhase.Frozen) {
                 roundsPlayed++
                 phase = PorktuesPhase.Dancing
-                porkmas.music.skipNext()
+                if (porkmas.music.isPorkmasSource()) {
+                    porkmas.music.skipNext()
+                }
                 porkmas.music.gamePlay()
                 scheduleOinkRound()
             }
